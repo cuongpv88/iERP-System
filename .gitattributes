@@ -1,4 +1,0 @@
-# Auto detect text files and perform LF normalization
-* text=auto
-# CAU HINH CHO CAC TAP TIN LON HON 150MB
-*.psd filter=lfs diff=lfs merge=lfs -text
