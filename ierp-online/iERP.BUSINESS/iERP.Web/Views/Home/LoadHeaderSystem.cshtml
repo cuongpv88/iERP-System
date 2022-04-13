@@ -53,9 +53,9 @@
 @(Html.X().Toolbar().Layout(LayoutType.Border)
     .Items(
         Html.X().Toolbar().Border(false).Region(Region.Center)
-        .Items(
-        Html.X().Image().ImageUrl(Url.Action("LoadLogoFile", "File", new { area = "Generic", code = (User as UserPrincipal).Code })).MarginSpec("0 0 0 5").Width(72).Height(29),
-        Html.X().Image().ImageUrl("~/Images/ierp-name.png").Margin(0).Height(27).MaxWidth(617).Flex(1)
+            .Items(
+                Html.X().Image().ImageUrl(Url.Action("LoadLogoFile", "File", new { area = "Generic", code = (User as UserPrincipal).Code })).MarginSpec("0 0 0 5").Width(72).Height(29),
+                Html.X().Image().ImageUrl("~/Images/ierp-name.png").Margin(0).Height(27).MaxWidth(617).Flex(1)
         ) ,
         Html.X().Toolbar().Border(false).Region(Region.East)
         .Items(
