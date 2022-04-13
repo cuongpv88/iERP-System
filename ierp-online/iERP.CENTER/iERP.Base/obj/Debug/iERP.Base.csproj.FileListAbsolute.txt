@@ -1,0 +1,53 @@
+E:\DAS_Working_Code\iERP.CENTER\Source Code\iERP.Base\bin\Debug\iERP.Base.dll.config
+E:\DAS_Working_Code\iERP.CENTER\Source Code\iERP.Base\bin\Debug\iERP.Base.dll
+E:\DAS_Working_Code\iERP.CENTER\Source Code\iERP.Base\bin\Debug\iERP.Base.pdb
+E:\DAS_Working_Code\iERP.CENTER\Source Code\iERP.Base\bin\Debug\EntityFramework.dll
+E:\DAS_Working_Code\iERP.CENTER\Source Code\iERP.Base\bin\Debug\EntityFramework.SqlServer.dll
+E:\DAS_Working_Code\iERP.CENTER\Source Code\iERP.Base\bin\Debug\iERP.Core.dll
+E:\DAS_Working_Code\iERP.CENTER\Source Code\iERP.Base\bin\Debug\System.Web.Mvc.dll
+E:\DAS_Working_Code\iERP.CENTER\Source Code\iERP.Base\bin\Debug\Newtonsoft.Json.dll
+E:\DAS_Working_Code\iERP.CENTER\Source Code\iERP.Base\bin\Debug\iERP.Core.pdb
+E:\DAS_Working_Code\iERP.CENTER\Source Code\iERP.Base\bin\Debug\iERP.Core.dll.config
+E:\DAS_Working_Code\iERP.CENTER\Source Code\iERP.Base\bin\Debug\EntityFramework.xml
+E:\DAS_Working_Code\iERP.CENTER\Source Code\iERP.Base\bin\Debug\EntityFramework.SqlServer.xml
+E:\DAS_Working_Code\iERP.CENTER\Source Code\iERP.Base\bin\Debug\System.Web.Mvc.xml
+E:\DAS_Working_Code\iERP.CENTER\Source Code\iERP.Base\obj\Debug\iERP.Base.csprojAssemblyReference.cache
+E:\DAS_Working_Code\iERP.CENTER\Source Code\iERP.Base\obj\Debug\iERP.Base.csproj.CoreCompileInputs.cache
+E:\DAS_Working_Code\iERP.CENTER\Source Code\iERP.Base\obj\Debug\iERP.Base.csproj.CopyComplete
+E:\DAS_Working_Code\iERP.CENTER\Source Code\iERP.Base\obj\Debug\iERP.Base.dll
+E:\DAS_Working_Code\iERP.CENTER\Source Code\iERP.Base\obj\Debug\iERP.Base.pdb
+E:\DAS_Working_Code\TTXVN_Code\iso-online\iERP.CENTER\Source Code\iERP.Base\bin\Debug\iERP.Base.dll
+E:\DAS_Working_Code\TTXVN_Code\iso-online\iERP.CENTER\Source Code\iERP.Base\bin\Debug\iERP.Core.dll
+E:\DAS_Working_Code\TTXVN_Code\iso-online\iERP.CENTER\Source Code\iERP.Base\bin\Debug\iERP.Base.dll.config
+E:\DAS_Working_Code\TTXVN_Code\iso-online\iERP.CENTER\Source Code\iERP.Base\bin\Debug\iERP.Base.pdb
+E:\DAS_Working_Code\TTXVN_Code\iso-online\iERP.CENTER\Source Code\iERP.Base\bin\Debug\EntityFramework.dll
+E:\DAS_Working_Code\TTXVN_Code\iso-online\iERP.CENTER\Source Code\iERP.Base\bin\Debug\EntityFramework.SqlServer.dll
+E:\DAS_Working_Code\TTXVN_Code\iso-online\iERP.CENTER\Source Code\iERP.Base\bin\Debug\System.Web.Mvc.dll
+E:\DAS_Working_Code\TTXVN_Code\iso-online\iERP.CENTER\Source Code\iERP.Base\bin\Debug\Newtonsoft.Json.dll
+E:\DAS_Working_Code\TTXVN_Code\iso-online\iERP.CENTER\Source Code\iERP.Base\bin\Debug\iERP.Core.pdb
+E:\DAS_Working_Code\TTXVN_Code\iso-online\iERP.CENTER\Source Code\iERP.Base\bin\Debug\iERP.Core.dll.config
+E:\DAS_Working_Code\TTXVN_Code\iso-online\iERP.CENTER\Source Code\iERP.Base\bin\Debug\EntityFramework.xml
+E:\DAS_Working_Code\TTXVN_Code\iso-online\iERP.CENTER\Source Code\iERP.Base\bin\Debug\EntityFramework.SqlServer.xml
+E:\DAS_Working_Code\TTXVN_Code\iso-online\iERP.CENTER\Source Code\iERP.Base\bin\Debug\System.Web.Mvc.xml
+E:\DAS_Working_Code\TTXVN_Code\iso-online\iERP.CENTER\Source Code\iERP.Base\obj\Debug\iERP.Base.csprojAssemblyReference.cache
+E:\DAS_Working_Code\TTXVN_Code\iso-online\iERP.CENTER\Source Code\iERP.Base\obj\Debug\iERP.Base.csproj.CoreCompileInputs.cache
+E:\DAS_Working_Code\TTXVN_Code\iso-online\iERP.CENTER\Source Code\iERP.Base\obj\Debug\iERP.Base.csproj.CopyComplete
+E:\DAS_Working_Code\TTXVN_Code\iso-online\iERP.CENTER\Source Code\iERP.Base\obj\Debug\iERP.Base.dll
+E:\DAS_Working_Code\TTXVN_Code\iso-online\iERP.CENTER\Source Code\iERP.Base\obj\Debug\iERP.Base.pdb
+D:\sources\Repos\iERP-System\iso-online\iERP.CENTER\iERP.Base\bin\Debug\iERP.Base.dll.config
+D:\sources\Repos\iERP-System\iso-online\iERP.CENTER\iERP.Base\bin\Debug\iERP.Base.dll
+D:\sources\Repos\iERP-System\iso-online\iERP.CENTER\iERP.Base\bin\Debug\iERP.Base.pdb
+D:\sources\Repos\iERP-System\iso-online\iERP.CENTER\iERP.Base\bin\Debug\EntityFramework.dll
+D:\sources\Repos\iERP-System\iso-online\iERP.CENTER\iERP.Base\bin\Debug\EntityFramework.SqlServer.dll
+D:\sources\Repos\iERP-System\iso-online\iERP.CENTER\iERP.Base\bin\Debug\iERP.Core.dll
+D:\sources\Repos\iERP-System\iso-online\iERP.CENTER\iERP.Base\bin\Debug\System.Web.Mvc.dll
+D:\sources\Repos\iERP-System\iso-online\iERP.CENTER\iERP.Base\bin\Debug\Newtonsoft.Json.dll
+D:\sources\Repos\iERP-System\iso-online\iERP.CENTER\iERP.Base\bin\Debug\iERP.Core.pdb
+D:\sources\Repos\iERP-System\iso-online\iERP.CENTER\iERP.Base\bin\Debug\iERP.Core.dll.config
+D:\sources\Repos\iERP-System\iso-online\iERP.CENTER\iERP.Base\bin\Debug\EntityFramework.xml
+D:\sources\Repos\iERP-System\iso-online\iERP.CENTER\iERP.Base\bin\Debug\EntityFramework.SqlServer.xml
+D:\sources\Repos\iERP-System\iso-online\iERP.CENTER\iERP.Base\obj\Debug\iERP.Base.csproj.AssemblyReference.cache
+D:\sources\Repos\iERP-System\iso-online\iERP.CENTER\iERP.Base\obj\Debug\iERP.Base.csproj.CoreCompileInputs.cache
+D:\sources\Repos\iERP-System\iso-online\iERP.CENTER\iERP.Base\obj\Debug\iERP.Base.csproj.CopyComplete
+D:\sources\Repos\iERP-System\iso-online\iERP.CENTER\iERP.Base\obj\Debug\iERP.Base.dll
+D:\sources\Repos\iERP-System\iso-online\iERP.CENTER\iERP.Base\obj\Debug\iERP.Base.pdb

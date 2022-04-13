@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="utf-8"?>
+<edmx:Edmx Version="3.0" xmlns:edmx="http://schemas.microsoft.com/ado/2009/11/edmx">
+ <!-- EF Designer content (DO NOT EDIT MANUALLY BELOW HERE) -->
+  <edmx:Designer xmlns="http://schemas.microsoft.com/ado/2009/11/edmx">
+    <!-- Diagram content (shape and connector positions) -->
+    <edmx:Diagrams>
+      <Diagram DiagramId="8c1a455ce5254443a1b8feb11ec27ef2" Name="Diagram1" ZoomLevel="67">
+        <EntityTypeShape EntityType="iERPCoreModel.SystemAction" Width="1.5" PointX="7.75" PointY="0.75" />
+        <EntityTypeShape EntityType="iERPCoreModel.SystemCustomer" Width="1.5" PointX="7.75" PointY="5.75" />
+        <EntityTypeShape EntityType="iERPCoreModel.SystemFunction" Width="1.5" PointX="9.75" PointY="0.75" />
+        <EntityTypeShape EntityType="iERPCoreModel.SystemGroup" Width="1.5" PointX="0.75" PointY="2.25" />
+        <EntityTypeShape EntityType="iERPCoreModel.SystemModule" Width="1.5" PointX="9.75" PointY="6.75" />
+        <EntityTypeShape EntityType="iERPCoreModel.SystemOrganization" Width="1.5" PointX="5.25" PointY="2.5" />
+        <EntityTypeShape EntityType="iERPCoreModel.SystemPermission" Width="1.5" PointX="5.25" PointY="5.75" />
+        <EntityTypeShape EntityType="iERPCoreModel.SystemRole" Width="1.5" PointX="3" PointY="2.125" />
+        <EntityTypeShape EntityType="iERPCoreModel.SystemUserInfomation" Width="1.5" PointX="0.75" PointY="7.375" />
+        <EntityTypeShape EntityType="iERPCoreModel.SystemUser" Width="1.5" PointX="3" PointY="6.875" />
+        <AssociationConnector Association="iERPCoreModel.FK_SystemRoles_SystemGroups" />
+        <AssociationConnector Association="iERPCoreModel.FK_SystemOrganizations_SystemRoles" />
+        <AssociationConnector Association="iERPCoreModel.FK_SystemOrganizations_SystemUsers" />
+        <AssociationConnector Association="iERPCoreModel.FK_SystemPermissions_SystemRoles" />
+        <AssociationConnector Association="iERPCoreModel.FK_SystemUsers_SystemUserInfomations" />
+      </Diagram>
+    </edmx:Diagrams>
+  </edmx:Designer>
+</edmx:Edmx>

@@ -1,0 +1,60 @@
+2022-03-13 19:51:35.141 +07:00 [INF] Request starting HTTP/1.1 GET http://localhost:54365/swagger/index.html  
+2022-03-13 19:51:35.074 +07:00 [INF] Application started. Press Ctrl+C to shut down.
+2022-03-13 19:51:35.233 +07:00 [INF] Hosting environment: Development
+2022-03-13 19:51:35.233 +07:00 [INF] Content root path: D:\sources\Repos\iERP-System\isoonline-apis\API\ISO.API
+2022-03-13 19:51:35.282 +07:00 [WRN] Failed to determine the https port for redirect.
+2022-03-13 19:51:35.786 +07:00 [INF] Request starting HTTP/1.1 GET http://localhost:54365/_framework/aspnetcore-browser-refresh.js  
+2022-03-13 19:51:35.785 +07:00 [INF] Request finished in 646.3692ms 200 text/html;charset=utf-8
+2022-03-13 19:51:35.793 +07:00 [INF] Request finished in 7.0374ms 200 application/javascript; charset=utf-8
+2022-03-13 19:51:35.805 +07:00 [INF] Request starting HTTP/1.1 GET http://localhost:54365/_vs/browserLink  
+2022-03-13 19:51:35.917 +07:00 [INF] Request finished in 111.519ms 200 text/javascript; charset=UTF-8
+2022-03-13 19:51:36.064 +07:00 [INF] Request starting HTTP/1.1 GET http://localhost:54365/swagger`1/v1/swagger.json  
+2022-03-13 19:51:36.087 +07:00 [INF] Http Request Information:
+Schema:http Host: localhost:54365 Path: /swagger%601/v1/swagger.json QueryString:  Request Body: 
+2022-03-13 19:51:36.089 +07:00 [INF] Http Response Information:
+Schema:http Host: localhost:54365 Path: /swagger%601/v1/swagger.json QueryString:  Response Body: 
+2022-03-13 19:51:36.091 +07:00 [INF] Request finished in 26.7842ms 404 
+2022-03-13 19:52:24.287 +07:00 [INF] Application started. Press Ctrl+C to shut down.
+2022-03-13 19:52:24.310 +07:00 [INF] Request starting HTTP/1.1 GET http://localhost:54365/swagger/index.html  
+2022-03-13 19:52:24.343 +07:00 [INF] Hosting environment: Development
+2022-03-13 19:52:24.343 +07:00 [INF] Content root path: D:\sources\Repos\iERP-System\isoonline-apis\API\ISO.API
+2022-03-13 19:52:24.374 +07:00 [WRN] Failed to determine the https port for redirect.
+2022-03-13 19:52:24.593 +07:00 [INF] Request starting HTTP/1.1 GET http://localhost:54365/_framework/aspnetcore-browser-refresh.js  
+2022-03-13 19:52:24.593 +07:00 [INF] Request starting HTTP/1.1 GET http://localhost:54365/_vs/browserLink  
+2022-03-13 19:52:24.597 +07:00 [INF] Request finished in 291.6238ms 200 text/html;charset=utf-8
+2022-03-13 19:52:24.597 +07:00 [INF] Request finished in 4.3402ms 200 application/javascript; charset=utf-8
+2022-03-13 19:52:24.611 +07:00 [INF] Request finished in 18.0966ms 200 text/javascript; charset=UTF-8
+2022-03-13 19:52:24.829 +07:00 [INF] Request starting HTTP/1.1 GET http://localhost:54365/swagger/v1/swagger.json  
+2022-03-13 19:52:25.912 +07:00 [INF] Request finished in 1083.7829ms 200 application/json;charset=utf-8
+2022-03-13 19:53:00.025 +07:00 [INF] Request starting HTTP/1.1 GET http://localhost:54365/swagger/index.html  
+2022-03-13 19:53:00.039 +07:00 [INF] Request starting HTTP/1.1 GET http://localhost:54365/swagger/index.html  
+2022-03-13 19:53:00.046 +07:00 [INF] Request finished in 22.5268ms 200 text/html;charset=utf-8
+2022-03-13 19:53:00.050 +07:00 [INF] Request finished in 10.5969ms 200 text/html;charset=utf-8
+2022-03-13 19:53:00.193 +07:00 [INF] Request starting HTTP/1.1 GET http://localhost:54365/_framework/aspnetcore-browser-refresh.js  
+2022-03-13 19:53:00.194 +07:00 [INF] Request finished in 0.7606ms 200 application/javascript; charset=utf-8
+2022-03-13 19:53:00.207 +07:00 [INF] Request starting HTTP/1.1 GET http://localhost:54365/_framework/aspnetcore-browser-refresh.js  
+2022-03-13 19:53:00.207 +07:00 [INF] Request finished in 0.5889ms 200 application/javascript; charset=utf-8
+2022-03-13 19:53:00.216 +07:00 [INF] Request starting HTTP/1.1 GET http://localhost:54365/_vs/browserLink  
+2022-03-13 19:53:00.225 +07:00 [INF] Request finished in 9.23ms 200 text/javascript; charset=UTF-8
+2022-03-13 19:53:00.288 +07:00 [INF] Request starting HTTP/1.1 GET http://localhost:54365/_vs/browserLink  
+2022-03-13 19:53:00.295 +07:00 [INF] Request finished in 6.3548ms 200 text/javascript; charset=UTF-8
+2022-03-13 19:53:00.489 +07:00 [INF] Request starting HTTP/1.1 GET http://localhost:54365/swagger/v1/swagger.json  
+2022-03-13 19:53:01.111 +07:00 [INF] Request finished in 622.1927ms 200 application/json;charset=utf-8
+2022-03-13 19:53:01.112 +07:00 [INF] Request starting HTTP/1.1 GET http://localhost:54365/swagger/v1/swagger.json  
+2022-03-13 19:53:02.043 +07:00 [INF] Request finished in 930.0586ms 200 application/json;charset=utf-8
+2022-03-13 19:58:26.727 +07:00 [INF] Request starting HTTP/1.1 GET http://localhost:54365/api/ShiftHistoryAPI/GetByUserID?userID=1  
+2022-03-13 19:58:26.734 +07:00 [INF] Executing endpoint 'ISO.API.Controllers.ShiftHistoryAPI.GetByUserID (ISO.API)'
+2022-03-13 19:58:26.810 +07:00 [INF] Route matched with {action = "GetByUserID", controller = "ShiftHistoryAPI"}. Executing controller action with signature Microsoft.AspNetCore.Mvc.IActionResult GetByUserID(Int32) on controller ISO.API.Controllers.ShiftHistoryAPI (ISO.API).
+2022-03-13 19:58:27.321 +07:00 [INF] Authorization failed for the request at filter 'ISO.API.Middleware.RsaAuthorizeAttribute'.
+2022-03-13 19:58:27.323 +07:00 [INF] Executing JsonResult, writing value of type 'ISO.API.Middleware.CustomError'.
+2022-03-13 19:58:27.330 +07:00 [INF] Executed action ISO.API.Controllers.ShiftHistoryAPI.GetByUserID (ISO.API) in 515.4179ms
+2022-03-13 19:58:27.330 +07:00 [INF] Executed endpoint 'ISO.API.Controllers.ShiftHistoryAPI.GetByUserID (ISO.API)'
+2022-03-13 19:58:27.330 +07:00 [INF] Request finished in 603.4192ms 401 application/json; charset=utf-8
+2022-03-13 20:00:09.762 +07:00 [INF] Request starting HTTP/1.1 GET http://localhost:54365/api/ShiftHistoryAPI/GetByUserID?userID=1  
+2022-03-13 20:00:09.788 +07:00 [INF] Executing endpoint 'ISO.API.Controllers.ShiftHistoryAPI.GetByUserID (ISO.API)'
+2022-03-13 20:00:09.788 +07:00 [INF] Route matched with {action = "GetByUserID", controller = "ShiftHistoryAPI"}. Executing controller action with signature Microsoft.AspNetCore.Mvc.IActionResult GetByUserID(Int32) on controller ISO.API.Controllers.ShiftHistoryAPI (ISO.API).
+2022-03-13 20:00:09.792 +07:00 [INF] Authorization failed for the request at filter 'ISO.API.Middleware.RsaAuthorizeAttribute'.
+2022-03-13 20:00:09.793 +07:00 [INF] Executing JsonResult, writing value of type 'ISO.API.Middleware.CustomError'.
+2022-03-13 20:00:09.793 +07:00 [INF] Executed action ISO.API.Controllers.ShiftHistoryAPI.GetByUserID (ISO.API) in 4.8394ms
+2022-03-13 20:00:09.794 +07:00 [INF] Executed endpoint 'ISO.API.Controllers.ShiftHistoryAPI.GetByUserID (ISO.API)'
+2022-03-13 20:00:09.794 +07:00 [INF] Request finished in 31.9224ms 401 application/json; charset=utf-8

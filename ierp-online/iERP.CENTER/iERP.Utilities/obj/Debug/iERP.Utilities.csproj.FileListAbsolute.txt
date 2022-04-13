@@ -1,0 +1,60 @@
+E:\DAS_Working_Code\iERP.CENTER\Source Code\iERP.Utilities\bin\Debug\iERP.Utilities.dll.config
+E:\DAS_Working_Code\iERP.CENTER\Source Code\iERP.Utilities\bin\Debug\iERP.Utilities.dll
+E:\DAS_Working_Code\iERP.CENTER\Source Code\iERP.Utilities\bin\Debug\iERP.Utilities.pdb
+E:\DAS_Working_Code\iERP.CENTER\Source Code\iERP.Utilities\bin\Debug\Ext.Net.dll
+E:\DAS_Working_Code\iERP.CENTER\Source Code\iERP.Utilities\bin\Debug\System.Web.Mvc.dll
+E:\DAS_Working_Code\iERP.CENTER\Source Code\iERP.Utilities\bin\Debug\Newtonsoft.Json.dll
+E:\DAS_Working_Code\iERP.CENTER\Source Code\iERP.Utilities\bin\Debug\Ext.Net.xml
+E:\DAS_Working_Code\iERP.CENTER\Source Code\iERP.Utilities\bin\Debug\System.Web.Mvc.xml
+E:\DAS_Working_Code\iERP.CENTER\Source Code\iERP.Utilities\obj\Debug\iERP.Utilities.csprojAssemblyReference.cache
+E:\DAS_Working_Code\iERP.CENTER\Source Code\iERP.Utilities\obj\Debug\iERP.Utilities.csproj.CoreCompileInputs.cache
+E:\DAS_Working_Code\iERP.CENTER\Source Code\iERP.Utilities\obj\Debug\iERP.Utilities.csproj.CopyComplete
+E:\DAS_Working_Code\iERP.CENTER\Source Code\iERP.Utilities\obj\Debug\iERP.Utilities.dll
+E:\DAS_Working_Code\iERP.CENTER\Source Code\iERP.Utilities\obj\Debug\iERP.Utilities.pdb
+E:\DAS_Working_Code\iERP.CENTER\Source Code\iERP.Utilities\bin\Debug\iERP.Core.dll
+E:\DAS_Working_Code\iERP.CENTER\Source Code\iERP.Utilities\bin\Debug\EntityFramework.dll
+E:\DAS_Working_Code\iERP.CENTER\Source Code\iERP.Utilities\bin\Debug\iERP.Core.pdb
+E:\DAS_Working_Code\iERP.CENTER\Source Code\iERP.Utilities\bin\Debug\iERP.Core.dll.config
+E:\DAS_Working_Code\iERP.CENTER\Source Code\iERP.Utilities\bin\Debug\EntityFramework.xml
+E:\DAS_Working_Code\TTXVN_Code\iso-online\iERP.CENTER\Source Code\iERP.Utilities\bin\Debug\iERP.Utilities.dll.config
+E:\DAS_Working_Code\TTXVN_Code\iso-online\iERP.CENTER\Source Code\iERP.Utilities\bin\Debug\iERP.Utilities.dll
+E:\DAS_Working_Code\TTXVN_Code\iso-online\iERP.CENTER\Source Code\iERP.Utilities\bin\Debug\iERP.Utilities.pdb
+E:\DAS_Working_Code\TTXVN_Code\iso-online\iERP.CENTER\Source Code\iERP.Utilities\bin\Debug\Ext.Net.dll
+E:\DAS_Working_Code\TTXVN_Code\iso-online\iERP.CENTER\Source Code\iERP.Utilities\bin\Debug\System.Web.Mvc.dll
+E:\DAS_Working_Code\TTXVN_Code\iso-online\iERP.CENTER\Source Code\iERP.Utilities\bin\Debug\Newtonsoft.Json.dll
+E:\DAS_Working_Code\TTXVN_Code\iso-online\iERP.CENTER\Source Code\iERP.Utilities\bin\Debug\Ext.Net.xml
+E:\DAS_Working_Code\TTXVN_Code\iso-online\iERP.CENTER\Source Code\iERP.Utilities\bin\Debug\System.Web.Mvc.xml
+E:\DAS_Working_Code\TTXVN_Code\iso-online\iERP.CENTER\Source Code\iERP.Utilities\obj\Debug\iERP.Utilities.csproj.CoreCompileInputs.cache
+E:\DAS_Working_Code\TTXVN_Code\iso-online\iERP.CENTER\Source Code\iERP.Utilities\obj\Debug\iERP.Utilities.csproj.CopyComplete
+E:\DAS_Working_Code\TTXVN_Code\iso-online\iERP.CENTER\Source Code\iERP.Utilities\obj\Debug\iERP.Utilities.dll
+E:\DAS_Working_Code\TTXVN_Code\iso-online\iERP.CENTER\Source Code\iERP.Utilities\obj\Debug\iERP.Utilities.pdb
+E:\DAS_Working_Code\TTXVN_Code\iso-online\iERP.CENTER\Source Code\iERP.Utilities\bin\Debug\iERP.Core.dll
+E:\DAS_Working_Code\TTXVN_Code\iso-online\iERP.CENTER\Source Code\iERP.Utilities\bin\Debug\EntityFramework.dll
+E:\DAS_Working_Code\TTXVN_Code\iso-online\iERP.CENTER\Source Code\iERP.Utilities\bin\Debug\iERP.Core.pdb
+E:\DAS_Working_Code\TTXVN_Code\iso-online\iERP.CENTER\Source Code\iERP.Utilities\bin\Debug\iERP.Core.dll.config
+E:\DAS_Working_Code\TTXVN_Code\iso-online\iERP.CENTER\Source Code\iERP.Utilities\bin\Debug\EntityFramework.xml
+E:\DAS_Working_Code\TTXVN_Code\iso-online\iERP.CENTER\Source Code\iERP.Utilities\obj\Debug\iERP.Utilities.csprojAssemblyReference.cache
+D:\sources\Repos\iERP-System\iso-online\iERP.CENTER\iERP.Utilities\bin\Debug\iERP.Utilities.dll.config
+D:\sources\Repos\iERP-System\iso-online\iERP.CENTER\iERP.Utilities\bin\Debug\iERP.Utilities.dll
+D:\sources\Repos\iERP-System\iso-online\iERP.CENTER\iERP.Utilities\bin\Debug\iERP.Utilities.pdb
+D:\sources\Repos\iERP-System\iso-online\iERP.CENTER\iERP.Utilities\bin\Debug\Ext.Net.dll
+D:\sources\Repos\iERP-System\iso-online\iERP.CENTER\iERP.Utilities\bin\Debug\Ext.Net.Utilities.dll
+D:\sources\Repos\iERP-System\iso-online\iERP.CENTER\iERP.Utilities\bin\Debug\iERP.Core.dll
+D:\sources\Repos\iERP-System\iso-online\iERP.CENTER\iERP.Utilities\bin\Debug\Microsoft.Web.Infrastructure.dll
+D:\sources\Repos\iERP-System\iso-online\iERP.CENTER\iERP.Utilities\bin\Debug\Newtonsoft.Json.dll
+D:\sources\Repos\iERP-System\iso-online\iERP.CENTER\iERP.Utilities\bin\Debug\System.Web.Mvc.dll
+D:\sources\Repos\iERP-System\iso-online\iERP.CENTER\iERP.Utilities\bin\Debug\Transformer.NET.dll
+D:\sources\Repos\iERP-System\iso-online\iERP.CENTER\iERP.Utilities\bin\Debug\WebActivatorEx.dll
+D:\sources\Repos\iERP-System\iso-online\iERP.CENTER\iERP.Utilities\bin\Debug\EntityFramework.dll
+D:\sources\Repos\iERP-System\iso-online\iERP.CENTER\iERP.Utilities\bin\Debug\iERP.Core.pdb
+D:\sources\Repos\iERP-System\iso-online\iERP.CENTER\iERP.Utilities\bin\Debug\iERP.Core.dll.config
+D:\sources\Repos\iERP-System\iso-online\iERP.CENTER\iERP.Utilities\bin\Debug\Ext.Net.xml
+D:\sources\Repos\iERP-System\iso-online\iERP.CENTER\iERP.Utilities\bin\Debug\Ext.Net.Utilities.xml
+D:\sources\Repos\iERP-System\iso-online\iERP.CENTER\iERP.Utilities\bin\Debug\Newtonsoft.Json.xml
+D:\sources\Repos\iERP-System\iso-online\iERP.CENTER\iERP.Utilities\bin\Debug\Transformer.NET.xml
+D:\sources\Repos\iERP-System\iso-online\iERP.CENTER\iERP.Utilities\bin\Debug\EntityFramework.xml
+D:\sources\Repos\iERP-System\iso-online\iERP.CENTER\iERP.Utilities\obj\Debug\iERP.Utilities.csproj.AssemblyReference.cache
+D:\sources\Repos\iERP-System\iso-online\iERP.CENTER\iERP.Utilities\obj\Debug\iERP.Utilities.csproj.CoreCompileInputs.cache
+D:\sources\Repos\iERP-System\iso-online\iERP.CENTER\iERP.Utilities\obj\Debug\iERP.Utilities.csproj.CopyComplete
+D:\sources\Repos\iERP-System\iso-online\iERP.CENTER\iERP.Utilities\obj\Debug\iERP.Utilities.dll
+D:\sources\Repos\iERP-System\iso-online\iERP.CENTER\iERP.Utilities\obj\Debug\iERP.Utilities.pdb

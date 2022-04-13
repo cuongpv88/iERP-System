@@ -1,0 +1,1003 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Schema Namespace="iERPCenterModel.Store" Alias="Self" Provider="System.Data.SqlClient" ProviderManifestToken="2008" xmlns:store="http://schemas.microsoft.com/ado/2007/12/edm/EntityStoreSchemaGenerator" xmlns="http://schemas.microsoft.com/ado/2009/11/edm/ssdl">
+  <EntityContainer Name="iERPCenterModelStoreContainer">
+    <EntitySet Name="CenterActions" EntityType="iERPCenterModel.Store.CenterActions" store:Type="Tables" Schema="dbo" />
+    <EntitySet Name="CenterFunctions" EntityType="iERPCenterModel.Store.CenterFunctions" store:Type="Tables" Schema="dbo" />
+    <EntitySet Name="CenterModules" EntityType="iERPCenterModel.Store.CenterModules" store:Type="Tables" Schema="dbo" />
+    <EntitySet Name="CenterRiskCategories" EntityType="iERPCenterModel.Store.CenterRiskCategories" store:Type="Tables" Schema="dbo" />
+    <EntitySet Name="CenterRiskMethods" EntityType="iERPCenterModel.Store.CenterRiskMethods" store:Type="Tables" Schema="dbo" />
+    <EntitySet Name="CenterRisks" EntityType="iERPCenterModel.Store.CenterRisks" store:Type="Tables" Schema="dbo" />
+    <EntitySet Name="CenterRiskTreatments" EntityType="iERPCenterModel.Store.CenterRiskTreatments" store:Type="Tables" Schema="dbo" />
+    <EntitySet Name="CenterSystems" EntityType="iERPCenterModel.Store.CenterSystems" store:Type="Tables" Schema="dbo" />
+    <EntitySet Name="CustomerSystemModules" EntityType="iERPCenterModel.Store.CustomerSystemModules" store:Type="Tables" Schema="dbo" />
+    <EntitySet Name="CustomerSystems" EntityType="iERPCenterModel.Store.CustomerSystems" store:Type="Tables" Schema="dbo" />
+    <EntitySet Name="Files" EntityType="iERPCenterModel.Store.Files" store:Type="Tables" Schema="dbo" />
+    <EntitySet Name="ISOControls" EntityType="iERPCenterModel.Store.ISOControls" store:Type="Tables" Schema="dbo" />
+    <EntitySet Name="ISOIndexCriterias" EntityType="iERPCenterModel.Store.ISOIndexCriterias" store:Type="Tables" Schema="dbo" />
+    <EntitySet Name="ISOIndexes" EntityType="iERPCenterModel.Store.ISOIndexes" store:Type="Tables" Schema="dbo" />
+    <EntitySet Name="ISOIndexModules" EntityType="iERPCenterModel.Store.ISOIndexModules" store:Type="Tables" Schema="dbo" />
+    <EntitySet Name="ISOMeetings" EntityType="iERPCenterModel.Store.ISOMeetings" store:Type="Tables" Schema="dbo" />
+    <EntitySet Name="ISOStandardLibraries" EntityType="iERPCenterModel.Store.ISOStandardLibraries" store:Type="Tables" Schema="dbo" />
+    <EntitySet Name="ISOStandardModules" EntityType="iERPCenterModel.Store.ISOStandardModules" store:Type="Tables" Schema="dbo" />
+    <EntitySet Name="ISOStandards" EntityType="iERPCenterModel.Store.ISOStandards" store:Type="Tables" Schema="dbo" />
+    <EntitySet Name="Tutorials" EntityType="iERPCenterModel.Store.Tutorials" store:Type="Tables" Schema="dbo" />
+    <EntitySet Name="CenterDepartmentRequirmentAttachments" EntityType="iERPCenterModel.Store.CenterDepartmentRequirmentAttachments" store:Type="Tables" Schema="dbo" />
+    <EntitySet Name="CenterDepartmentRequirmentCategories" EntityType="iERPCenterModel.Store.CenterDepartmentRequirmentCategories" store:Type="Tables" Schema="dbo" />
+    <EntitySet Name="CenterDepartmentRequirments" EntityType="iERPCenterModel.Store.CenterDepartmentRequirments" store:Type="Tables" Schema="dbo" />
+    <EntitySet Name="CenterAuditAnswers" EntityType="iERPCenterModel.Store.CenterAuditAnswers" store:Type="Tables" Schema="dbo" />
+    <EntitySet Name="CenterAuditCategoryQuestions" EntityType="iERPCenterModel.Store.CenterAuditCategoryQuestions" store:Type="Tables" Schema="dbo" />
+    <EntitySet Name="CenterAuditQuestions" EntityType="iERPCenterModel.Store.CenterAuditQuestions" store:Type="Tables" Schema="dbo" />
+    <EntitySet Name="CenterKPICriteriaCategories" EntityType="iERPCenterModel.Store.CenterKPICriteriaCategories" store:Type="Tables" Schema="dbo" />
+    <EntitySet Name="CenterKPICriteriaPoints" EntityType="iERPCenterModel.Store.CenterKPICriteriaPoints" store:Type="Tables" Schema="dbo" />
+    <EntitySet Name="CenterKPICriterias" EntityType="iERPCenterModel.Store.CenterKPICriterias" store:Type="Tables" Schema="dbo" />
+    <EntitySet Name="ISONaceCodes" EntityType="iERPCenterModel.Store.ISONaceCodes" store:Type="Tables" Schema="dbo" />
+    <EntitySet Name="ISOIndexFunctions" EntityType="iERPCenterModel.Store.ISOIndexFunctions" store:Type="Tables" Schema="dbo" />
+    <AssociationSet Name="FK_CustomerSystemModules_CenterModules1" Association="iERPCenterModel.Store.FK_CustomerSystemModules_CenterModules1">
+      <End Role="CenterModule" EntitySet="CenterModules" />
+      <End Role="CustomerSystemModule" EntitySet="CustomerSystemModules" />
+    </AssociationSet>
+    <AssociationSet Name="FK_dbo_ISOModules_dbo_CenterModules_CenterModuleID" Association="iERPCenterModel.Store.FK_dbo_ISOModules_dbo_CenterModules_CenterModuleID">
+      <End Role="CenterModule" EntitySet="CenterModules" />
+      <End Role="ISOStandardModule" EntitySet="ISOStandardModules" />
+    </AssociationSet>
+    <AssociationSet Name="FK_ISOClauseModules_CenterModules" Association="iERPCenterModel.Store.FK_ISOClauseModules_CenterModules">
+      <End Role="CenterModule" EntitySet="CenterModules" />
+      <End Role="ISOIndexModule" EntitySet="ISOIndexModules" />
+    </AssociationSet>
+    <AssociationSet Name="FK_Risk_RiskCategories" Association="iERPCenterModel.Store.FK_Risk_RiskCategories">
+      <End Role="CenterRiskCategory" EntitySet="CenterRiskCategories" />
+      <End Role="CenterRisk" EntitySet="CenterRisks" />
+    </AssociationSet>
+    <AssociationSet Name="FK_RiskCategories_ISOStandards" Association="iERPCenterModel.Store.FK_RiskCategories_ISOStandards">
+      <End Role="ISOStandard" EntitySet="ISOStandards" />
+      <End Role="CenterRiskCategory" EntitySet="CenterRiskCategories" />
+    </AssociationSet>
+    <AssociationSet Name="FK_CenterRiskTreatments_CenterRiskMethods" Association="iERPCenterModel.Store.FK_CenterRiskTreatments_CenterRiskMethods">
+      <End Role="CenterRiskMethod" EntitySet="CenterRiskMethods" />
+      <End Role="CenterRiskTreatment" EntitySet="CenterRiskTreatments" />
+    </AssociationSet>
+    <AssociationSet Name="FK_CenterRiskTreatments_CenterRisks" Association="iERPCenterModel.Store.FK_CenterRiskTreatments_CenterRisks">
+      <End Role="CenterRisk" EntitySet="CenterRisks" />
+      <End Role="CenterRiskTreatment" EntitySet="CenterRiskTreatments" />
+    </AssociationSet>
+    <AssociationSet Name="FK_CustomerSystems_CenterSystems" Association="iERPCenterModel.Store.FK_CustomerSystems_CenterSystems">
+      <End Role="CenterSystem" EntitySet="CenterSystems" />
+      <End Role="CustomerSystem" EntitySet="CustomerSystems" />
+    </AssociationSet>
+    <AssociationSet Name="FK_CustomerSystemModules_CustomerSystems1" Association="iERPCenterModel.Store.FK_CustomerSystemModules_CustomerSystems1">
+      <End Role="CustomerSystem" EntitySet="CustomerSystems" />
+      <End Role="CustomerSystemModule" EntitySet="CustomerSystemModules" />
+    </AssociationSet>
+    <AssociationSet Name="FK_CustomerSystems_Files" Association="iERPCenterModel.Store.FK_CustomerSystems_Files">
+      <End Role="File" EntitySet="Files" />
+      <End Role="CustomerSystem" EntitySet="CustomerSystems" />
+    </AssociationSet>
+    <AssociationSet Name="FK_Tutorials_AttachmentFiles" Association="iERPCenterModel.Store.FK_Tutorials_AttachmentFiles">
+      <End Role="File" EntitySet="Files" />
+      <End Role="Tutorial" EntitySet="Tutorials" />
+    </AssociationSet>
+    <AssociationSet Name="FK_RiskTempControls_ISOStandards" Association="iERPCenterModel.Store.FK_RiskTempControls_ISOStandards">
+      <End Role="ISOStandard" EntitySet="ISOStandards" />
+      <End Role="ISOControl" EntitySet="ISOControls" />
+    </AssociationSet>
+    <AssociationSet Name="FK_ISOClauseCriterias_ISOClauses" Association="iERPCenterModel.Store.FK_ISOClauseCriterias_ISOClauses">
+      <End Role="ISOIndex" EntitySet="ISOIndexes" />
+      <End Role="ISOIndexCriteria" EntitySet="ISOIndexCriterias" />
+    </AssociationSet>
+    <AssociationSet Name="FK_dbo_ISOStandards_dbo_ISOes_ISOID" Association="iERPCenterModel.Store.FK_dbo_ISOStandards_dbo_ISOes_ISOID">
+      <End Role="ISOStandard" EntitySet="ISOStandards" />
+      <End Role="ISOIndex" EntitySet="ISOIndexes" />
+    </AssociationSet>
+    <AssociationSet Name="FK_ISOClauseModules_ISOClauses" Association="iERPCenterModel.Store.FK_ISOClauseModules_ISOClauses">
+      <End Role="ISOIndex" EntitySet="ISOIndexes" />
+      <End Role="ISOIndexModule" EntitySet="ISOIndexModules" />
+    </AssociationSet>
+    <AssociationSet Name="FK_dbo_ISOMeetings_dbo_ISOes_ISOID" Association="iERPCenterModel.Store.FK_dbo_ISOMeetings_dbo_ISOes_ISOID">
+      <End Role="ISOStandard" EntitySet="ISOStandards" />
+      <End Role="ISOMeeting" EntitySet="ISOMeetings" />
+    </AssociationSet>
+    <AssociationSet Name="FK_ISOStandardLibraries_ISOStandards" Association="iERPCenterModel.Store.FK_ISOStandardLibraries_ISOStandards">
+      <End Role="ISOStandard" EntitySet="ISOStandards" />
+      <End Role="ISOStandardLibrary" EntitySet="ISOStandardLibraries" />
+    </AssociationSet>
+    <AssociationSet Name="FK_dbo_ISOModules_dbo_ISOes_ISOID" Association="iERPCenterModel.Store.FK_dbo_ISOModules_dbo_ISOes_ISOID">
+      <End Role="ISOStandard" EntitySet="ISOStandards" />
+      <End Role="ISOStandardModule" EntitySet="ISOStandardModules" />
+    </AssociationSet>
+    <AssociationSet Name="FK_DepartmentRequirmentAttachments_DepartmentRequirments" Association="iERPCenterModel.Store.FK_DepartmentRequirmentAttachments_DepartmentRequirments">
+      <End Role="CenterDepartmentRequirment" EntitySet="CenterDepartmentRequirments" />
+      <End Role="CenterDepartmentRequirmentAttachment" EntitySet="CenterDepartmentRequirmentAttachments" />
+    </AssociationSet>
+    <AssociationSet Name="FK_CenterDepartmentRequirments_CenterDepartmentRequirmentCategories" Association="iERPCenterModel.Store.FK_CenterDepartmentRequirments_CenterDepartmentRequirmentCategories">
+      <End Role="CenterDepartmentRequirmentCategory" EntitySet="CenterDepartmentRequirmentCategories" />
+      <End Role="CenterDepartmentRequirment" EntitySet="CenterDepartmentRequirments" />
+    </AssociationSet>
+    <AssociationSet Name="FK_CenterDepartmentRequirments_ISOStandards" Association="iERPCenterModel.Store.FK_CenterDepartmentRequirments_ISOStandards">
+      <End Role="ISOStandard" EntitySet="ISOStandards" />
+      <End Role="CenterDepartmentRequirment" EntitySet="CenterDepartmentRequirments" />
+    </AssociationSet>
+    <AssociationSet Name="FK_CenterAuditAnswers_CenterAuditQuestions" Association="iERPCenterModel.Store.FK_CenterAuditAnswers_CenterAuditQuestions">
+      <End Role="CenterAuditQuestion" EntitySet="CenterAuditQuestions" />
+      <End Role="CenterAuditAnswer" EntitySet="CenterAuditAnswers" />
+    </AssociationSet>
+    <AssociationSet Name="FK_CenterAuditQuestions_CenterAuditCategoryQuestions" Association="iERPCenterModel.Store.FK_CenterAuditQuestions_CenterAuditCategoryQuestions">
+      <End Role="CenterAuditCategoryQuestion" EntitySet="CenterAuditCategoryQuestions" />
+      <End Role="CenterAuditQuestion" EntitySet="CenterAuditQuestions" />
+    </AssociationSet>
+    <AssociationSet Name="FK_CenterKPICriterias_CenterKPICriteriaCategories" Association="iERPCenterModel.Store.FK_CenterKPICriterias_CenterKPICriteriaCategories">
+      <End Role="CenterKPICriteriaCategory" EntitySet="CenterKPICriteriaCategories" />
+      <End Role="CenterKPICriteria" EntitySet="CenterKPICriterias" />
+    </AssociationSet>
+    <AssociationSet Name="FK_CenterKPICriteriaPoints_CenterKPICriterias" Association="iERPCenterModel.Store.FK_CenterKPICriteriaPoints_CenterKPICriterias">
+      <End Role="CenterKPICriteria" EntitySet="CenterKPICriterias" />
+      <End Role="CenterKPICriteriaPoint" EntitySet="CenterKPICriteriaPoints" />
+    </AssociationSet>
+    <AssociationSet Name="FK_CenterAuditCategoryQuestions_ISONaceCodes" Association="iERPCenterModel.Store.FK_CenterAuditCategoryQuestions_ISONaceCodes">
+      <End Role="ISONaceCode" EntitySet="ISONaceCodes" />
+      <End Role="CenterAuditCategoryQuestion" EntitySet="CenterAuditCategoryQuestions" />
+    </AssociationSet>
+    <AssociationSet Name="FK_CenterKPICriteriaCategories_ISONaceCodes" Association="iERPCenterModel.Store.FK_CenterKPICriteriaCategories_ISONaceCodes">
+      <End Role="ISONaceCode" EntitySet="ISONaceCodes" />
+      <End Role="CenterKPICriteriaCategory" EntitySet="CenterKPICriteriaCategories" />
+    </AssociationSet>
+    <AssociationSet Name="FK_ISOIndexFunctions_CenterFunctions" Association="iERPCenterModel.Store.FK_ISOIndexFunctions_CenterFunctions">
+      <End Role="CenterFunction" EntitySet="CenterFunctions" />
+      <End Role="ISOIndexFunction" EntitySet="ISOIndexFunctions" />
+    </AssociationSet>
+    <AssociationSet Name="FK_ISOIndexFunctions_ISOIndexes" Association="iERPCenterModel.Store.FK_ISOIndexFunctions_ISOIndexes">
+      <End Role="ISOIndex" EntitySet="ISOIndexes" />
+      <End Role="ISOIndexFunction" EntitySet="ISOIndexFunctions" />
+    </AssociationSet>
+  </EntityContainer>
+  <EntityType Name="CenterActions">
+    <Key>
+      <PropertyRef Name="ID" />
+    </Key>
+    <Property Name="ID" Type="int" StoreGeneratedPattern="Identity" Nullable="false" />
+    <Property Name="SystemCode" Type="nvarchar(max)" Nullable="true" />
+    <Property Name="Code" Type="nvarchar(max)" Nullable="true" />
+    <Property Name="Name" Type="nvarchar(max)" Nullable="true" />
+    <Property Name="ModuleCode" Type="nvarchar(max)" Nullable="true" />
+    <Property Name="FunctionCode" Type="nvarchar(max)" Nullable="true" />
+    <Property Name="IsActive" Type="bit" Nullable="false" />
+    <Property Name="IsDelete" Type="bit" Nullable="false" />
+    <Property Name="Description" Type="nvarchar(max)" Nullable="true" />
+    <Property Name="CreateBy" Type="int" Nullable="true" />
+    <Property Name="CreateAt" Type="datetime" Nullable="true" />
+    <Property Name="UpdateBy" Type="int" Nullable="true" />
+    <Property Name="UpdateAt" Type="datetime" Nullable="true" />
+  </EntityType>
+  <EntityType Name="CenterFunctions">
+    <Key>
+      <PropertyRef Name="ID" />
+    </Key>
+    <Property Name="ID" Type="int" StoreGeneratedPattern="Identity" Nullable="false" />
+    <Property Name="SystemCode" Type="nvarchar(max)" Nullable="true" />
+    <Property Name="Code" Type="nvarchar(max)" Nullable="true" />
+    <Property Name="Name" Type="nvarchar(max)" Nullable="true" />
+    <Property Name="ModuleCode" Type="nvarchar(max)" Nullable="true" />
+    <Property Name="ParentCode" Type="nvarchar(max)" Nullable="true" />
+    <Property Name="IsActive" Type="bit" Nullable="false" />
+    <Property Name="IsShow" Type="bit" Nullable="false" />
+    <Property Name="IsDelete" Type="bit" Nullable="false" />
+    <Property Name="IsGroup" Type="bit" Nullable="false" />
+    <Property Name="Position" Type="int" Nullable="false" />
+    <Property Name="Url" Type="nvarchar(max)" Nullable="true" />
+    <Property Name="Icon" Type="nvarchar(max)" Nullable="true" />
+    <Property Name="Description" Type="nvarchar(max)" Nullable="true" />
+    <Property Name="CreateBy" Type="int" Nullable="true" />
+    <Property Name="CreateAt" Type="datetime" Nullable="true" />
+    <Property Name="UpdateBy" Type="int" Nullable="true" />
+    <Property Name="UpdateAt" Type="datetime" Nullable="true" />
+  </EntityType>
+  <EntityType Name="CenterModules">
+    <Key>
+      <PropertyRef Name="ID" />
+    </Key>
+    <Property Name="ID" Type="int" StoreGeneratedPattern="Identity" Nullable="false" />
+    <Property Name="SystemCode" Type="nvarchar(max)" Nullable="true" />
+    <Property Name="Code" Type="nvarchar(max)" Nullable="true" />
+    <Property Name="Name" Type="nvarchar(max)" Nullable="true" />
+    <Property Name="IsActive" Type="bit" Nullable="false" />
+    <Property Name="IsShow" Type="bit" Nullable="false" />
+    <Property Name="IsDelete" Type="bit" Nullable="false" />
+    <Property Name="Position" Type="int" Nullable="false" />
+    <Property Name="Icon" Type="nvarchar(max)" Nullable="true" />
+    <Property Name="Description" Type="nvarchar(max)" Nullable="true" />
+    <Property Name="CreateBy" Type="int" Nullable="true" />
+    <Property Name="CreateAt" Type="datetime" Nullable="true" />
+    <Property Name="UpdateBy" Type="int" Nullable="true" />
+    <Property Name="UpdateAt" Type="datetime" Nullable="true" />
+  </EntityType>
+  <EntityType Name="CenterRiskCategories">
+    <Key>
+      <PropertyRef Name="ID" />
+    </Key>
+    <Property Name="ID" Type="int" StoreGeneratedPattern="Identity" Nullable="false" />
+    <Property Name="ISOStandardID" Type="int" Nullable="false" />
+    <Property Name="Name" Type="nvarchar(max)" Nullable="false" />
+    <Property Name="Description" Type="nvarchar(max)" Nullable="true" />
+    <Property Name="IsActive" Type="bit" Nullable="false" />
+    <Property Name="IsDelete" Type="bit" Nullable="false" />
+    <Property Name="CreateBy" Type="int" Nullable="true" />
+    <Property Name="CreateAt" Type="datetime" Nullable="true" />
+    <Property Name="UpdateBy" Type="int" Nullable="true" />
+    <Property Name="UpdateAt" Type="datetime" Nullable="true" />
+  </EntityType>
+  <EntityType Name="CenterRiskMethods">
+    <Key>
+      <PropertyRef Name="ID" />
+    </Key>
+    <Property Name="ID" Type="int" StoreGeneratedPattern="Identity" Nullable="false" />
+    <Property Name="Level" Type="nvarchar(max)" Nullable="true" />
+    <Property Name="Color" Type="nvarchar(max)" Nullable="true" />
+    <Property Name="Method" Type="nvarchar(max)" Nullable="true" />
+    <Property Name="Description" Type="nvarchar(max)" Nullable="true" />
+    <Property Name="IsActive" Type="bit" Nullable="false" />
+    <Property Name="IsDelete" Type="bit" Nullable="false" />
+    <Property Name="CreateBy" Type="int" Nullable="true" />
+    <Property Name="CreateAt" Type="datetime" Nullable="true" />
+    <Property Name="UpdateBy" Type="int" Nullable="true" />
+    <Property Name="UpdateAt" Type="datetime" Nullable="true" />
+  </EntityType>
+  <EntityType Name="CenterRisks">
+    <Key>
+      <PropertyRef Name="ID" />
+    </Key>
+    <Property Name="ID" Type="int" StoreGeneratedPattern="Identity" Nullable="false" />
+    <Property Name="CenterRiskCategoryID" Type="int" Nullable="false" />
+    <Property Name="Name" Type="nvarchar(max)" Nullable="false" />
+    <Property Name="Weakness" Type="nvarchar(max)" Nullable="false" />
+    <Property Name="Description" Type="nvarchar(max)" Nullable="true" />
+    <Property Name="IsActive" Type="bit" Nullable="false" />
+    <Property Name="IsDelete" Type="bit" Nullable="false" />
+    <Property Name="CreateBy" Type="int" Nullable="true" />
+    <Property Name="CreateAt" Type="datetime" Nullable="true" />
+    <Property Name="UpdateBy" Type="int" Nullable="true" />
+    <Property Name="UpdateAt" Type="datetime" Nullable="true" />
+  </EntityType>
+  <EntityType Name="CenterRiskTreatments">
+    <Key>
+      <PropertyRef Name="ID" />
+    </Key>
+    <Property Name="ID" Type="int" StoreGeneratedPattern="Identity" Nullable="false" />
+    <Property Name="CenterRiskID" Type="int" Nullable="false" />
+    <Property Name="CenterRiskMethodID" Type="int" Nullable="false" />
+    <Property Name="Action" Type="nvarchar(max)" Nullable="true" />
+    <Property Name="IsActive" Type="bit" Nullable="false" />
+    <Property Name="IsDelete" Type="bit" Nullable="false" />
+    <Property Name="CreateBy" Type="int" Nullable="true" />
+    <Property Name="CreateAt" Type="datetime" Nullable="true" />
+    <Property Name="UpdateBy" Type="int" Nullable="true" />
+    <Property Name="UpdateAt" Type="datetime" Nullable="true" />
+  </EntityType>
+  <EntityType Name="CenterSystems">
+    <Key>
+      <PropertyRef Name="ID" />
+    </Key>
+    <Property Name="ID" Type="int" StoreGeneratedPattern="Identity" Nullable="false" />
+    <Property Name="SystemCode" Type="nvarchar(max)" Nullable="true" />
+    <Property Name="Name" Type="nvarchar(max)" Nullable="true" />
+    <Property Name="Url" Type="nvarchar(max)" Nullable="true" />
+    <Property Name="DBSource" Type="nvarchar(max)" Nullable="true" />
+    <Property Name="DBUserID" Type="nvarchar(max)" Nullable="true" />
+    <Property Name="DBPassword" Type="nvarchar(max)" Nullable="true" />
+    <Property Name="MailHost" Type="nvarchar(max)" Nullable="true" />
+    <Property Name="MailPort" Type="int" Nullable="true" />
+    <Property Name="MailEnableSsl" Type="bit" Nullable="true" />
+    <Property Name="MailUserName" Type="nvarchar(max)" Nullable="true" />
+    <Property Name="MailUserPassword" Type="nvarchar(max)" Nullable="true" />
+    <Property Name="ImageUser" Type="varbinary(max)" Nullable="true" />
+    <Property Name="ImageLogo" Type="varbinary(max)" Nullable="true" />
+    <Property Name="Description" Type="nvarchar(max)" Nullable="true" />
+    <Property Name="IsActive" Type="bit" Nullable="false" />
+    <Property Name="IsDelete" Type="bit" Nullable="false" />
+    <Property Name="CreateAt" Type="datetime" Nullable="true" />
+    <Property Name="CreateBy" Type="int" Nullable="true" />
+    <Property Name="UpdateAt" Type="datetime" Nullable="true" />
+    <Property Name="UpdateBy" Type="int" Nullable="true" />
+    <Property Name="DocumentFolder" Type="nvarchar" Nullable="true" MaxLength="500" />
+  </EntityType>
+  <EntityType Name="CustomerSystemModules">
+    <Key>
+      <PropertyRef Name="ID" />
+    </Key>
+    <Property Name="ID" Type="int" StoreGeneratedPattern="Identity" Nullable="false" />
+    <Property Name="CustomerSystemID" Type="int" Nullable="false" />
+    <Property Name="CenterModuleID" Type="int" Nullable="false" />
+    <Property Name="IsNew" Type="bit" Nullable="false" />
+    <Property Name="IsActive" Type="bit" Nullable="false" />
+    <Property Name="IsDelete" Type="bit" Nullable="false" />
+    <Property Name="CreateBy" Type="int" Nullable="true" />
+    <Property Name="CreateAt" Type="datetime" Nullable="true" />
+    <Property Name="UpdateBy" Type="int" Nullable="true" />
+    <Property Name="UpdateAt" Type="datetime" Nullable="true" />
+  </EntityType>
+  <EntityType Name="CustomerSystems">
+    <Key>
+      <PropertyRef Name="ID" />
+    </Key>
+    <Property Name="ID" Type="int" StoreGeneratedPattern="Identity" Nullable="false" />
+    <Property Name="CustomerID" Type="int" Nullable="false" />
+    <Property Name="CenterSystemID" Type="int" Nullable="false" />
+    <Property Name="Code" Type="nvarchar(max)" Nullable="true" />
+    <Property Name="Company" Type="nvarchar(max)" Nullable="true" />
+    <Property Name="FileID" Type="uniqueidentifier" Nullable="true" />
+    <Property Name="DataSize" Type="int" Nullable="true" />
+    <Property Name="IsNew" Type="bit" Nullable="false" />
+    <Property Name="IsUpgradeData" Type="bit" Nullable="false" />
+    <Property Name="IsUpgradeModule" Type="bit" Nullable="false" />
+    <Property Name="IsActive" Type="bit" Nullable="false" />
+    <Property Name="IsDelete" Type="bit" Nullable="false" />
+    <Property Name="DBName" Type="nvarchar(max)" Nullable="true" />
+    <Property Name="DBSource" Type="nvarchar(max)" Nullable="true" />
+    <Property Name="DBUserID" Type="nvarchar(max)" Nullable="true" />
+    <Property Name="DBPassword" Type="nvarchar(max)" Nullable="true" />
+    <Property Name="CompleteAt" Type="datetime" Nullable="true" />
+    <Property Name="CreateAt" Type="datetime" Nullable="true" />
+    <Property Name="CreateBy" Type="int" Nullable="true" />
+    <Property Name="UpdateAt" Type="datetime" Nullable="true" />
+    <Property Name="UpdateBy" Type="int" Nullable="true" />
+  </EntityType>
+  <EntityType Name="Files">
+    <Key>
+      <PropertyRef Name="ID" />
+    </Key>
+    <Property Name="ID" Type="uniqueidentifier" Nullable="false" />
+    <Property Name="Name" Type="nvarchar(max)" Nullable="true" />
+    <Property Name="Extension" Type="nvarchar(max)" Nullable="true" />
+    <Property Name="Size" Type="float" Nullable="false" />
+    <Property Name="Type" Type="nvarchar(max)" Nullable="true" />
+    <Property Name="Data" Type="varbinary(max)" Nullable="true" />
+    <Property Name="IsDeleted" Type="bit" Nullable="false" />
+    <Property Name="CreateAt" Type="datetime" Nullable="true" />
+    <Property Name="CreateBy" Type="int" Nullable="true" />
+    <Property Name="UpdateAt" Type="datetime" Nullable="true" />
+    <Property Name="UpdateBy" Type="int" Nullable="true" />
+  </EntityType>
+  <EntityType Name="ISOControls">
+    <Key>
+      <PropertyRef Name="ID" />
+    </Key>
+    <Property Name="ID" Type="int" StoreGeneratedPattern="Identity" Nullable="false" />
+    <Property Name="ISOStandardID" Type="int" Nullable="false" />
+    <Property Name="Clause" Type="nvarchar(max)" Nullable="false" />
+    <Property Name="Target" Type="nvarchar(max)" Nullable="false" />
+    <Property Name="Control" Type="nvarchar(max)" Nullable="true" />
+    <Property Name="Description" Type="nvarchar(max)" Nullable="true" />
+    <Property Name="IsDelete" Type="bit" Nullable="false" />
+    <Property Name="IsActive" Type="bit" Nullable="false" />
+    <Property Name="CreateBy" Type="int" Nullable="true" />
+    <Property Name="CreateAt" Type="datetime" Nullable="true" />
+    <Property Name="UpdateBy" Type="int" Nullable="true" />
+    <Property Name="UpdateAt" Type="datetime" Nullable="true" />
+  </EntityType>
+  <EntityType Name="ISOIndexCriterias">
+    <Key>
+      <PropertyRef Name="ID" />
+    </Key>
+    <Property Name="ID" Type="int" StoreGeneratedPattern="Identity" Nullable="false" />
+    <Property Name="ISOIndexID" Type="int" Nullable="false" />
+    <Property Name="Name" Type="nvarchar" Nullable="false" MaxLength="200" />
+    <Property Name="IsUse" Type="bit" Nullable="false" />
+    <Property Name="IsDelete" Type="bit" Nullable="false" />
+    <Property Name="Content" Type="nvarchar(max)" Nullable="true" />
+    <Property Name="CreateAt" Type="datetime" Nullable="true" />
+    <Property Name="CreateBy" Type="int" Nullable="true" />
+    <Property Name="UpdateAt" Type="datetime" Nullable="true" />
+    <Property Name="UpdateBy" Type="int" Nullable="true" />
+  </EntityType>
+  <EntityType Name="ISOIndexes">
+    <Key>
+      <PropertyRef Name="ID" />
+    </Key>
+    <Property Name="ID" Type="int" StoreGeneratedPattern="Identity" Nullable="false" />
+    <Property Name="ISOStandardID" Type="int" Nullable="false" />
+    <Property Name="Clause" Type="nvarchar(max)" Nullable="true" />
+    <Property Name="Name" Type="nvarchar(max)" Nullable="true" />
+    <Property Name="IsActive" Type="bit" Nullable="false" />
+    <Property Name="IsDelete" Type="bit" Nullable="false" />
+    <Property Name="Note" Type="nvarchar(max)" Nullable="true" />
+    <Property Name="CreateAt" Type="datetime" Nullable="true" />
+    <Property Name="CreateBy" Type="int" Nullable="true" />
+    <Property Name="UpdateAt" Type="datetime" Nullable="true" />
+    <Property Name="UpdateBy" Type="int" Nullable="true" />
+    <Property Name="ParentID" Type="int" Nullable="false" />
+    <Property Name="IsUpdateCriteria" Type="bit" Nullable="false" />
+  </EntityType>
+  <EntityType Name="ISOIndexModules">
+    <Key>
+      <PropertyRef Name="ID" />
+    </Key>
+    <Property Name="ID" Type="int" StoreGeneratedPattern="Identity" Nullable="false" />
+    <Property Name="ISOIndexID" Type="int" Nullable="false" />
+    <Property Name="CenterModuleID" Type="int" Nullable="false" />
+    <Property Name="IsUse" Type="bit" Nullable="false" />
+    <Property Name="IsDelete" Type="bit" Nullable="false" />
+    <Property Name="CreateBy" Type="int" Nullable="true" />
+    <Property Name="CreateAt" Type="datetime" Nullable="true" />
+    <Property Name="UpdateBy" Type="int" Nullable="true" />
+    <Property Name="UpdateAt" Type="datetime" Nullable="true" />
+  </EntityType>
+  <EntityType Name="ISOMeetings">
+    <Key>
+      <PropertyRef Name="ID" />
+    </Key>
+    <Property Name="ID" Type="int" StoreGeneratedPattern="Identity" Nullable="false" />
+    <Property Name="ISOStandardID" Type="int" Nullable="false" />
+    <Property Name="IsUse" Type="bit" Nullable="false" />
+    <Property Name="IsDelete" Type="bit" Nullable="false" />
+    <Property Name="Name" Type="nvarchar(max)" Nullable="true" />
+    <Property Name="Note" Type="nvarchar(max)" Nullable="true" />
+    <Property Name="CreateAt" Type="datetime" Nullable="true" />
+    <Property Name="CreateBy" Type="int" Nullable="true" />
+    <Property Name="UpdateAt" Type="datetime" Nullable="true" />
+    <Property Name="UpdateBy" Type="int" Nullable="true" />
+  </EntityType>
+  <EntityType Name="ISOStandardLibraries">
+    <Key>
+      <PropertyRef Name="ID" />
+    </Key>
+    <Property Name="ID" Type="int" StoreGeneratedPattern="Identity" Nullable="false" />
+    <Property Name="ISOStandardID" Type="int" Nullable="false" />
+    <Property Name="WebLibraryCategoryID" Type="int" Nullable="false" />
+    <Property Name="CreateAt" Type="datetime" Nullable="true" />
+    <Property Name="CreateBy" Type="int" Nullable="true" />
+    <Property Name="UpdateAt" Type="datetime" Nullable="true" />
+    <Property Name="UpdateBy" Type="int" Nullable="true" />
+  </EntityType>
+  <EntityType Name="ISOStandardModules">
+    <Key>
+      <PropertyRef Name="ID" />
+    </Key>
+    <Property Name="ID" Type="int" StoreGeneratedPattern="Identity" Nullable="false" />
+    <Property Name="ISOStandardID" Type="int" Nullable="false" />
+    <Property Name="CenterModuleID" Type="int" Nullable="true" />
+    <Property Name="IsActive" Type="bit" Nullable="false" />
+    <Property Name="IsShow" Type="bit" Nullable="false" />
+    <Property Name="IsRequired" Type="bit" Nullable="false" />
+    <Property Name="UpdateAt" Type="datetime" Nullable="true" />
+    <Property Name="UpdateBy" Type="int" Nullable="true" />
+  </EntityType>
+  <EntityType Name="ISOStandards">
+    <Key>
+      <PropertyRef Name="ID" />
+    </Key>
+    <Property Name="ID" Type="int" StoreGeneratedPattern="Identity" Nullable="false" />
+    <Property Name="Code" Type="nvarchar(max)" Nullable="true" />
+    <Property Name="Name" Type="nvarchar(max)" Nullable="true" />
+    <Property Name="IsAnnex" Type="bit" Nullable="false" />
+    <Property Name="IsActive" Type="bit" Nullable="false" />
+    <Property Name="UrlAvatar" Type="nvarchar(max)" Nullable="true" />
+    <Property Name="CreateAt" Type="datetime" Nullable="true" />
+    <Property Name="CreateBy" Type="int" Nullable="true" />
+    <Property Name="UpdateAt" Type="datetime" Nullable="true" />
+    <Property Name="UpdateBy" Type="int" Nullable="true" />
+  </EntityType>
+  <EntityType Name="Tutorials">
+    <Key>
+      <PropertyRef Name="ID" />
+    </Key>
+    <Property Name="ID" Type="int" StoreGeneratedPattern="Identity" Nullable="false" />
+    <Property Name="SystemCode" Type="nvarchar(max)" Nullable="true" />
+    <Property Name="ModuleCode" Type="nvarchar(max)" Nullable="true" />
+    <Property Name="FunctionCode" Type="nvarchar(max)" Nullable="true" />
+    <Property Name="FileID" Type="uniqueidentifier" Nullable="true" />
+    <Property Name="IsActive" Type="bit" Nullable="false" />
+    <Property Name="IsDelete" Type="bit" Nullable="false" />
+    <Property Name="CreateBy" Type="int" Nullable="true" />
+    <Property Name="CreateAt" Type="datetime" Nullable="true" />
+    <Property Name="UpdateBy" Type="int" Nullable="true" />
+    <Property Name="UpdateAt" Type="datetime" Nullable="true" />
+  </EntityType>
+  <EntityType Name="CenterDepartmentRequirmentAttachments">
+    <Key>
+      <PropertyRef Name="ID" />
+    </Key>
+    <Property Name="ID" Type="int" StoreGeneratedPattern="Identity" Nullable="false" />
+    <Property Name="FileID" Type="uniqueidentifier" Nullable="false" />
+    <Property Name="CenterDepartmentRequirmentID" Type="int" Nullable="false" />
+    <Property Name="CreateAt" Type="datetime" Nullable="true" />
+    <Property Name="CreateBy" Type="int" Nullable="true" />
+    <Property Name="UpdateAt" Type="datetime" Nullable="true" />
+    <Property Name="UpdateBy" Type="int" Nullable="true" />
+  </EntityType>
+  <EntityType Name="CenterDepartmentRequirmentCategories">
+    <Key>
+      <PropertyRef Name="ID" />
+    </Key>
+    <Property Name="ID" Type="int" StoreGeneratedPattern="Identity" Nullable="false" />
+    <Property Name="Name" Type="nvarchar(max)" Nullable="true" />
+    <Property Name="CreateAt" Type="datetime" Nullable="true" />
+    <Property Name="CreateBy" Type="int" Nullable="true" />
+    <Property Name="UpdateAt" Type="datetime" Nullable="true" />
+    <Property Name="UpdateBy" Type="int" Nullable="true" />
+  </EntityType>
+  <EntityType Name="CenterDepartmentRequirments">
+    <Key>
+      <PropertyRef Name="ID" />
+    </Key>
+    <Property Name="ID" Type="int" StoreGeneratedPattern="Identity" Nullable="false" />
+    <Property Name="CenterDepartmentRequirmentCategoryID" Type="int" Nullable="false" />
+    <Property Name="Name" Type="nvarchar(max)" Nullable="false" />
+    <Property Name="IsInner" Type="bit" Nullable="false" />
+    <Property Name="ISOStandardID" Type="int" Nullable="false" />
+    <Property Name="Description" Type="nvarchar(max)" Nullable="true" />
+    <Property Name="IsUse" Type="bit" Nullable="false" />
+    <Property Name="Content" Type="nvarchar(max)" Nullable="true" />
+    <Property Name="Scope" Type="nvarchar(max)" Nullable="true" />
+    <Property Name="Object" Type="nvarchar(max)" Nullable="true" />
+    <Property Name="CreateAt" Type="datetime" Nullable="true" />
+    <Property Name="CreateBy" Type="int" Nullable="true" />
+    <Property Name="UpdateAt" Type="datetime" Nullable="true" />
+    <Property Name="UpdateBy" Type="int" Nullable="true" />
+  </EntityType>
+  <EntityType Name="CenterAuditAnswers">
+    <Key>
+      <PropertyRef Name="ID" />
+    </Key>
+    <Property Name="ID" Type="int" StoreGeneratedPattern="Identity" Nullable="false" />
+    <Property Name="CenterAuditQuestionID" Type="int" Nullable="true" />
+    <Property Name="Answer" Type="nvarchar(max)" Nullable="true" />
+    <Property Name="IsTrue" Type="bit" Nullable="false" />
+    <Property Name="CreateAt" Type="datetime" Nullable="true" />
+    <Property Name="CreateBy" Type="int" Nullable="true" />
+    <Property Name="UpdateAt" Type="datetime" Nullable="true" />
+    <Property Name="UpdateBy" Type="int" Nullable="true" />
+  </EntityType>
+  <EntityType Name="CenterAuditCategoryQuestions">
+    <Key>
+      <PropertyRef Name="ID" />
+    </Key>
+    <Property Name="ID" Type="int" StoreGeneratedPattern="Identity" Nullable="false" />
+    <Property Name="ISONaceCodeID" Type="int" Nullable="false" />
+    <Property Name="Name" Type="nvarchar(max)" Nullable="true" />
+    <Property Name="Note" Type="nvarchar(max)" Nullable="true" />
+    <Property Name="IsUse" Type="bit" Nullable="false" />
+    <Property Name="IsDelete" Type="bit" Nullable="false" />
+    <Property Name="CreateAt" Type="datetime" Nullable="true" />
+    <Property Name="CreateBy" Type="int" Nullable="true" />
+    <Property Name="UpdateAt" Type="datetime" Nullable="true" />
+    <Property Name="UpdateBy" Type="int" Nullable="true" />
+    <Property Name="ParentID" Type="int" Nullable="false" />
+  </EntityType>
+  <EntityType Name="CenterAuditQuestions">
+    <Key>
+      <PropertyRef Name="ID" />
+    </Key>
+    <Property Name="ID" Type="int" StoreGeneratedPattern="Identity" Nullable="false" />
+    <Property Name="CenterAuditCategoryQuestionID" Type="int" Nullable="true" />
+    <Property Name="Name" Type="nvarchar(max)" Nullable="true" />
+    <Property Name="Note" Type="nvarchar(max)" Nullable="true" />
+    <Property Name="IsUse" Type="bit" Nullable="false" />
+    <Property Name="IsDelete" Type="bit" Nullable="false" />
+    <Property Name="CreateAt" Type="datetime" Nullable="true" />
+    <Property Name="CreateBy" Type="int" Nullable="true" />
+    <Property Name="UpdateAt" Type="datetime" Nullable="true" />
+    <Property Name="UpdateBy" Type="int" Nullable="true" />
+  </EntityType>
+  <EntityType Name="CenterKPICriteriaCategories">
+    <Key>
+      <PropertyRef Name="ID" />
+    </Key>
+    <Property Name="ID" Type="int" StoreGeneratedPattern="Identity" Nullable="false" />
+    <Property Name="ISONaceCodeID" Type="int" Nullable="false" />
+    <Property Name="Name" Type="nvarchar(max)" Nullable="false" />
+    <Property Name="Note" Type="nvarchar(max)" Nullable="true" />
+    <Property Name="IsUse" Type="bit" Nullable="false" />
+    <Property Name="CreateAt" Type="datetime" Nullable="true" />
+    <Property Name="CreateBy" Type="int" Nullable="true" />
+    <Property Name="UpdateAt" Type="datetime" Nullable="true" />
+    <Property Name="UpdateBy" Type="int" Nullable="true" />
+  </EntityType>
+  <EntityType Name="CenterKPICriteriaPoints">
+    <Key>
+      <PropertyRef Name="ID" />
+    </Key>
+    <Property Name="ID" Type="int" StoreGeneratedPattern="Identity" Nullable="false" />
+    <Property Name="CenterKPICriteriaID" Type="int" Nullable="false" />
+    <Property Name="Name" Type="nvarchar(max)" Nullable="false" />
+    <Property Name="Note" Type="nvarchar(max)" Nullable="false" />
+    <Property Name="Point" Type="decimal" Nullable="false" Precision="18" Scale="0" />
+    <Property Name="CreateAt" Type="datetime" Nullable="true" />
+    <Property Name="CreateBy" Type="int" Nullable="true" />
+    <Property Name="UpdateAt" Type="datetime" Nullable="true" />
+    <Property Name="UpdateBy" Type="int" Nullable="true" />
+  </EntityType>
+  <EntityType Name="CenterKPICriterias">
+    <Key>
+      <PropertyRef Name="ID" />
+    </Key>
+    <Property Name="ID" Type="int" StoreGeneratedPattern="Identity" Nullable="false" />
+    <Property Name="CenterKPICriteriaCategoryID" Type="int" Nullable="false" />
+    <Property Name="Name" Type="nvarchar(max)" Nullable="true" />
+    <Property Name="Note" Type="nvarchar(max)" Nullable="true" />
+    <Property Name="CreateAt" Type="datetime" Nullable="true" />
+    <Property Name="Factory" Type="int" Nullable="false" />
+    <Property Name="CreateBy" Type="int" Nullable="true" />
+    <Property Name="UpdateAt" Type="datetime" Nullable="true" />
+    <Property Name="UpdateBy" Type="int" Nullable="true" />
+  </EntityType>
+  <EntityType Name="ISONaceCodes">
+    <Key>
+      <PropertyRef Name="ID" />
+    </Key>
+    <Property Name="ID" Type="int" StoreGeneratedPattern="Identity" Nullable="false" />
+    <Property Name="Code" Type="nvarchar(max)" Nullable="true" />
+    <Property Name="Name" Type="nvarchar(max)" Nullable="true" />
+    <Property Name="IsActive" Type="bit" Nullable="false" />
+    <Property Name="IsDelete" Type="bit" Nullable="false" />
+    <Property Name="CreateBy" Type="int" Nullable="true" />
+    <Property Name="CreateAt" Type="datetime" Nullable="true" />
+    <Property Name="UpdateBy" Type="int" Nullable="true" />
+    <Property Name="UpdateAt" Type="datetime" Nullable="true" />
+  </EntityType>
+  <EntityType Name="ISOIndexFunctions">
+    <Key>
+      <PropertyRef Name="ID" />
+    </Key>
+    <Property Name="ID" Type="int" StoreGeneratedPattern="Identity" Nullable="false" />
+    <Property Name="ISOIndexID" Type="int" Nullable="false" />
+    <Property Name="CenterFunctionID" Type="int" Nullable="false" />
+    <Property Name="IsUse" Type="bit" Nullable="false" />
+    <Property Name="IsDelete" Type="bit" Nullable="false" />
+    <Property Name="CreateBy" Type="int" Nullable="true" />
+    <Property Name="CreateAt" Type="datetime" Nullable="true" />
+    <Property Name="UpdateBy" Type="int" Nullable="true" />
+    <Property Name="UpdateAt" Type="datetime" Nullable="true" />
+  </EntityType>
+  <Association Name="FK_CustomerSystemModules_CenterModules1">
+    <End Role="CenterModule" Type="iERPCenterModel.Store.CenterModules" Multiplicity="1" />
+    <End Role="CustomerSystemModule" Type="iERPCenterModel.Store.CustomerSystemModules" Multiplicity="*" />
+    <ReferentialConstraint>
+      <Principal Role="CenterModule">
+        <PropertyRef Name="ID" />
+      </Principal>
+      <Dependent Role="CustomerSystemModule">
+        <PropertyRef Name="CenterModuleID" />
+      </Dependent>
+    </ReferentialConstraint>
+  </Association>
+  <Association Name="FK_dbo_ISOModules_dbo_CenterModules_CenterModuleID">
+    <End Role="CenterModule" Type="iERPCenterModel.Store.CenterModules" Multiplicity="0..1" />
+    <End Role="ISOStandardModule" Type="iERPCenterModel.Store.ISOStandardModules" Multiplicity="*" />
+    <ReferentialConstraint>
+      <Principal Role="CenterModule">
+        <PropertyRef Name="ID" />
+      </Principal>
+      <Dependent Role="ISOStandardModule">
+        <PropertyRef Name="CenterModuleID" />
+      </Dependent>
+    </ReferentialConstraint>
+  </Association>
+  <Association Name="FK_ISOClauseModules_CenterModules">
+    <End Role="CenterModule" Type="iERPCenterModel.Store.CenterModules" Multiplicity="1" />
+    <End Role="ISOIndexModule" Type="iERPCenterModel.Store.ISOIndexModules" Multiplicity="*" />
+    <ReferentialConstraint>
+      <Principal Role="CenterModule">
+        <PropertyRef Name="ID" />
+      </Principal>
+      <Dependent Role="ISOIndexModule">
+        <PropertyRef Name="CenterModuleID" />
+      </Dependent>
+    </ReferentialConstraint>
+  </Association>
+  <Association Name="FK_Risk_RiskCategories">
+    <End Role="CenterRiskCategory" Type="iERPCenterModel.Store.CenterRiskCategories" Multiplicity="1" />
+    <End Role="CenterRisk" Type="iERPCenterModel.Store.CenterRisks" Multiplicity="*" />
+    <ReferentialConstraint>
+      <Principal Role="CenterRiskCategory">
+        <PropertyRef Name="ID" />
+      </Principal>
+      <Dependent Role="CenterRisk">
+        <PropertyRef Name="CenterRiskCategoryID" />
+      </Dependent>
+    </ReferentialConstraint>
+  </Association>
+  <Association Name="FK_RiskCategories_ISOStandards">
+    <End Role="ISOStandard" Type="iERPCenterModel.Store.ISOStandards" Multiplicity="1" />
+    <End Role="CenterRiskCategory" Type="iERPCenterModel.Store.CenterRiskCategories" Multiplicity="*" />
+    <ReferentialConstraint>
+      <Principal Role="ISOStandard">
+        <PropertyRef Name="ID" />
+      </Principal>
+      <Dependent Role="CenterRiskCategory">
+        <PropertyRef Name="ISOStandardID" />
+      </Dependent>
+    </ReferentialConstraint>
+  </Association>
+  <Association Name="FK_CenterRiskTreatments_CenterRiskMethods">
+    <End Role="CenterRiskMethod" Type="iERPCenterModel.Store.CenterRiskMethods" Multiplicity="1" />
+    <End Role="CenterRiskTreatment" Type="iERPCenterModel.Store.CenterRiskTreatments" Multiplicity="*" />
+    <ReferentialConstraint>
+      <Principal Role="CenterRiskMethod">
+        <PropertyRef Name="ID" />
+      </Principal>
+      <Dependent Role="CenterRiskTreatment">
+        <PropertyRef Name="CenterRiskMethodID" />
+      </Dependent>
+    </ReferentialConstraint>
+  </Association>
+  <Association Name="FK_CenterRiskTreatments_CenterRisks">
+    <End Role="CenterRisk" Type="iERPCenterModel.Store.CenterRisks" Multiplicity="1" />
+    <End Role="CenterRiskTreatment" Type="iERPCenterModel.Store.CenterRiskTreatments" Multiplicity="*" />
+    <ReferentialConstraint>
+      <Principal Role="CenterRisk">
+        <PropertyRef Name="ID" />
+      </Principal>
+      <Dependent Role="CenterRiskTreatment">
+        <PropertyRef Name="CenterRiskID" />
+      </Dependent>
+    </ReferentialConstraint>
+  </Association>
+  <Association Name="FK_CustomerSystems_CenterSystems">
+    <End Role="CenterSystem" Type="iERPCenterModel.Store.CenterSystems" Multiplicity="1" />
+    <End Role="CustomerSystem" Type="iERPCenterModel.Store.CustomerSystems" Multiplicity="*" />
+    <ReferentialConstraint>
+      <Principal Role="CenterSystem">
+        <PropertyRef Name="ID" />
+      </Principal>
+      <Dependent Role="CustomerSystem">
+        <PropertyRef Name="CenterSystemID" />
+      </Dependent>
+    </ReferentialConstraint>
+  </Association>
+  <Association Name="FK_CustomerSystemModules_CustomerSystems1">
+    <End Role="CustomerSystem" Type="iERPCenterModel.Store.CustomerSystems" Multiplicity="1" />
+    <End Role="CustomerSystemModule" Type="iERPCenterModel.Store.CustomerSystemModules" Multiplicity="*" />
+    <ReferentialConstraint>
+      <Principal Role="CustomerSystem">
+        <PropertyRef Name="ID" />
+      </Principal>
+      <Dependent Role="CustomerSystemModule">
+        <PropertyRef Name="CustomerSystemID" />
+      </Dependent>
+    </ReferentialConstraint>
+  </Association>
+  <Association Name="FK_CustomerSystems_Files">
+    <End Role="File" Type="iERPCenterModel.Store.Files" Multiplicity="0..1" />
+    <End Role="CustomerSystem" Type="iERPCenterModel.Store.CustomerSystems" Multiplicity="*" />
+    <ReferentialConstraint>
+      <Principal Role="File">
+        <PropertyRef Name="ID" />
+      </Principal>
+      <Dependent Role="CustomerSystem">
+        <PropertyRef Name="FileID" />
+      </Dependent>
+    </ReferentialConstraint>
+  </Association>
+  <Association Name="FK_Tutorials_AttachmentFiles">
+    <End Role="File" Type="iERPCenterModel.Store.Files" Multiplicity="0..1" />
+    <End Role="Tutorial" Type="iERPCenterModel.Store.Tutorials" Multiplicity="*" />
+    <ReferentialConstraint>
+      <Principal Role="File">
+        <PropertyRef Name="ID" />
+      </Principal>
+      <Dependent Role="Tutorial">
+        <PropertyRef Name="FileID" />
+      </Dependent>
+    </ReferentialConstraint>
+  </Association>
+  <Association Name="FK_RiskTempControls_ISOStandards">
+    <End Role="ISOStandard" Type="iERPCenterModel.Store.ISOStandards" Multiplicity="1" />
+    <End Role="ISOControl" Type="iERPCenterModel.Store.ISOControls" Multiplicity="*" />
+    <ReferentialConstraint>
+      <Principal Role="ISOStandard">
+        <PropertyRef Name="ID" />
+      </Principal>
+      <Dependent Role="ISOControl">
+        <PropertyRef Name="ISOStandardID" />
+      </Dependent>
+    </ReferentialConstraint>
+  </Association>
+  <Association Name="FK_ISOClauseCriterias_ISOClauses">
+    <End Role="ISOIndex" Type="iERPCenterModel.Store.ISOIndexes" Multiplicity="1" />
+    <End Role="ISOIndexCriteria" Type="iERPCenterModel.Store.ISOIndexCriterias" Multiplicity="*" />
+    <ReferentialConstraint>
+      <Principal Role="ISOIndex">
+        <PropertyRef Name="ID" />
+      </Principal>
+      <Dependent Role="ISOIndexCriteria">
+        <PropertyRef Name="ISOIndexID" />
+      </Dependent>
+    </ReferentialConstraint>
+  </Association>
+  <Association Name="FK_dbo_ISOStandards_dbo_ISOes_ISOID">
+    <End Role="ISOStandard" Type="iERPCenterModel.Store.ISOStandards" Multiplicity="1">
+      <OnDelete Action="Cascade" />
+    </End>
+    <End Role="ISOIndex" Type="iERPCenterModel.Store.ISOIndexes" Multiplicity="*" />
+    <ReferentialConstraint>
+      <Principal Role="ISOStandard">
+        <PropertyRef Name="ID" />
+      </Principal>
+      <Dependent Role="ISOIndex">
+        <PropertyRef Name="ISOStandardID" />
+      </Dependent>
+    </ReferentialConstraint>
+  </Association>
+  <Association Name="FK_ISOClauseModules_ISOClauses">
+    <End Role="ISOIndex" Type="iERPCenterModel.Store.ISOIndexes" Multiplicity="1" />
+    <End Role="ISOIndexModule" Type="iERPCenterModel.Store.ISOIndexModules" Multiplicity="*" />
+    <ReferentialConstraint>
+      <Principal Role="ISOIndex">
+        <PropertyRef Name="ID" />
+      </Principal>
+      <Dependent Role="ISOIndexModule">
+        <PropertyRef Name="ISOIndexID" />
+      </Dependent>
+    </ReferentialConstraint>
+  </Association>
+  <Association Name="FK_dbo_ISOMeetings_dbo_ISOes_ISOID">
+    <End Role="ISOStandard" Type="iERPCenterModel.Store.ISOStandards" Multiplicity="1">
+      <OnDelete Action="Cascade" />
+    </End>
+    <End Role="ISOMeeting" Type="iERPCenterModel.Store.ISOMeetings" Multiplicity="*" />
+    <ReferentialConstraint>
+      <Principal Role="ISOStandard">
+        <PropertyRef Name="ID" />
+      </Principal>
+      <Dependent Role="ISOMeeting">
+        <PropertyRef Name="ISOStandardID" />
+      </Dependent>
+    </ReferentialConstraint>
+  </Association>
+  <Association Name="FK_ISOStandardLibraries_ISOStandards">
+    <End Role="ISOStandard" Type="iERPCenterModel.Store.ISOStandards" Multiplicity="1" />
+    <End Role="ISOStandardLibrary" Type="iERPCenterModel.Store.ISOStandardLibraries" Multiplicity="*" />
+    <ReferentialConstraint>
+      <Principal Role="ISOStandard">
+        <PropertyRef Name="ID" />
+      </Principal>
+      <Dependent Role="ISOStandardLibrary">
+        <PropertyRef Name="ISOStandardID" />
+      </Dependent>
+    </ReferentialConstraint>
+  </Association>
+  <Association Name="FK_dbo_ISOModules_dbo_ISOes_ISOID">
+    <End Role="ISOStandard" Type="iERPCenterModel.Store.ISOStandards" Multiplicity="1">
+      <OnDelete Action="Cascade" />
+    </End>
+    <End Role="ISOStandardModule" Type="iERPCenterModel.Store.ISOStandardModules" Multiplicity="*" />
+    <ReferentialConstraint>
+      <Principal Role="ISOStandard">
+        <PropertyRef Name="ID" />
+      </Principal>
+      <Dependent Role="ISOStandardModule">
+        <PropertyRef Name="ISOStandardID" />
+      </Dependent>
+    </ReferentialConstraint>
+  </Association>
+  <Association Name="FK_DepartmentRequirmentAttachments_DepartmentRequirments">
+    <End Role="CenterDepartmentRequirment" Type="iERPCenterModel.Store.CenterDepartmentRequirments" Multiplicity="1" />
+    <End Role="CenterDepartmentRequirmentAttachment" Type="iERPCenterModel.Store.CenterDepartmentRequirmentAttachments" Multiplicity="*" />
+    <ReferentialConstraint>
+      <Principal Role="CenterDepartmentRequirment">
+        <PropertyRef Name="ID" />
+      </Principal>
+      <Dependent Role="CenterDepartmentRequirmentAttachment">
+        <PropertyRef Name="CenterDepartmentRequirmentID" />
+      </Dependent>
+    </ReferentialConstraint>
+  </Association>
+  <Association Name="FK_CenterDepartmentRequirments_CenterDepartmentRequirmentCategories">
+    <End Role="CenterDepartmentRequirmentCategory" Type="iERPCenterModel.Store.CenterDepartmentRequirmentCategories" Multiplicity="1" />
+    <End Role="CenterDepartmentRequirment" Type="iERPCenterModel.Store.CenterDepartmentRequirments" Multiplicity="*" />
+    <ReferentialConstraint>
+      <Principal Role="CenterDepartmentRequirmentCategory">
+        <PropertyRef Name="ID" />
+      </Principal>
+      <Dependent Role="CenterDepartmentRequirment">
+        <PropertyRef Name="CenterDepartmentRequirmentCategoryID" />
+      </Dependent>
+    </ReferentialConstraint>
+  </Association>
+  <Association Name="FK_CenterDepartmentRequirments_ISOStandards">
+    <End Role="ISOStandard" Type="iERPCenterModel.Store.ISOStandards" Multiplicity="1" />
+    <End Role="CenterDepartmentRequirment" Type="iERPCenterModel.Store.CenterDepartmentRequirments" Multiplicity="*" />
+    <ReferentialConstraint>
+      <Principal Role="ISOStandard">
+        <PropertyRef Name="ID" />
+      </Principal>
+      <Dependent Role="CenterDepartmentRequirment">
+        <PropertyRef Name="ISOStandardID" />
+      </Dependent>
+    </ReferentialConstraint>
+  </Association>
+  <Association Name="FK_CenterAuditAnswers_CenterAuditQuestions">
+    <End Role="CenterAuditQuestion" Type="iERPCenterModel.Store.CenterAuditQuestions" Multiplicity="0..1" />
+    <End Role="CenterAuditAnswer" Type="iERPCenterModel.Store.CenterAuditAnswers" Multiplicity="*" />
+    <ReferentialConstraint>
+      <Principal Role="CenterAuditQuestion">
+        <PropertyRef Name="ID" />
+      </Principal>
+      <Dependent Role="CenterAuditAnswer">
+        <PropertyRef Name="CenterAuditQuestionID" />
+      </Dependent>
+    </ReferentialConstraint>
+  </Association>
+  <Association Name="FK_CenterAuditQuestions_CenterAuditCategoryQuestions">
+    <End Role="CenterAuditCategoryQuestion" Type="iERPCenterModel.Store.CenterAuditCategoryQuestions" Multiplicity="0..1" />
+    <End Role="CenterAuditQuestion" Type="iERPCenterModel.Store.CenterAuditQuestions" Multiplicity="*" />
+    <ReferentialConstraint>
+      <Principal Role="CenterAuditCategoryQuestion">
+        <PropertyRef Name="ID" />
+      </Principal>
+      <Dependent Role="CenterAuditQuestion">
+        <PropertyRef Name="CenterAuditCategoryQuestionID" />
+      </Dependent>
+    </ReferentialConstraint>
+  </Association>
+  <Association Name="FK_CenterKPICriterias_CenterKPICriteriaCategories">
+    <End Role="CenterKPICriteriaCategory" Type="iERPCenterModel.Store.CenterKPICriteriaCategories" Multiplicity="1" />
+    <End Role="CenterKPICriteria" Type="iERPCenterModel.Store.CenterKPICriterias" Multiplicity="*" />
+    <ReferentialConstraint>
+      <Principal Role="CenterKPICriteriaCategory">
+        <PropertyRef Name="ID" />
+      </Principal>
+      <Dependent Role="CenterKPICriteria">
+        <PropertyRef Name="CenterKPICriteriaCategoryID" />
+      </Dependent>
+    </ReferentialConstraint>
+  </Association>
+  <Association Name="FK_CenterKPICriteriaPoints_CenterKPICriterias">
+    <End Role="CenterKPICriteria" Type="iERPCenterModel.Store.CenterKPICriterias" Multiplicity="1" />
+    <End Role="CenterKPICriteriaPoint" Type="iERPCenterModel.Store.CenterKPICriteriaPoints" Multiplicity="*" />
+    <ReferentialConstraint>
+      <Principal Role="CenterKPICriteria">
+        <PropertyRef Name="ID" />
+      </Principal>
+      <Dependent Role="CenterKPICriteriaPoint">
+        <PropertyRef Name="CenterKPICriteriaID" />
+      </Dependent>
+    </ReferentialConstraint>
+  </Association>
+  <Association Name="FK_CenterAuditCategoryQuestions_ISONaceCodes">
+    <End Role="ISONaceCode" Type="iERPCenterModel.Store.ISONaceCodes" Multiplicity="1" />
+    <End Role="CenterAuditCategoryQuestion" Type="iERPCenterModel.Store.CenterAuditCategoryQuestions" Multiplicity="*" />
+    <ReferentialConstraint>
+      <Principal Role="ISONaceCode">
+        <PropertyRef Name="ID" />
+      </Principal>
+      <Dependent Role="CenterAuditCategoryQuestion">
+        <PropertyRef Name="ISONaceCodeID" />
+      </Dependent>
+    </ReferentialConstraint>
+  </Association>
+  <Association Name="FK_CenterKPICriteriaCategories_ISONaceCodes">
+    <End Role="ISONaceCode" Type="iERPCenterModel.Store.ISONaceCodes" Multiplicity="1" />
+    <End Role="CenterKPICriteriaCategory" Type="iERPCenterModel.Store.CenterKPICriteriaCategories" Multiplicity="*" />
+    <ReferentialConstraint>
+      <Principal Role="ISONaceCode">
+        <PropertyRef Name="ID" />
+      </Principal>
+      <Dependent Role="CenterKPICriteriaCategory">
+        <PropertyRef Name="ISONaceCodeID" />
+      </Dependent>
+    </ReferentialConstraint>
+  </Association>
+  <Association Name="FK_ISOIndexFunctions_CenterFunctions">
+    <End Role="CenterFunction" Type="iERPCenterModel.Store.CenterFunctions" Multiplicity="1" />
+    <End Role="ISOIndexFunction" Type="iERPCenterModel.Store.ISOIndexFunctions" Multiplicity="*" />
+    <ReferentialConstraint>
+      <Principal Role="CenterFunction">
+        <PropertyRef Name="ID" />
+      </Principal>
+      <Dependent Role="ISOIndexFunction">
+        <PropertyRef Name="CenterFunctionID" />
+      </Dependent>
+    </ReferentialConstraint>
+  </Association>
+  <Association Name="FK_ISOIndexFunctions_ISOIndexes">
+    <End Role="ISOIndex" Type="iERPCenterModel.Store.ISOIndexes" Multiplicity="1" />
+    <End Role="ISOIndexFunction" Type="iERPCenterModel.Store.ISOIndexFunctions" Multiplicity="*" />
+    <ReferentialConstraint>
+      <Principal Role="ISOIndex">
+        <PropertyRef Name="ID" />
+      </Principal>
+      <Dependent Role="ISOIndexFunction">
+        <PropertyRef Name="ISOIndexID" />
+      </Dependent>
+    </ReferentialConstraint>
+  </Association>
+</Schema>

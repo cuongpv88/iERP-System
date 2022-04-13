@@ -1,0 +1,677 @@
+<?xml version="1.0" encoding="utf-8"?>
+<edmx:Edmx Version="3.0" xmlns:edmx="http://schemas.microsoft.com/ado/2009/11/edmx">
+ <!-- EF Designer content (DO NOT EDIT MANUALLY BELOW HERE) -->
+  <edmx:Designer xmlns="http://schemas.microsoft.com/ado/2009/11/edmx">
+    <!-- Diagram content (shape and connector positions) -->
+    <edmx:Diagrams>
+      <Diagram DiagramId="8cdb771bcf3744fcbcf6928b27674baf" Name="Diagram1" ZoomLevel="29">
+        <EntityTypeShape EntityType="iERPBusinessModel.ReportTable" Width="1.5" PointX="26.875" PointY="21.125" />
+        <AssociationConnector Association="iERPBusinessModel.FK_ReportTables_Reports" />
+        <EntityTypeShape EntityType="iERPBusinessModel.AccountingDebtType" Width="1.5" PointX="0.75" PointY="7.75" />
+        <EntityTypeShape EntityType="iERPBusinessModel.AccountingPaymentPlan" Width="1.5" PointX="17.25" PointY="148.5" />
+        <EntityTypeShape EntityType="iERPBusinessModel.AccountingPayment" Width="1.5" PointX="12" PointY="120.5" />
+        <EntityTypeShape EntityType="iERPBusinessModel.AccountingReasonSpending" Width="1.5" PointX="2.75" PointY="7.75" />
+        <EntityTypeShape EntityType="iERPBusinessModel.AccountingSpendingBillDetail" Width="1.5" PointX="5.75" PointY="13.75" />
+        <EntityTypeShape EntityType="iERPBusinessModel.AccountingSpendingBill" Width="1.5" PointX="7.75" PointY="13.75" />
+        <EntityTypeShape EntityType="iERPBusinessModel.AccountingSuggestAdvance" Width="1.5" PointX="5.75" PointY="18.75" />
+        <EntityTypeShape EntityType="iERPBusinessModel.AttachmentFile" Width="1.5" PointX="0.75" PointY="151.875" />
+        <EntityTypeShape EntityType="iERPBusinessModel.AuditResult" Width="1.5" PointX="25.5" PointY="193.25" />
+        <EntityTypeShape EntityType="iERPBusinessModel.Audit" Width="1.5" PointX="12" PointY="240.125" />
+        <EntityTypeShape EntityType="iERPBusinessModel.BusinessAction" Width="1.5" PointX="7.75" PointY="18.75" />
+        <EntityTypeShape EntityType="iERPBusinessModel.BusinessFunction" Width="1.5" PointX="15.75" PointY="18.75" />
+        <EntityTypeShape EntityType="iERPBusinessModel.BusinessModule" Width="1.5" PointX="17.75" PointY="18.75" />
+        <EntityTypeShape EntityType="iERPBusinessModel.CalendarCategory" Width="1.5" PointX="8.25" PointY="269" />
+        <EntityTypeShape EntityType="iERPBusinessModel.CalendarOverride" Width="1.5" PointX="10.5" PointY="268.625" />
+        <EntityTypeShape EntityType="iERPBusinessModel.CalendarTimeOverride" Width="1.5" PointX="12.75" PointY="272" />
+        <EntityTypeShape EntityType="iERPBusinessModel.Chat" Width="1.5" PointX="5.25" PointY="317.625" />
+        <EntityTypeShape EntityType="iERPBusinessModel.CommonCity" Width="1.5" PointX="19.75" PointY="0.75" />
+        <EntityTypeShape EntityType="iERPBusinessModel.CommonCountry" Width="1.5" PointX="9.75" PointY="19.75" />
+        <EntityTypeShape EntityType="iERPBusinessModel.CustomerAssess" Width="1.5" PointX="14.25" PointY="248.875" />
+        <EntityTypeShape EntityType="iERPBusinessModel.CustomerAssessObject" Width="1.5" PointX="19.5" PointY="267.5" />
+        <EntityTypeShape EntityType="iERPBusinessModel.CustomerAssessResult" Width="1.5" PointX="20.5" PointY="255.5" />
+        <EntityTypeShape EntityType="iERPBusinessModel.CustomerCampaignAudit" Width="1.5" PointX="20.25" PointY="241.75" />
+        <EntityTypeShape EntityType="iERPBusinessModel.CustomerCampaignPlan" Width="1.5" PointX="27.25" PointY="229.625" />
+        <EntityTypeShape EntityType="iERPBusinessModel.CustomerCampaign" Width="1.5" PointX="18" PointY="281.25" />
+        <EntityTypeShape EntityType="iERPBusinessModel.CustomerCampaignTarget" Width="1.5" PointX="25.25" PointY="233.75" />
+        <EntityTypeShape EntityType="iERPBusinessModel.CustomerCareObject" Width="1.5" PointX="17" PointY="158.25" />
+        <EntityTypeShape EntityType="iERPBusinessModel.CustomerCareResult" Width="1.5" PointX="13" PointY="14.875" />
+        <EntityTypeShape EntityType="iERPBusinessModel.CustomerCare" Width="1.5" PointX="10.75" PointY="14.5" />
+        <EntityTypeShape EntityType="iERPBusinessModel.CustomerCategory" Width="1.5" PointX="6" PointY="284.875" />
+        <EntityTypeShape EntityType="iERPBusinessModel.CustomerCategoryCustomer" Width="1.5" PointX="9.75" PointY="211.25" />
+        <EntityTypeShape EntityType="iERPBusinessModel.CustomerCategoryDepartment" Width="1.5" PointX="8.25" PointY="252.5" />
+        <EntityTypeShape EntityType="iERPBusinessModel.CustomerContactCalendar" Width="1.5" PointX="14.75" PointY="158.125" />
+        <EntityTypeShape EntityType="iERPBusinessModel.CustomerContactForm" Width="1.5" PointX="1.5" PointY="174" />
+        <EntityTypeShape EntityType="iERPBusinessModel.CustomerContactHistory" Width="1.5" PointX="3.75" PointY="173.375" />
+        <EntityTypeShape EntityType="iERPBusinessModel.CustomerContactHistoryAttachmentFile" Width="1.5" PointX="6" PointY="154.375" />
+        <EntityTypeShape EntityType="iERPBusinessModel.CustomerContact" Width="1.5" PointX="6" PointY="158.375" />
+        <EntityTypeShape EntityType="iERPBusinessModel.CustomerContractAttachmentFile" Width="1.5" PointX="12" PointY="146.375" />
+        <EntityTypeShape EntityType="iERPBusinessModel.CustomerContract" Width="1.5" PointX="9.75" PointY="136.25" />
+        <EntityTypeShape EntityType="iERPBusinessModel.CustomerCriteriaCategory" Width="1.5" PointX="12" PointY="276.375" />
+        <EntityTypeShape EntityType="iERPBusinessModel.CustomerCriteria" Width="1.5" PointX="18.25" PointY="288.25" />
+        <EntityTypeShape EntityType="iERPBusinessModel.CustomerFeedback" Width="1.5" PointX="9.75" PointY="87.375" />
+        <EntityTypeShape EntityType="iERPBusinessModel.CustomerOrderAttachmentFile" Width="1.5" PointX="9" PointY="162.375" />
+        <EntityTypeShape EntityType="iERPBusinessModel.CustomerOrder" Width="1.5" PointX="6.75" PointY="243.375" />
+        <EntityTypeShape EntityType="iERPBusinessModel.Customer" Width="1.5" PointX="7.5" PointY="136.375" />
+        <EntityTypeShape EntityType="iERPBusinessModel.CustomerSurveyObject" Width="1.5" PointX="19" PointY="154" />
+        <EntityTypeShape EntityType="iERPBusinessModel.CustomerSurveyQuestion" Width="1.5" PointX="13" PointY="8" />
+        <EntityTypeShape EntityType="iERPBusinessModel.CustomerSurveyResult" Width="1.5" PointX="15.25" PointY="8.625" />
+        <EntityTypeShape EntityType="iERPBusinessModel.CustomerSurvey" Width="1.5" PointX="10.75" PointY="8" />
+        <EntityTypeShape EntityType="iERPBusinessModel.CustomerType" Width="1.5" PointX="11.75" PointY="19.75" />
+        <EntityTypeShape EntityType="iERPBusinessModel.DepartmentBroadCategory" Width="1.5" PointX="17.75" PointY="7.125" />
+        <EntityTypeShape EntityType="iERPBusinessModel.DepartmentBroad" Width="1.5" PointX="20" PointY="7" />
+        <EntityTypeShape EntityType="iERPBusinessModel.DepartmentLegalAttachment" Width="1.5" PointX="12" PointY="154.375" />
+        <EntityTypeShape EntityType="iERPBusinessModel.DepartmentLegalAuditResult" Width="1.5" PointX="25.5" PointY="211.75" />
+        <EntityTypeShape EntityType="iERPBusinessModel.DepartmentLegal" Width="1.5" PointX="9.75" PointY="172.75" />
+        <EntityTypeShape EntityType="iERPBusinessModel.DepartmentPolicy" Width="1.5" PointX="0.75" PointY="160.875" />
+        <EntityTypeShape EntityType="iERPBusinessModel.DepartmentPolicyAttachment" Width="1.5" PointX="3" PointY="148.375" />
+        <EntityTypeShape EntityType="iERPBusinessModel.DepartmentRegulatory" Width="1.5" PointX="6.75" PointY="130.5" />
+        <EntityTypeShape EntityType="iERPBusinessModel.DepartmentRegulatoryAttachment" Width="1.5" PointX="9" PointY="150.375" />
+        <EntityTypeShape EntityType="iERPBusinessModel.DepartmentRegulatoryAuditResult" Width="1.5" PointX="22.5" PointY="192.625" />
+        <EntityTypeShape EntityType="iERPBusinessModel.DepartmentRequirmentAttachment" Width="1.5" PointX="3" PointY="160.375" />
+        <EntityTypeShape EntityType="iERPBusinessModel.DepartmentRequirmentAuditResult" Width="1.5" PointX="22.5" PointY="215.75" />
+        <EntityTypeShape EntityType="iERPBusinessModel.DepartmentRequirment" Width="1.5" PointX="0.75" PointY="178.75" />
+        <EntityTypeShape EntityType="iERPBusinessModel.DispatchCategory" Width="1.5" PointX="4.5" PointY="92.25" />
+        <EntityTypeShape EntityType="iERPBusinessModel.DispatchGoAttachmentFile" Width="1.5" PointX="9" PointY="158.375" />
+        <EntityTypeShape EntityType="iERPBusinessModel.DispatchGoCC" Width="1.5" PointX="5.25" PointY="229.75" />
+        <EntityTypeShape EntityType="iERPBusinessModel.DispatchGoDepartment" Width="1.5" PointX="9" PointY="58" />
+        <EntityTypeShape EntityType="iERPBusinessModel.DispatchGoEmployee" Width="1.5" PointX="9" PointY="68.125" />
+        <EntityTypeShape EntityType="iERPBusinessModel.DispatchGo" Width="1.5" PointX="6.75" PointY="87.5" />
+        <EntityTypeShape EntityType="iERPBusinessModel.DispatchGoOutSide" Width="1.5" PointX="9" PointY="62.25" />
+        <EntityTypeShape EntityType="iERPBusinessModel.DispatchGoTask" Width="1.5" PointX="19.5" PointY="225.375" />
+        <EntityTypeShape EntityType="iERPBusinessModel.DispatchMethod" Width="1.5" PointX="4.5" PointY="96.125" />
+        <EntityTypeShape EntityType="iERPBusinessModel.DispatchSecurity" Width="1.5" PointX="4.5" PointY="84.375" />
+        <EntityTypeShape EntityType="iERPBusinessModel.DispatchToAttachmentFile" Width="1.5" PointX="12" PointY="162.375" />
+        <EntityTypeShape EntityType="iERPBusinessModel.DispatchToCC" Width="1.5" PointX="8.25" PointY="233.75" />
+        <EntityTypeShape EntityType="iERPBusinessModel.DispatchToDepartment" Width="1.5" PointX="12" PointY="204.25" />
+        <EntityTypeShape EntityType="iERPBusinessModel.DispatchToEmployee" Width="1.5" PointX="12" PointY="208.125" />
+        <EntityTypeShape EntityType="iERPBusinessModel.DispatchTo" Width="1.5" PointX="9.75" PointY="195" />
+        <EntityTypeShape EntityType="iERPBusinessModel.DispatchToTask" Width="1.5" PointX="22.5" PointY="229.375" />
+        <EntityTypeShape EntityType="iERPBusinessModel.DispatchUrgency" Width="1.5" PointX="4.5" PointY="88.25" />
+        <EntityTypeShape EntityType="iERPBusinessModel.DocumentAttachmentFile" Width="1.5" PointX="6" PointY="150.375" />
+        <EntityTypeShape EntityType="iERPBusinessModel.DocumentAttachment" Width="1.5" PointX="6" PointY="63.75" />
+        <EntityTypeShape EntityType="iERPBusinessModel.DocumentCategory" Width="1.5" PointX="1.5" PointY="129.25" />
+        <EntityTypeShape EntityType="iERPBusinessModel.DocumentDistribution" Width="1.5" PointX="6" PointY="58" />
+        <EntityTypeShape EntityType="iERPBusinessModel.DocumentRequirement" Width="1.5" PointX="6" PointY="51.625" />
+        <EntityTypeShape EntityType="iERPBusinessModel.Document" Width="1.5" PointX="3.75" PointY="124.625" />
+        <EntityTypeShape EntityType="iERPBusinessModel.DocumentSecurity" Width="1.5" PointX="1.5" PointY="125.25" />
+        <EntityTypeShape EntityType="iERPBusinessModel.DocumentTask" Width="1.5" PointX="16.5" PointY="261.625" />
+        <EntityTypeShape EntityType="iERPBusinessModel.EquipmentCalibration" Width="1.5" PointX="9" PointY="205.875" />
+        <EntityTypeShape EntityType="iERPBusinessModel.EquipmentMeasureAttachmentFile" Width="1.5" PointX="12" PointY="150.375" />
+        <EntityTypeShape EntityType="iERPBusinessModel.EquipmentMeasureCalibrationResult" Width="1.5" PointX="13.5" PointY="221.375" />
+        <EntityTypeShape EntityType="iERPBusinessModel.EquipmentMeasureCalibration" Width="1.5" PointX="11.25" PointY="222.875" />
+        <EntityTypeShape EntityType="iERPBusinessModel.EquipmentMeasureCategory" Width="1.5" PointX="7.5" PointY="124.125" />
+        <EntityTypeShape EntityType="iERPBusinessModel.EquipmentMeasureDepartment" Width="1.5" PointX="12" PointY="188.625" />
+        <EntityTypeShape EntityType="iERPBusinessModel.EquipmentMeasure" Width="1.5" PointX="9.75" PointY="121.875" />
+        <EntityTypeShape EntityType="iERPBusinessModel.EquipmentProductionAttach" Width="1.5" PointX="6" PointY="67.25" />
+        <EntityTypeShape EntityType="iERPBusinessModel.EquipmentProductionAttachmentFile" Width="1.5" PointX="6" PointY="146.375" />
+        <EntityTypeShape EntityType="iERPBusinessModel.EquipmentProductionCategory" Width="1.5" PointX="1.5" PointY="136" />
+        <EntityTypeShape EntityType="iERPBusinessModel.EquipmentProductionDepartment" Width="1.5" PointX="12.25" PointY="199.75" />
+        <EntityTypeShape EntityType="iERPBusinessModel.EquipmentProductionError" Width="1.5" PointX="8.25" PointY="237.5" />
+        <EntityTypeShape EntityType="iERPBusinessModel.EquipmentProductionHistory" Width="1.5" PointX="8.25" PointY="219.5" />
+        <EntityTypeShape EntityType="iERPBusinessModel.EquipmentProductionMaintain" Width="1.5" PointX="12.25" PointY="194.625" />
+        <EntityTypeShape EntityType="iERPBusinessModel.EquipmentProduction" Width="1.5" PointX="3.75" PointY="134.125" />
+        <EntityTypeShape EntityType="iERPBusinessModel.HumanAbsent" Width="1.5" PointX="18" PointY="13.125" />
+        <EntityTypeShape EntityType="iERPBusinessModel.HumanAbsentType" Width="1.5" PointX="15.75" PointY="14.375" />
+        <EntityTypeShape EntityType="iERPBusinessModel.HumanAnswer" Width="1.5" PointX="22.5" PointY="237.375" />
+        <EntityTypeShape EntityType="iERPBusinessModel.HumanAuditCriteriaCategory" Width="1.5" PointX="7.75" PointY="1.125" />
+        <EntityTypeShape EntityType="iERPBusinessModel.HumanAuditCriteriaPoint" Width="1.5" PointX="12.25" PointY="1.125" />
+        <EntityTypeShape EntityType="iERPBusinessModel.HumanAuditCriteria" Width="1.5" PointX="10" PointY="1" />
+        <EntityTypeShape EntityType="iERPBusinessModel.HumanAuditDepartment" Width="1.5" PointX="0.75" PointY="214.5" />
+        <EntityTypeShape EntityType="iERPBusinessModel.HumanAuditGradationCriteriaPoint" Width="1.5" PointX="7.5" PointY="280.5" />
+        <EntityTypeShape EntityType="iERPBusinessModel.HumanAuditGradationCriteria" Width="1.5" PointX="5.25" PointY="280.25" />
+        <EntityTypeShape EntityType="iERPBusinessModel.HumanAuditGradationRole" Width="1.5" PointX="3" PointY="211.125" />
+        <EntityTypeShape EntityType="iERPBusinessModel.HumanAuditGradation" Width="1.5" PointX="1.5" PointY="203.5" />
+        <EntityTypeShape EntityType="iERPBusinessModel.HumanAuditLevel" Width="1.5" PointX="3" PointY="219" />
+        <EntityTypeShape EntityType="iERPBusinessModel.HumanAuditTickResultBonusScore" Width="1.5" PointX="7.5" PointY="211.375" />
+        <EntityTypeShape EntityType="iERPBusinessModel.HumanAuditTickResult" Width="1.5" PointX="7.5" PointY="215.625" />
+        <EntityTypeShape EntityType="iERPBusinessModel.HumanAuditTick" Width="1.5" PointX="5.25" PointY="223.25" />
+        <EntityTypeShape EntityType="iERPBusinessModel.HumanCategoryQuestion" Width="1.5" PointX="3.75" PointY="268.25" />
+        <EntityTypeShape EntityType="iERPBusinessModel.HumanDepartment" Width="1.5" PointX="6" PointY="249" />
+        <EntityTypeShape EntityType="iERPBusinessModel.HumanEmployeeAudit" Width="1.5" PointX="8.25" PointY="229.375" />
+        <EntityTypeShape EntityType="iERPBusinessModel.HumanEmployee" Width="1.5" PointX="3" PointY="225.625" />
+        <EntityTypeShape EntityType="iERPBusinessModel.HumanEmployeeTimeKeeping" Width="1.5" PointX="19.75" PointY="18.75" />
+        <EntityTypeShape EntityType="iERPBusinessModel.HumanOrganization" Width="1.5" PointX="8.25" PointY="225.5" />
+        <EntityTypeShape EntityType="iERPBusinessModel.HumanPermission" Width="1.5" PointX="3" PointY="188.125" />
+        <EntityTypeShape EntityType="iERPBusinessModel.HumanPhaseAudit" Width="1.5" PointX="6" PointY="267.5" />
+        <EntityTypeShape EntityType="iERPBusinessModel.HumanProfileAssess" Width="1.5" PointX="5.25" PointY="193.5" />
+        <EntityTypeShape EntityType="iERPBusinessModel.HumanProfileAttachment" Width="1.5" PointX="5.25" PointY="189.375" />
+        <EntityTypeShape EntityType="iERPBusinessModel.HumanProfileCertificate" Width="1.5" PointX="5.25" PointY="210.75" />
+        <EntityTypeShape EntityType="iERPBusinessModel.HumanProfileContract" Width="1.5" PointX="5.25" PointY="340.25" />
+        <EntityTypeShape EntityType="iERPBusinessModel.HumanProfileCuriculmViate" Width="1.5" PointX="5.25" PointY="344.375" />
+        <EntityTypeShape EntityType="iERPBusinessModel.HumanProfileDiploma" Width="1.5" PointX="5.25" PointY="299.375" />
+        <EntityTypeShape EntityType="iERPBusinessModel.HumanProfileDiscipline" Width="1.5" PointX="5.25" PointY="332.125" />
+        <EntityTypeShape EntityType="iERPBusinessModel.HumanProfileInsurance" Width="1.5" PointX="5.25" PointY="197.75" />
+        <EntityTypeShape EntityType="iERPBusinessModel.HumanProfileRelationship" Width="1.5" PointX="5.25" PointY="206.125" />
+        <EntityTypeShape EntityType="iERPBusinessModel.HumanProfileReward" Width="1.5" PointX="5.25" PointY="309.5" />
+        <EntityTypeShape EntityType="iERPBusinessModel.HumanProfileSalary" Width="1.5" PointX="5.25" PointY="262.75" />
+        <EntityTypeShape EntityType="iERPBusinessModel.HumanProfileTraining" Width="1.5" PointX="5.25" PointY="304.75" />
+        <EntityTypeShape EntityType="iERPBusinessModel.HumanProfileWorkExperience" Width="1.5" PointX="5.25" PointY="336" />
+        <EntityTypeShape EntityType="iERPBusinessModel.HumanProfileWorkTrialResult" Width="1.5" PointX="7.5" PointY="322.5" />
+        <EntityTypeShape EntityType="iERPBusinessModel.HumanProfileWorkTrial" Width="1.5" PointX="5.25" PointY="321.25" />
+        <EntityTypeShape EntityType="iERPBusinessModel.HumanQuestion" Width="1.5" PointX="14.25" PointY="237.125" />
+        <EntityTypeShape EntityType="iERPBusinessModel.HumanRecruitmentCriteria" Width="1.5" PointX="3" PointY="198.625" />
+        <EntityTypeShape EntityType="iERPBusinessModel.HumanRecruitmentInterview" Width="1.5" PointX="24.75" PointY="201.25" />
+        <EntityTypeShape EntityType="iERPBusinessModel.HumanRecruitmentPlanInterview" Width="1.5" PointX="22.5" PointY="180.25" />
+        <EntityTypeShape EntityType="iERPBusinessModel.HumanRecruitmentPlanRequirement" Width="1.5" PointX="22.5" PointY="201.5" />
+        <EntityTypeShape EntityType="iERPBusinessModel.HumanRecruitmentPlan" Width="1.5" PointX="17.25" PointY="208.375" />
+        <EntityTypeShape EntityType="iERPBusinessModel.HumanRecruitmentProfileInterview" Width="1.5" PointX="19.5" PointY="201" />
+        <EntityTypeShape EntityType="iERPBusinessModel.HumanRecruitmentProfileResult" Width="1.5" PointX="21.75" PointY="185" />
+        <EntityTypeShape EntityType="iERPBusinessModel.HumanRecruitmentProfile" Width="1.5" PointX="17.25" PointY="199" />
+        <EntityTypeShape EntityType="iERPBusinessModel.HumanRecruitmentRequirement" Width="1.5" PointX="3" PointY="192.375" />
+        <EntityTypeShape EntityType="iERPBusinessModel.HumanRecruitmentReview" Width="1.5" PointX="5.25" PointY="202" />
+        <EntityTypeShape EntityType="iERPBusinessModel.HumanRecruitmentTask" Width="1.5" PointX="19.5" PointY="221.375" />
+        <EntityTypeShape EntityType="iERPBusinessModel.HumanResultAnswer" Width="1.5" PointX="24.75" PointY="229.5" />
+        <EntityTypeShape EntityType="iERPBusinessModel.HumanResultQuestion" Width="1.5" PointX="16.5" PointY="229.375" />
+        <EntityTypeShape EntityType="iERPBusinessModel.HumanRole" Width="1.5" PointX="0.75" PointY="208.125" />
+        <EntityTypeShape EntityType="iERPBusinessModel.HumanTrainingPlanAttachment" Width="1.5" PointX="20.75" PointY="10.75" />
+        <EntityTypeShape EntityType="iERPBusinessModel.HumanTrainingPlanDetail" Width="1.5" PointX="3" PointY="237.25" />
+        <EntityTypeShape EntityType="iERPBusinessModel.HumanTrainingPlanRequirement" Width="1.5" PointX="17" PointY="123.5" />
+        <EntityTypeShape EntityType="iERPBusinessModel.HumanTrainingPlan" Width="1.5" PointX="0.75" PointY="238.5" />
+        <EntityTypeShape EntityType="iERPBusinessModel.HumanTrainingPractionerRank" Width="1.5" PointX="20.75" PointY="14.75" />
+        <EntityTypeShape EntityType="iERPBusinessModel.HumanTrainingPractioner" Width="1.5" PointX="5.25" PointY="233.5" />
+        <EntityTypeShape EntityType="iERPBusinessModel.HumanTrainingRequirementEmployee" Width="1.5" PointX="8" PointY="8.875" />
+        <EntityTypeShape EntityType="iERPBusinessModel.HumanTrainingRequirement" Width="1.5" PointX="5.75" PointY="8.375" />
+        <EntityTypeShape EntityType="iERPBusinessModel.HumanUser" Width="1.5" PointX="5.25" PointY="313.375" />
+        <EntityTypeShape EntityType="iERPBusinessModel.Notify" Width="1.5" PointX="5.25" PointY="327.625" />
+        <EntityTypeShape EntityType="iERPBusinessModel.ProductDevelopmentRequirementAttachmentFile" Width="1.5" PointX="9" PointY="146.375" />
+        <EntityTypeShape EntityType="iERPBusinessModel.ProductDevelopmentRequirementPlanDocument" Width="1.5" PointX="17.25" PointY="135.875" />
+        <EntityTypeShape EntityType="iERPBusinessModel.ProductDevelopmentRequirementPlan" Width="1.5" PointX="15" PointY="146.5" />
+        <EntityTypeShape EntityType="iERPBusinessModel.ProductDevelopmentRequirement" Width="1.5" PointX="6.75" PointY="106" />
+        <EntityTypeShape EntityType="iERPBusinessModel.ProductionCommand" Width="1.5" PointX="20.25" PointY="173.875" />
+        <EntityTypeShape EntityType="iERPBusinessModel.ProductionLevel" Width="1.5" PointX="13.5" PointY="94.125" />
+        <EntityTypeShape EntityType="iERPBusinessModel.ProductionPerformHistory" Width="1.5" PointX="24.75" PointY="172.125" />
+        <EntityTypeShape EntityType="iERPBusinessModel.ProductionPerformMateria" Width="1.5" PointX="9.75" PointY="113.25" />
+        <EntityTypeShape EntityType="iERPBusinessModel.ProductionPerformProductError" Width="1.5" PointX="6.75" PointY="110.25" />
+        <EntityTypeShape EntityType="iERPBusinessModel.ProductionPerformResult" Width="1.5" PointX="24.75" PointY="177" />
+        <EntityTypeShape EntityType="iERPBusinessModel.ProductionPerform" Width="1.5" PointX="22.5" PointY="174.75" />
+        <EntityTypeShape EntityType="iERPBusinessModel.ProductionPlanEquipment" Width="1.5" PointX="20.25" PointY="116.375" />
+        <EntityTypeShape EntityType="iERPBusinessModel.ProductionPlanMaterial" Width="1.5" PointX="12.75" PointY="106.125" />
+        <EntityTypeShape EntityType="iERPBusinessModel.ProductionPlanProductDetail" Width="1.5" PointX="18" PointY="114" />
+        <EntityTypeShape EntityType="iERPBusinessModel.ProductionPlanProduct" Width="1.5" PointX="15.75" PointY="105.75" />
+        <EntityTypeShape EntityType="iERPBusinessModel.ProductionPlan" Width="1.5" PointX="18" PointY="94.625" />
+        <EntityTypeShape EntityType="iERPBusinessModel.ProductionRequirement" Width="1.5" PointX="15.75" PointY="99.25" />
+        <EntityTypeShape EntityType="iERPBusinessModel.ProductionShift" Width="1.5" PointX="20.25" PointY="169.25" />
+        <EntityTypeShape EntityType="iERPBusinessModel.ProductionStageCriteriaCategory" Width="1.5" PointX="14.25" PointY="128" />
+        <EntityTypeShape EntityType="iERPBusinessModel.ProductionStageEquipment" Width="1.5" PointX="12" PointY="125.25" />
+        <EntityTypeShape EntityType="iERPBusinessModel.ProductionStageMaterial" Width="1.5" PointX="9" PointY="117" />
+        <EntityTypeShape EntityType="iERPBusinessModel.ProductionStageProduct" Width="1.5" PointX="18" PointY="109.125" />
+        <EntityTypeShape EntityType="iERPBusinessModel.ProductionStage" Width="1.5" PointX="6.75" PointY="114.125" />
+        <EntityTypeShape EntityType="iERPBusinessModel.ProfileAttachmentFile" Width="1.5" PointX="12" PointY="158.375" />
+        <EntityTypeShape EntityType="iERPBusinessModel.ProfileBorrowCategory" Width="1.5" PointX="12.75" PointY="177.25" />
+        <EntityTypeShape EntityType="iERPBusinessModel.ProfileBorrow" Width="1.5" PointX="15" PointY="186.75" />
+        <EntityTypeShape EntityType="iERPBusinessModel.ProfileCancelEmployee" Width="1.5" PointX="5.25" PointY="3.125" />
+        <EntityTypeShape EntityType="iERPBusinessModel.ProfileCancelMethod" Width="1.5" PointX="0.75" PointY="3" />
+        <EntityTypeShape EntityType="iERPBusinessModel.ProfileCancelProfile" Width="1.5" PointX="16" PointY="90.5" />
+        <EntityTypeShape EntityType="iERPBusinessModel.ProfileCancel" Width="1.5" PointX="3" PointY="2.625" />
+        <EntityTypeShape EntityType="iERPBusinessModel.ProfileCategory" Width="1.5" PointX="7.5" PointY="187.25" />
+        <EntityTypeShape EntityType="iERPBusinessModel.Profile" Width="1.5" PointX="9.75" PointY="187.75" />
+        <EntityTypeShape EntityType="iERPBusinessModel.ProfileSecurity" Width="1.5" PointX="7.5" PointY="191" />
+        <EntityTypeShape EntityType="iERPBusinessModel.QualityAuditPlan" Width="1.5" PointX="6.75" PointY="273.25" />
+        <EntityTypeShape EntityType="iERPBusinessModel.QualityAuditProgramDepartment" Width="1.5" PointX="14.25" PointY="262.5" />
+        <EntityTypeShape EntityType="iERPBusinessModel.QualityAuditProgramEmployee" Width="1.5" PointX="11.25" PointY="235.125" />
+        <EntityTypeShape EntityType="iERPBusinessModel.QualityAuditProgramISO" Width="1.5" PointX="14.25" PointY="266.5" />
+        <EntityTypeShape EntityType="iERPBusinessModel.QualityAuditProgram" Width="1.5" PointX="9" PointY="273.125" />
+        <EntityTypeShape EntityType="iERPBusinessModel.QualityAuditRecordedVote" Width="1.5" PointX="11.25" PointY="261.25" />
+        <EntityTypeShape EntityType="iERPBusinessModel.QualityAuditResult" Width="1.5" PointX="25.5" PointY="239.75" />
+        <EntityTypeShape EntityType="iERPBusinessModel.QualityCAPARequirement" Width="1.5" PointX="15" PointY="242.125" />
+        <EntityTypeShape EntityType="iERPBusinessModel.QualityCAPA" Width="1.5" PointX="17.25" PointY="242.5" />
+        <EntityTypeShape EntityType="iERPBusinessModel.QualityCAPATask" Width="1.5" PointX="19.5" PointY="233.5" />
+        <EntityTypeShape EntityType="iERPBusinessModel.QualityCriteriaCategory" Width="1.5" PointX="12" PointY="140.75" />
+        <EntityTypeShape EntityType="iERPBusinessModel.QualityCriteria" Width="1.5" PointX="14.25" PointY="140.625" />
+        <EntityTypeShape EntityType="iERPBusinessModel.QualityMeetingAttachmentFile" Width="1.5" PointX="3" PointY="144.375" />
+        <EntityTypeShape EntityType="iERPBusinessModel.QualityMeetingObject" Width="1.5" PointX="3" PointY="168.375" />
+        <EntityTypeShape EntityType="iERPBusinessModel.QualityMeetingProblem" Width="1.5" PointX="17.25" PointY="256.375" />
+        <EntityTypeShape EntityType="iERPBusinessModel.QualityMeetingResultAttachmentFile" Width="1.5" PointX="3" PointY="164.375" />
+        <EntityTypeShape EntityType="iERPBusinessModel.QualityMeetingResult" Width="1.5" PointX="0.75" PointY="183.875" />
+        <EntityTypeShape EntityType="iERPBusinessModel.QualityMeeting" Width="1.5" PointX="0.75" PointY="142.75" />
+        <EntityTypeShape EntityType="iERPBusinessModel.QualityMeetingTask" Width="1.5" PointX="19.5" PointY="237.5" />
+        <EntityTypeShape EntityType="iERPBusinessModel.QualityNCEmployee" Width="1.5" PointX="22.5" PointY="205.125" />
+        <EntityTypeShape EntityType="iERPBusinessModel.QualityNCRole" Width="1.5" PointX="22.5" PointY="208.625" />
+        <EntityTypeShape EntityType="iERPBusinessModel.QualityNC" Width="1.5" PointX="20.25" PointY="206.375" />
+        <EntityTypeShape EntityType="iERPBusinessModel.QualityNCStockAdjustment" Width="1.5" PointX="22.5" PointY="170.625" />
+        <EntityTypeShape EntityType="iERPBusinessModel.QualityNCTask" Width="1.5" PointX="22.5" PointY="221.5" />
+        <EntityTypeShape EntityType="iERPBusinessModel.QualityPlan" Width="1.5" PointX="9.75" PointY="179.125" />
+        <EntityTypeShape EntityType="iERPBusinessModel.QualityPlanTask" Width="1.5" PointX="22.5" PointY="225.5" />
+        <EntityTypeShape EntityType="iERPBusinessModel.QualityTargetCategory" Width="1.5" PointX="5.25" PointY="183.125" />
+        <EntityTypeShape EntityType="iERPBusinessModel.QualityTargetLevel" Width="1.5" PointX="5.25" PointY="179.25" />
+        <EntityTypeShape EntityType="iERPBusinessModel.QualityTarget" Width="1.5" PointX="7.5" PointY="179.375" />
+        <EntityTypeShape EntityType="iERPBusinessModel.Report" Width="1.5" PointX="17" PointY="1.375" />
+        <EntityTypeShape EntityType="iERPBusinessModel.ReportTemplate" Width="1.5" PointX="14.75" PointY="1" />
+        <EntityTypeShape EntityType="iERPBusinessModel.RiskAudit" Width="1.5" PointX="25.5" PointY="224.875" />
+        <EntityTypeShape EntityType="iERPBusinessModel.RiskContract" Width="1.5" PointX="20.25" PointY="194.125" />
+        <EntityTypeShape EntityType="iERPBusinessModel.RiskControl" Width="1.5" PointX="20.25" PointY="249.125" />
+        <EntityTypeShape EntityType="iERPBusinessModel.RiskControlSolution" Width="1.5" PointX="22.5" PointY="250.5" />
+        <EntityTypeShape EntityType="iERPBusinessModel.RiskControlTask" Width="1.5" PointX="22.5" PointY="233.5" />
+        <EntityTypeShape EntityType="iERPBusinessModel.RiskIncedent" Width="1.5" PointX="20.25" PointY="260.875" />
+        <EntityTypeShape EntityType="iERPBusinessModel.RiskLegal" Width="1.5" PointX="25.25" PointY="207.375" />
+        <EntityTypeShape EntityType="iERPBusinessModel.RiskLevel" Width="1.5" PointX="21.75" PointY="0.75" />
+        <EntityTypeShape EntityType="iERPBusinessModel.RiskLibrarySolution" Width="1.5" PointX="20.25" PointY="245.5" />
+        <EntityTypeShape EntityType="iERPBusinessModel.RiskRegulatory" Width="1.5" PointX="20.25" PointY="190.25" />
+        <EntityTypeShape EntityType="iERPBusinessModel.Risk" Width="1.5" PointX="18" PointY="249" />
+        <EntityTypeShape EntityType="iERPBusinessModel.ServiceCategory" Width="1.5" PointX="2.25" PointY="244.25" />
+        <EntityTypeShape EntityType="iERPBusinessModel.ServiceCommandContract" Width="1.5" PointX="17" PointY="140.25" />
+        <EntityTypeShape EntityType="iERPBusinessModel.ServiceCommand" Width="1.5" PointX="14.75" PointY="122.5" />
+        <EntityTypeShape EntityType="iERPBusinessModel.ServicePlan" Width="1.5" PointX="19.25" PointY="161.75" />
+        <EntityTypeShape EntityType="iERPBusinessModel.ServicePlanStage" Width="1.5" PointX="21.5" PointY="149" />
+        <EntityTypeShape EntityType="iERPBusinessModel.Service" Width="1.5" PointX="4.5" PointY="243.75" />
+        <EntityTypeShape EntityType="iERPBusinessModel.ServiceStage" Width="1.5" PointX="19.25" PointY="143.75" />
+        <EntityTypeShape EntityType="iERPBusinessModel.StockAdjustmentDetail" Width="1.5" PointX="12.75" PointY="110.625" />
+        <EntityTypeShape EntityType="iERPBusinessModel.StockAdjustment" Width="1.5" PointX="10.5" PointY="130.625" />
+        <EntityTypeShape EntityType="iERPBusinessModel.StockBuildDetail" Width="1.5" PointX="3" PointY="14.125" />
+        <EntityTypeShape EntityType="iERPBusinessModel.StockBuild" Width="1.5" PointX="0.75" PointY="14.5" />
+        <EntityTypeShape EntityType="iERPBusinessModel.StockInventory" Width="1.5" PointX="6.75" PointY="99" />
+        <EntityTypeShape EntityType="iERPBusinessModel.StockInventoryDetail" Width="1.5" PointX="18" PointY="100.375" />
+        <EntityTypeShape EntityType="iERPBusinessModel.StockInwardDetail" Width="1.5" PointX="15.75" PointY="111.375" />
+        <EntityTypeShape EntityType="iERPBusinessModel.StockInward" Width="1.5" PointX="13.5" PointY="132.125" />
+        <EntityTypeShape EntityType="iERPBusinessModel.StockListCurrency" Width="1.5" PointX="0.75" PointY="21.75" />
+        <EntityTypeShape EntityType="iERPBusinessModel.StockOutwardDetail" Width="1.5" PointX="9.75" PointY="103.375" />
+        <EntityTypeShape EntityType="iERPBusinessModel.StockOutward" Width="1.5" PointX="7.5" PointY="73" />
+        <EntityTypeShape EntityType="iERPBusinessModel.StockProductBuild" Width="1.5" PointX="6.75" PointY="120.5" />
+        <EntityTypeShape EntityType="iERPBusinessModel.StockProductGroup" Width="1.5" PointX="2.25" PointY="109" />
+        <EntityTypeShape EntityType="iERPBusinessModel.StockProductModel" Width="1.5" PointX="2.75" PointY="21.75" />
+        <EntityTypeShape EntityType="iERPBusinessModel.StockProductPrice" Width="1.5" PointX="21.75" PointY="18.75" />
+        <EntityTypeShape EntityType="iERPBusinessModel.StockProduct" Width="1.5" PointX="4.5" PointY="100.25" />
+        <EntityTypeShape EntityType="iERPBusinessModel.StockProductType" Width="1.5" PointX="7.75" PointY="5.75" />
+        <EntityTypeShape EntityType="iERPBusinessModel.Stock" Width="1.5" PointX="2.25" PointY="103.5" />
+        <EntityTypeShape EntityType="iERPBusinessModel.StockTransferDetail" Width="1.5" PointX="12.75" PointY="98.5" />
+        <EntityTypeShape EntityType="iERPBusinessModel.StockTransferRef" Width="1.5" PointX="22.75" PointY="4.75" />
+        <EntityTypeShape EntityType="iERPBusinessModel.StockTransfer" Width="1.5" PointX="10.5" PointY="91.75" />
+        <EntityTypeShape EntityType="iERPBusinessModel.StockUnit" Width="1.5" PointX="22.75" PointY="12.75" />
+        <EntityTypeShape EntityType="iERPBusinessModel.SupplierAuditPlan" Width="1.5" PointX="12" PointY="181.5" />
+        <EntityTypeShape EntityType="iERPBusinessModel.SupplierAuditResult" Width="1.5" PointX="16.5" PointY="154" />
+        <EntityTypeShape EntityType="iERPBusinessModel.SupplierAudit" Width="1.5" PointX="14.25" PointY="154.125" />
+        <EntityTypeShape EntityType="iERPBusinessModel.SupplierBidToAttachmentFile" Width="1.5" PointX="9" PointY="154.375" />
+        <EntityTypeShape EntityType="iERPBusinessModel.Supplier" Width="1.5" PointX="3" PointY="152" />
+        <EntityTypeShape EntityType="iERPBusinessModel.SuppliersBidOrder" Width="1.5" PointX="7.5" PointY="166.25" />
+        <EntityTypeShape EntityType="iERPBusinessModel.SuppliersBill" Width="1.5" PointX="7.5" PointY="172.375" />
+        <EntityTypeShape EntityType="iERPBusinessModel.SuppliersGroup" Width="1.5" PointX="0.75" PointY="166.25" />
+        <EntityTypeShape EntityType="iERPBusinessModel.SuppliersOrderDetail" Width="1.5" PointX="10.5" PointY="167.25" />
+        <EntityTypeShape EntityType="iERPBusinessModel.SuppliersOrderRequirementDetail" Width="1.5" PointX="9.75" PointY="99" />
+        <EntityTypeShape EntityType="iERPBusinessModel.SuppliersOrderRequirement" Width="1.5" PointX="7.5" PointY="81.625" />
+        <EntityTypeShape EntityType="iERPBusinessModel.SuppliersOrder" Width="1.5" PointX="5.25" PointY="166" />
+        <EntityTypeShape EntityType="iERPBusinessModel.TaskAttachmentFile" Width="1.5" PointX="16.5" PointY="192.25" />
+        <EntityTypeShape EntityType="iERPBusinessModel.TaskCalendarEvent" Width="1.5" PointX="9" PointY="248.125" />
+        <EntityTypeShape EntityType="iERPBusinessModel.TaskCalendar" Width="1.5" PointX="11.25" PointY="251.875" />
+        <EntityTypeShape EntityType="iERPBusinessModel.TaskCategory" Width="1.5" PointX="12" PointY="244.75" />
+        <EntityTypeShape EntityType="iERPBusinessModel.TaskCC" Width="1.5" PointX="19.5" PointY="229.75" />
+        <EntityTypeShape EntityType="iERPBusinessModel.TaskCheck" Width="1.5" PointX="16.5" PointY="236" />
+        <EntityTypeShape EntityType="iERPBusinessModel.TaskComment" Width="1.5" PointX="16.5" PointY="265.125" />
+        <EntityTypeShape EntityType="iERPBusinessModel.TaskHistory" Width="1.5" PointX="16.5" PointY="268.625" />
+        <EntityTypeShape EntityType="iERPBusinessModel.TaskLevel" Width="1.5" PointX="12" PointY="217" />
+        <EntityTypeShape EntityType="iERPBusinessModel.TaskPerformAttachmentFile" Width="1.5" PointX="18.75" PointY="214.375" />
+        <EntityTypeShape EntityType="iERPBusinessModel.TaskPerform" Width="1.5" PointX="16.5" PointY="276" />
+        <EntityTypeShape EntityType="iERPBusinessModel.TaskPersonal" Width="1.5" PointX="16.5" PointY="221.625" />
+        <EntityTypeShape EntityType="iERPBusinessModel.TaskRequest" Width="1.5" PointX="11.25" PointY="227.75" />
+        <EntityTypeShape EntityType="iERPBusinessModel.Task" Width="1.5" PointX="14.25" PointY="226" />
+        <EntityTypeShape EntityType="iERPBusinessModel.TemplateExportField" Width="1.5" PointX="23.75" PointY="0.75" />
+        <EntityTypeShape EntityType="iERPBusinessModel.TemplateExportFieldStyle" Width="1.5" PointX="7.75" PointY="23.75" />
+        <EntityTypeShape EntityType="iERPBusinessModel.TemplateExport" Width="1.5" PointX="3" PointY="116.125" />
+        <AssociationConnector Association="iERPBusinessModel.FK_dbo_AccountingPaymentPlans_dbo_AccountingPayments_AccountingPaymentID" />
+        <AssociationConnector Association="iERPBusinessModel.FK_dbo_AccountingPaymentPlans_dbo_QualityPlans_QualityPlanID" />
+        <AssociationConnector Association="iERPBusinessModel.FK_dbo_AccountingPayments_dbo_CustomerContracts_CustomerContractID" />
+        <AssociationConnector Association="iERPBusinessModel.FK_CustomerContactHistoryAttachmentFiles_AttachmentFiles" />
+        <AssociationConnector Association="iERPBusinessModel.FK_CustomerContacts_AttachmentFiles" />
+        <AssociationConnector Association="iERPBusinessModel.FK_CustomerContractAttachmentFiles_AttachmentFiles" />
+        <AssociationConnector Association="iERPBusinessModel.FK_CustomerOrderAttachmentFiles_AttachmentFiles" />
+        <AssociationConnector Association="iERPBusinessModel.FK_DepartmentLegalAttachments_AttachmentFiles" />
+        <AssociationConnector Association="iERPBusinessModel.FK_DepartmentPolicyAttachments_AttachmentFiles" />
+        <AssociationConnector Association="iERPBusinessModel.FK_DepartmentRegulatoryAttachments_AttachmentFiles" />
+        <AssociationConnector Association="iERPBusinessModel.FK_DepartmentRequirmentAttachments_AttachmentFiles" />
+        <AssociationConnector Association="iERPBusinessModel.FK_DispatchGoAttachmentFiles_AttachmentFiles" />
+        <AssociationConnector Association="iERPBusinessModel.FK_DispatchToAttachmentFiles_AttachmentFiles" />
+        <AssociationConnector Association="iERPBusinessModel.FK_DocumentAttachmentFiles_AttachmentFiles" />
+        <AssociationConnector Association="iERPBusinessModel.FK_EquipmentMeasureAttachmentFiles_AttachmentFiles" />
+        <AssociationConnector Association="iERPBusinessModel.FK_EquipmentProductionAttachmentFiles_AttachmentFiles" />
+        <AssociationConnector Association="iERPBusinessModel.FK_HumanEmployees_AttachmentFiles" />
+        <AssociationConnector Association="iERPBusinessModel.FK_HumanProfileAttachments_AttachmentFiles" />
+        <AssociationConnector Association="iERPBusinessModel.FK_ProductDevelopmentRequirementAttachmentFiles_AttachmentFiles" />
+        <AssociationConnector Association="iERPBusinessModel.FK_ProfileAttachmentFiles_AttachmentFiles" />
+        <AssociationConnector Association="iERPBusinessModel.FK_QualityMeetingAttachmentFiles_AttachmentFiles" />
+        <AssociationConnector Association="iERPBusinessModel.FK_QualityMeetingResultAttachmentFiles_AttachmentFiles" />
+        <AssociationConnector Association="iERPBusinessModel.FK_SupplierBidToAttachmentFiles_AttachmentFiles" />
+        <AssociationConnector Association="iERPBusinessModel.FK_Suppliers_AttachmentFiles" />
+        <AssociationConnector Association="iERPBusinessModel.FK_TaskAttachmentFiles_AttachmentFiles" />
+        <AssociationConnector Association="iERPBusinessModel.FK_TaskPerformAttachmentFiles_AttachmentFiles" />
+        <AssociationConnector Association="iERPBusinessModel.FK_TemplateExports_AttachmentFiles" />
+        <AssociationConnector Association="iERPBusinessModel.FK_dbo_AuditResults_dbo_Audits_AuditID" />
+        <AssociationConnector Association="iERPBusinessModel.FK_dbo_AuditResults_dbo_QualityCriterias_QualityCriteriaID" />
+        <AssociationConnector Association="iERPBusinessModel.FK_dbo_AuditResults_dbo_QualityNCs_QualityNCID" />
+        <AssociationConnector Association="iERPBusinessModel.FK_dbo_Audits_dbo_QualityCriteriaCategories_QualityCriteriaCategoryID" />
+        <AssociationConnector Association="iERPBusinessModel.FK_dbo_CustomerAssesses_dbo_Audits_AuditID" />
+        <AssociationConnector Association="iERPBusinessModel.FK_dbo_CustomerCampaignAudits_dbo_Audits_AuditID" />
+        <AssociationConnector Association="iERPBusinessModel.FK_dbo_Tasks_dbo_Audits_AuditID" />
+        <AssociationConnector Association="iERPBusinessModel.FK_CalendarCategories_HumanDepartments" />
+        <AssociationConnector Association="iERPBusinessModel.FK_CalendarOverrides_CalendarCategories" />
+        <AssociationConnector Association="iERPBusinessModel.FK_CalendarOverrides_TaskCalendarEvents" />
+        <AssociationConnector Association="iERPBusinessModel.FK_CalendarTimeOverrides_CalendarOverrides" />
+        <AssociationConnector Association="iERPBusinessModel.FK_dbo_Chats_dbo_HumanEmployees_HumanEmployeeID" />
+        <AssociationConnector Association="iERPBusinessModel.FK_CustomerAssesses_CustomerCriteriaCategories" />
+        <AssociationConnector Association="iERPBusinessModel.FK_dbo_CustomerAssessObjects_dbo_CustomerAssesses_CustomerAssessID" />
+        <AssociationConnector Association="iERPBusinessModel.FK_dbo_CustomerAssessResults_dbo_CustomerAssesses_CustomerAssessID" />
+        <AssociationConnector Association="iERPBusinessModel.FK_dbo_CustomerAssessObjects_dbo_CustomerCategories_CustomerCategoryID" />
+        <AssociationConnector Association="iERPBusinessModel.FK_dbo_CustomerAssessResults_dbo_CustomerCriterias_CustomerCriteriaID" />
+        <AssociationConnector Association="iERPBusinessModel.FK_dbo_CustomerCampaignAudits_dbo_CustomerCampaigns_CustomerCampaignID" />
+        <AssociationConnector Association="iERPBusinessModel.FK_dbo_CustomerCampaignPlans_dbo_CustomerCampaigns_CustomerCampaignID" />
+        <AssociationConnector Association="iERPBusinessModel.FK_dbo_CustomerCampaignPlans_dbo_QualityPlans_QualityPlanID" />
+        <AssociationConnector Association="iERPBusinessModel.FK_dbo_CustomerCampaignTargets_dbo_CustomerCampaigns_CustomerCampaignID" />
+        <AssociationConnector Association="iERPBusinessModel.FK_dbo_CustomerCampaignTargets_dbo_QualityTargets_QualityTargetID" />
+        <AssociationConnector Association="iERPBusinessModel.FK_dbo_CustomerCareObjects_dbo_CustomerCares_CustomerCareID" />
+        <AssociationConnector Association="iERPBusinessModel.FK_dbo_CustomerCareObjects_dbo_CustomerCategories_CustomerCategoryID" />
+        <AssociationConnector Association="iERPBusinessModel.FK_dbo_CustomerCareResults_dbo_CustomerCares_CustomerCareID" />
+        <AssociationConnector Association="iERPBusinessModel.FK_CustomerCategoryDepartments_CustomerCategories" />
+        <AssociationConnector Association="iERPBusinessModel.FK_dbo_CustomerCategoryCustomers_dbo_CustomerCategories_CustomerCategoryID" />
+        <AssociationConnector Association="iERPBusinessModel.FK_dbo_CustomerSurveyObjects_dbo_CustomerCategories_CustomerCategoryID" />
+        <AssociationConnector Association="iERPBusinessModel.FK_dbo_CustomerCategoryCustomers_dbo_Customers_CustomerID" />
+        <AssociationConnector Association="iERPBusinessModel.FK_CustomerCategoryDepartments_HumanDepartments" />
+        <AssociationConnector Association="iERPBusinessModel.FK_dbo_CustomerContactCalendars_dbo_CustomerContactForms_CustomerContactFormID" />
+        <AssociationConnector Association="iERPBusinessModel.FK_dbo_CustomerContactCalendars_dbo_Customers_CustomerID" />
+        <AssociationConnector Association="iERPBusinessModel.FK_dbo_CustomerContactHistories_dbo_CustomerContactForms_CustomerContactFormID" />
+        <AssociationConnector Association="iERPBusinessModel.FK_CustomerContactHistoryAttachmentFiles_CustomerContactHistories" />
+        <AssociationConnector Association="iERPBusinessModel.FK_dbo_CustomerContactHistories_dbo_Customers_CustomerID" />
+        <AssociationConnector Association="iERPBusinessModel.FK_dbo_CustomerContacts_dbo_Customers_CustomerID" />
+        <AssociationConnector Association="iERPBusinessModel.FK_CustomerContractAttachmentFiles_CustomerContracts" />
+        <AssociationConnector Association="iERPBusinessModel.FK_dbo_CustomerContracts_dbo_Customers_CustomerID" />
+        <AssociationConnector Association="iERPBusinessModel.FK_dbo_CustomerOrders_dbo_CustomerContracts_CustomerContractID" />
+        <AssociationConnector Association="iERPBusinessModel.FK_dbo_ServiceCommandContracts_dbo_CustomerContracts_CustomerContractID" />
+        <AssociationConnector Association="iERPBusinessModel.FK_RiskContracts_CustomerContracts" />
+        <AssociationConnector Association="iERPBusinessModel.FK_dbo_CustomerCriterias_dbo_CustomerCriterionCategories_CustomerCriterionCategoryID" />
+        <AssociationConnector Association="iERPBusinessModel.FK_dbo_CustomerFeedbacks_dbo_Customers_CustomerID" />
+        <AssociationConnector Association="iERPBusinessModel.FK_CustomerOrderAttachmentFiles_CustomerOrders" />
+        <AssociationConnector Association="iERPBusinessModel.FK_dbo_CustomerOrders_dbo_Customers_CustomerID" />
+        <AssociationConnector Association="iERPBusinessModel.FK_dbo_CustomerOrders_dbo_Services_ServiceID" />
+        <AssociationConnector Association="iERPBusinessModel.FK_dbo_ServicePlanStages_dbo_Customers_CustomerID" />
+        <AssociationConnector Association="iERPBusinessModel.FK_dbo_CustomerSurveyObjects_dbo_CustomerSurveys_CustomerSurveyID" />
+        <AssociationConnector Association="iERPBusinessModel.FK_dbo_CustomerSurveyQuestions_dbo_CustomerSurveys_CustomerSurveyID" />
+        <AssociationConnector Association="iERPBusinessModel.FK_dbo_CustomerSurveyResults_dbo_CustomerSurveyQuestions_CustomerSurveyQuestionID" />
+        <AssociationConnector Association="iERPBusinessModel.FK_DepartmentBroads_DepartmentBroadCategories" />
+        <AssociationConnector Association="iERPBusinessModel.FK_DepartmentLegalAttachments_DepartmentLegals" />
+        <AssociationConnector Association="iERPBusinessModel.FK_DepartmentLegalAuditResults_QualityNCs" />
+        <AssociationConnector Association="iERPBusinessModel.FK_DepartmentLegalDepartments_DepartmentLegals" />
+        <AssociationConnector Association="iERPBusinessModel.FK_DepartmentLegalDepartments_HumanDepartments" />
+        <AssociationConnector Association="iERPBusinessModel.FK_RiskLegals_DepartmentLegals" />
+        <AssociationConnector Association="iERPBusinessModel.FK_DepartmentPolicyAttachments_DepartmentPolicies" />
+        <AssociationConnector Association="iERPBusinessModel.FK_DepartmentRegulatoryAttachments_DepartmentRegulatories" />
+        <AssociationConnector Association="iERPBusinessModel.FK_DepartmentRegulatoryDepartments_DepartmentRegulatories" />
+        <AssociationConnector Association="iERPBusinessModel.FK_RiskRegulatories_DepartmentRegulatories" />
+        <AssociationConnector Association="iERPBusinessModel.FK_DepartmentRegulatoryAuditResults_QualityNCs" />
+        <AssociationConnector Association="iERPBusinessModel.FK_DepartmentRegulatoryDepartments_HumanDepartments" />
+        <AssociationConnector Association="iERPBusinessModel.FK_DepartmentRequirmentAttachments_DepartmentRequirments" />
+        <AssociationConnector Association="iERPBusinessModel.FK_DepartmentRequirmentAuditResults_DepartmentRequirments" />
+        <AssociationConnector Association="iERPBusinessModel.FK_DepartmentRequirmentAuditResults_QualityNCs" />
+        <AssociationConnector Association="iERPBusinessModel.FK_DepartmentRequirmentDepartments_HumanDepartments" />
+        <AssociationConnector Association="iERPBusinessModel.FK_dbo_DispatchGoes_dbo_DispatchCategories_DispatchCategoryID" />
+        <AssociationConnector Association="iERPBusinessModel.FK_dbo_DispatchToes_dbo_DispatchCategories_DispatchCategoryID" />
+        <AssociationConnector Association="iERPBusinessModel.FK_DispatchGoAttachmentFiles_DispatchGoes" />
+        <AssociationConnector Association="iERPBusinessModel.FK_DispatchGoCCs_DispatchGoes" />
+        <AssociationConnector Association="iERPBusinessModel.FK_DispatchGoCCs_HumanEmployees" />
+        <AssociationConnector Association="iERPBusinessModel.FK_dbo_DispatchGoDepartments_dbo_DispatchGoes_DispatchGoID" />
+        <AssociationConnector Association="iERPBusinessModel.FK_dbo_DispatchGoEmployees_dbo_DispatchGoes_DispatchGoID" />
+        <AssociationConnector Association="iERPBusinessModel.FK_dbo_DispatchGoes_dbo_DispatchMethods_DispatchMethodID" />
+        <AssociationConnector Association="iERPBusinessModel.FK_dbo_DispatchGoes_dbo_DispatchSecurities_DispatchSecurityID" />
+        <AssociationConnector Association="iERPBusinessModel.FK_dbo_DispatchGoes_dbo_DispatchUrgencies_DispatchUrgencyID" />
+        <AssociationConnector Association="iERPBusinessModel.FK_dbo_DispatchGoOutSides_dbo_DispatchGoes_DispatchGoID" />
+        <AssociationConnector Association="iERPBusinessModel.FK_dbo_DispatchGoTasks_dbo_DispatchGoes_DispatchGoID" />
+        <AssociationConnector Association="iERPBusinessModel.FK_dbo_DispatchGoTasks_dbo_Tasks_TaskID" />
+        <AssociationConnector Association="iERPBusinessModel.FK_dbo_DispatchToes_dbo_DispatchMethods_DispatchMethodID" />
+        <AssociationConnector Association="iERPBusinessModel.FK_dbo_DispatchToes_dbo_DispatchSecurities_DispatchSecurityID" />
+        <AssociationConnector Association="iERPBusinessModel.FK_dbo_DispatchToAttachments_dbo_DispatchToes_DispatchToID" />
+        <AssociationConnector Association="iERPBusinessModel.FK_DispatchToCCs_DispatchToes" />
+        <AssociationConnector Association="iERPBusinessModel.FK_DispatchToCCs_HumanEmployees" />
+        <AssociationConnector Association="iERPBusinessModel.FK_dbo_DispatchToDepartments_dbo_DispatchToes_DispatchToID" />
+        <AssociationConnector Association="iERPBusinessModel.FK_dbo_DispatchToEmployees_dbo_DispatchToes_DispatchToID" />
+        <AssociationConnector Association="iERPBusinessModel.FK_dbo_DispatchToes_dbo_DispatchUrgencies_DispatchUrgencyID" />
+        <AssociationConnector Association="iERPBusinessModel.FK_dbo_DispatchToTasks_dbo_DispatchToes_DispatchToID" />
+        <AssociationConnector Association="iERPBusinessModel.FK_dbo_DispatchToTasks_dbo_Tasks_TaskID" />
+        <AssociationConnector Association="iERPBusinessModel.FK_DocumentAttachmentFiles_Documents" />
+        <AssociationConnector Association="iERPBusinessModel.FK_dbo_DocumentAttachments_dbo_Documents_DocumentID" />
+        <AssociationConnector Association="iERPBusinessModel.FK_dbo_Documents_dbo_DocumentCategories_DocumentCategoryID" />
+        <AssociationConnector Association="iERPBusinessModel.FK_dbo_DocumentDistributions_dbo_Documents_DocumentID" />
+        <AssociationConnector Association="iERPBusinessModel.FK_dbo_DocumentRequirements_dbo_Documents_DocumentID" />
+        <AssociationConnector Association="iERPBusinessModel.FK_dbo_Documents_dbo_DocumentSecurities_DocumentSecurityID" />
+        <AssociationConnector Association="iERPBusinessModel.FK_ProductDevelopmentRequirementPlanDocument_Documents" />
+        <AssociationConnector Association="iERPBusinessModel.FK_dbo_DocumentTasks_dbo_Tasks_TaskID" />
+        <AssociationConnector Association="iERPBusinessModel.FK_EquipmentCalibrations_EquipmentMeasures" />
+        <AssociationConnector Association="iERPBusinessModel.FK_EquipmentMeasureCalibrations_EquipmentCalibrations" />
+        <AssociationConnector Association="iERPBusinessModel.FK_EquipmentMeasureAttachmentFiles_EquipmentMeasures" />
+        <AssociationConnector Association="iERPBusinessModel.FK_EquipmentMeasureCalibrationResults_EquipmentMeasureCalibrations" />
+        <AssociationConnector Association="iERPBusinessModel.FK_EquipmentMeasureCalibrations_EquipmentMeasures" />
+        <AssociationConnector Association="iERPBusinessModel.FK_EquipmentMeasureCalibrations_HumanEmployees" />
+        <AssociationConnector Association="iERPBusinessModel.FK_EquipmentMeasures_EquipmentMeasureCategories" />
+        <AssociationConnector Association="iERPBusinessModel.FK_EquipmentMeasureDepartments_EquipmentMeasures" />
+        <AssociationConnector Association="iERPBusinessModel.FK_EquipmentMeasureDepartments_HumanDepartments" />
+        <AssociationConnector Association="iERPBusinessModel.FK_EquipmentProductionAttachs_EquipmentProductions" />
+        <AssociationConnector Association="iERPBusinessModel.FK_EquipmentProductionAttachmentFiles_EquipmentProductions" />
+        <AssociationConnector Association="iERPBusinessModel.FK_EquipmentProductions_EquipmentProductionCategories" />
+        <AssociationConnector Association="iERPBusinessModel.FK_ProductionStageEquipments_EquipmentProductionCategories" />
+        <AssociationConnector Association="iERPBusinessModel.FK_EquipmentProductionDepartments_EquipmentProductions" />
+        <AssociationConnector Association="iERPBusinessModel.FK_EquipmentProductionDepartments_HumanDepartments" />
+        <AssociationConnector Association="iERPBusinessModel.FK_EquipmentProductionErrors_EquipmentProductions" />
+        <AssociationConnector Association="iERPBusinessModel.FK_EquipmentProductionErrors_HumanDepartments" />
+        <AssociationConnector Association="iERPBusinessModel.FK_EquipmentProductionErrors_HumanEmployees" />
+        <AssociationConnector Association="iERPBusinessModel.FK_EquipmentProductionTrackings_HumanDepartments" />
+        <AssociationConnector Association="iERPBusinessModel.FK_EquipmentProductionTrackings_HumanEmployees" />
+        <AssociationConnector Association="iERPBusinessModel.FK_EquipmentTracking_EquipmentProduction" />
+        <AssociationConnector Association="iERPBusinessModel.FK_EquipmentProductionMaintains_EquipmentProductions" />
+        <AssociationConnector Association="iERPBusinessModel.FK_EquipmentProductionMaintains_HumanDepartments" />
+        <AssociationConnector Association="iERPBusinessModel.FK_ProductionPlanEquipments_EquipmentProductions" />
+        <AssociationConnector Association="iERPBusinessModel.FK_HumanAbsents_HumanAbsentTypes" />
+        <AssociationConnector Association="iERPBusinessModel.FK_HumanAnswers_HumanQuestions" />
+        <AssociationConnector Association="iERPBusinessModel.FK_HumanResultAnswers_HumanAnswers" />
+        <AssociationConnector Association="iERPBusinessModel.FK_HumanCriterias_HumanCriteriaCategories" />
+        <AssociationConnector Association="iERPBusinessModel.FK_HumanCriteriaPoints_HumanCriterias" />
+        <AssociationConnector Association="iERPBusinessModel.FK_HumanAuditDepartments_HumanAuditGradations" />
+        <AssociationConnector Association="iERPBusinessModel.FK_HumanAuditDepartments_HumanDepartments" />
+        <AssociationConnector Association="iERPBusinessModel.FK_HumanAuditGradationRoles_HumanAuditDepartments" />
+        <AssociationConnector Association="iERPBusinessModel.FK_HumanAuditGraditionCriteriaPoints_HumanAuditGradationCriterias" />
+        <AssociationConnector Association="iERPBusinessModel.FK_HumanAuditGradationCriteias_HumanAuditGradationRoles" />
+        <AssociationConnector Association="iERPBusinessModel.FK_HumanAuditGradationRoles_HumanRoles" />
+        <AssociationConnector Association="iERPBusinessModel.FK_HumanAuditLevels_HumanAuditGradationRoles" />
+        <AssociationConnector Association="iERPBusinessModel.FK_HumanAuditTicks_HumanAuditGradationRoles" />
+        <AssociationConnector Association="iERPBusinessModel.FK_HumanAuditTicks_HumanAuditLevels" />
+        <AssociationConnector Association="iERPBusinessModel.FK_HumanAuditTickResultBonusScores_HumanAuditTicks" />
+        <AssociationConnector Association="iERPBusinessModel.FK_HumanAuditTickResults_HumanAuditTicks" />
+        <AssociationConnector Association="iERPBusinessModel.FK_HumanAuditTicks_HumanEmployees" />
+        <AssociationConnector Association="iERPBusinessModel.FK_HumanPhaseAudits_HumanCategoryQuestions" />
+        <AssociationConnector Association="iERPBusinessModel.FK_HumanQuestions_HumanCategoryQuestions" />
+        <AssociationConnector Association="iERPBusinessModel.FK_dbo_HumanRoles_dbo_HumanDepartments_HumanDepartmentID" />
+        <AssociationConnector Association="iERPBusinessModel.FK_dbo_Tasks_dbo_HumanDepartments_HumanDepartmentID" />
+        <AssociationConnector Association="iERPBusinessModel.FK_ProductionCommands_HumanDepartments" />
+        <AssociationConnector Association="iERPBusinessModel.FK_QualityAuditProgramDepartments_HumanDepartments" />
+        <AssociationConnector Association="iERPBusinessModel.FK_QualityAuditProgramISOIndexes_QualityAuditPrograms" />
+        <AssociationConnector Association="iERPBusinessModel.FK_QualityAuditRecordedVotes_HumanDepartments" />
+        <AssociationConnector Association="iERPBusinessModel.FK_QualityAuditResults_HumanDepartments" />
+        <AssociationConnector Association="iERPBusinessModel.FK_Risks_HumanDepartments" />
+        <AssociationConnector Association="iERPBusinessModel.FK_TaskCalendars_HumanDepartments" />
+        <AssociationConnector Association="iERPBusinessModel.FK_TaskRequests_HumanDepartments" />
+        <AssociationConnector Association="iERPBusinessModel.FK_HumanEmployeeAudits_HumanEmployees" />
+        <AssociationConnector Association="iERPBusinessModel.FK_HumanEmployeeAudits_HumanPhaseAudits" />
+        <AssociationConnector Association="iERPBusinessModel.FK_HumanResultQuestions_HumanEmployeeAudits" />
+        <AssociationConnector Association="iERPBusinessModel.FK_dbo_HumanOrganizations_dbo_HumanEmployees_HumanEmployeeID" />
+        <AssociationConnector Association="iERPBusinessModel.FK_dbo_HumanProfileAssesses_dbo_HumanEmployees_HumanEmployeeID" />
+        <AssociationConnector Association="iERPBusinessModel.FK_dbo_HumanProfileAttachments_dbo_HumanEmployees_HumanEmployeeID" />
+        <AssociationConnector Association="iERPBusinessModel.FK_dbo_HumanProfileCertificates_dbo_HumanEmployees_HumanEmployeeID" />
+        <AssociationConnector Association="iERPBusinessModel.FK_dbo_HumanProfileContracts_dbo_HumanEmployees_HumanEmployeeID" />
+        <AssociationConnector Association="iERPBusinessModel.FK_dbo_HumanProfileCuriculmViates_dbo_HumanEmployees_HumanEmployeeID" />
+        <AssociationConnector Association="iERPBusinessModel.FK_dbo_HumanProfileDiplomas_dbo_HumanEmployees_HumanEmployeeID" />
+        <AssociationConnector Association="iERPBusinessModel.FK_dbo_HumanProfileDisciplines_dbo_HumanEmployees_HumanEmployeeID" />
+        <AssociationConnector Association="iERPBusinessModel.FK_dbo_HumanProfileInsurances_dbo_HumanEmployees_HumanEmployeeID" />
+        <AssociationConnector Association="iERPBusinessModel.FK_dbo_HumanProfileRelationships_dbo_HumanEmployees_HumanEmployeeID" />
+        <AssociationConnector Association="iERPBusinessModel.FK_dbo_HumanProfileRewards_dbo_HumanEmployees_HumanEmployeeID" />
+        <AssociationConnector Association="iERPBusinessModel.FK_dbo_HumanProfileSalaries_dbo_HumanEmployees_HumanEmployeeID" />
+        <AssociationConnector Association="iERPBusinessModel.FK_dbo_HumanProfileTrainings_dbo_HumanEmployees_HumanEmployeeID" />
+        <AssociationConnector Association="iERPBusinessModel.FK_dbo_HumanProfileWorkExperiences_dbo_HumanEmployees_HumanEmployeeID" />
+        <AssociationConnector Association="iERPBusinessModel.FK_dbo_HumanTrainingPractioners_dbo_HumanEmployees_HumanEmployeeID" />
+        <AssociationConnector Association="iERPBusinessModel.FK_dbo_HumanUsers_dbo_HumanEmployees_HumanEmployeeID" />
+        <AssociationConnector Association="iERPBusinessModel.FK_dbo_Notifies_dbo_HumanEmployees_HumanEmployeeID" />
+        <AssociationConnector Association="iERPBusinessModel.FK_dbo_QualityAuditEmployees_dbo_HumanEmployees_HumanEmployeeID" />
+        <AssociationConnector Association="iERPBusinessModel.FK_dbo_Tasks_dbo_HumanEmployees_HumanEmployeeID" />
+        <AssociationConnector Association="iERPBusinessModel.FK_HumanProfileWorkTrials_HumanEmployees" />
+        <AssociationConnector Association="iERPBusinessModel.FK_TaskCCs_HumanEmployees" />
+        <AssociationConnector Association="iERPBusinessModel.FK_TaskRequests_HumanEmployees" />
+        <AssociationConnector Association="iERPBusinessModel.FK_dbo_HumanOrganizations_dbo_HumanRoles_HumanRoleID" />
+        <AssociationConnector Association="iERPBusinessModel.FK_dbo_HumanPermissions_dbo_HumanRoles_HumanRoleID" />
+        <AssociationConnector Association="iERPBusinessModel.FK_HumanProfileWorkTrialResults_HumanProfileWorkTrials" />
+        <AssociationConnector Association="iERPBusinessModel.FK_HumanProfileWorkTrialResults_QualityCriterias" />
+        <AssociationConnector Association="iERPBusinessModel.FK_HumanResultQuestions_HumanQuestions" />
+        <AssociationConnector Association="iERPBusinessModel.FK_dbo_HumanRecruitmentCriterias_dbo_HumanRoles_HumanRoleID" />
+        <AssociationConnector Association="iERPBusinessModel.FK_dbo_HumanRecruitmentReviews_dbo_HumanRecruitmentCriterias_HumanRecruitmentCriteriaID" />
+        <AssociationConnector Association="iERPBusinessModel.FK_dbo_HumanRecruitmentInterviews_dbo_HumanRecruitmentPlanInterviews_HumanRecruitmentPlanInterviewID" />
+        <AssociationConnector Association="iERPBusinessModel.FK_dbo_HumanRecruitmentInterviews_dbo_HumanRecruitmentProfileInterviews_HumanRecruitmentProfileInterviewID" />
+        <AssociationConnector Association="iERPBusinessModel.FK_dbo_HumanRecruitmentPlanInterviews_dbo_HumanRecruitmentPlans_HumanRecruitmentPlanID" />
+        <AssociationConnector Association="iERPBusinessModel.FK_dbo_HumanRecruitmentPlanRequirements_dbo_HumanRecruitmentPlans_HumanRecruitmentPlanID" />
+        <AssociationConnector Association="iERPBusinessModel.FK_dbo_HumanRecruitmentPlanRequirements_dbo_HumanRecruitmentRequirements_HumanRecruitmentRequirementID" />
+        <AssociationConnector Association="iERPBusinessModel.FK_dbo_HumanRecruitmentProfileInterviews_dbo_HumanRecruitmentPlans_HumanRecruitmentPlanID" />
+        <AssociationConnector Association="iERPBusinessModel.FK_dbo_HumanRecruitmentTasks_dbo_HumanRecruitmentPlans_HumanRecruitmentPlanID" />
+        <AssociationConnector Association="iERPBusinessModel.FK_dbo_HumanRecruitmentProfileInterviews_dbo_HumanRecruitmentProfiles_HumanRecruitmentProfileID" />
+        <AssociationConnector Association="iERPBusinessModel.FK_dbo_HumanRecruitmentProfileInterviews_dbo_HumanRecruitmentRequirements_HumanRecruitmentRequirementID" />
+        <AssociationConnector Association="iERPBusinessModel.FK_dbo_HumanRecruitmentProfileResults_dbo_HumanRecruitmentProfileInterviews_HumanRecruitmentProfileInterviewID" />
+        <AssociationConnector Association="iERPBusinessModel.FK_dbo_HumanRecruitmentReviews_dbo_HumanRecruitmentProfiles_HumanRecruitmentProfileID" />
+        <AssociationConnector Association="iERPBusinessModel.FK_dbo_HumanRecruitmentRequirements_dbo_HumanRoles_HumanRoleID" />
+        <AssociationConnector Association="iERPBusinessModel.FK_dbo_HumanRecruitmentTasks_dbo_Tasks_TaskID" />
+        <AssociationConnector Association="iERPBusinessModel.FK_HumanResultAnswers_HumanResultQuestions" />
+        <AssociationConnector Association="iERPBusinessModel.FK_dbo_QualityNCRoles_dbo_HumanRoles_HumanRoleID" />
+        <AssociationConnector Association="iERPBusinessModel.FK_dbo_HumanTrainingPlanDetails_dbo_HumanTrainingPlans_HumanTrainingPlanID" />
+        <AssociationConnector Association="iERPBusinessModel.FK_dbo_HumanTrainingPractioners_dbo_HumanTrainingPlanDetails_HumanTrainingPlanDetailID" />
+        <AssociationConnector Association="iERPBusinessModel.FK_dbo_HumanTrainingPlanRequirements_dbo_HumanTrainingPlans_HumanTrainingPlanID" />
+        <AssociationConnector Association="iERPBusinessModel.FK_dbo_HumanTrainingPlanRequirements_dbo_HumanTrainingRequirements_HumanTrainingRequirementID" />
+        <AssociationConnector Association="iERPBusinessModel.FK_dbo_HumanTrainingPlans_dbo_QualityPlans_QualityPlanID" />
+        <AssociationConnector Association="iERPBusinessModel.FK_dbo_HumanTrainingRequirementEmployees_dbo_HumanTrainingRequirements_HumanTrainingRequirementID" />
+        <AssociationConnector Association="iERPBusinessModel.FK_ProductDevelopmentRequirementAttachmentFiles_ProductDevelopmentRequirements" />
+        <AssociationConnector Association="iERPBusinessModel.FK_ProductDevelopmentRequirementPlanDocument_ProductDevelopmentRequirementPlans" />
+        <AssociationConnector Association="iERPBusinessModel.FK_ProductDeveloperRequirementPlan_ProductDeveloperRequirements" />
+        <AssociationConnector Association="iERPBusinessModel.FK_ProductDeveloperRequirementPlan_QualityPlans" />
+        <AssociationConnector Association="iERPBusinessModel.FK_ProductDevelopmentRequirementPlans_ProductionRequirements" />
+        <AssociationConnector Association="iERPBusinessModel.FK_ProductDevelopmentRequirements_StockProducts" />
+        <AssociationConnector Association="iERPBusinessModel.FK_ProductionCommands_ProductionPlans" />
+        <AssociationConnector Association="iERPBusinessModel.FK_ProductionCommands_ProductionRequirements" />
+        <AssociationConnector Association="iERPBusinessModel.FK_ProductionCommands_ProductionStages" />
+        <AssociationConnector Association="iERPBusinessModel.FK_ProductionPerfomrs_ProductionCommands" />
+        <AssociationConnector Association="iERPBusinessModel.FK_ProductionRequirements_ProductionLevels" />
+        <AssociationConnector Association="iERPBusinessModel.FK_ProductionPerformHistories_ProductionPerfomrs" />
+        <AssociationConnector Association="iERPBusinessModel.FK_ProductionPerformMaterias_ProductionPerfomrs" />
+        <AssociationConnector Association="iERPBusinessModel.FK_ProductionPerformMaterias_StockProducts" />
+        <AssociationConnector Association="iERPBusinessModel.FK_ProductionPerformProductErrors_ProductionPerforms" />
+        <AssociationConnector Association="iERPBusinessModel.FK_ProductionPerformProductErrors_StockProducts" />
+        <AssociationConnector Association="iERPBusinessModel.FK_ProductionPerformResults_ProductionPerfomrs" />
+        <AssociationConnector Association="iERPBusinessModel.FK_ProductionPerfomrs_ProductionShifts" />
+        <AssociationConnector Association="iERPBusinessModel.FK_ProductionPlanEquipments_ProductionPlans" />
+        <AssociationConnector Association="iERPBusinessModel.FK_ProductionPlanMaterials_ProductionPlans" />
+        <AssociationConnector Association="iERPBusinessModel.FK_ProductionPlanMaterials_StockProducts" />
+        <AssociationConnector Association="iERPBusinessModel.FK_ProductionPlanProductDetails_ProductionPlanProducts" />
+        <AssociationConnector Association="iERPBusinessModel.FK_ProductionPlanProducts_ProductionPlans" />
+        <AssociationConnector Association="iERPBusinessModel.FK_ProductionPlanProducts_StockProducts" />
+        <AssociationConnector Association="iERPBusinessModel.FK_ProductionPlans_ProductionRequirements" />
+        <AssociationConnector Association="iERPBusinessModel.FK_ProductionRequirements_StockProducts" />
+        <AssociationConnector Association="iERPBusinessModel.FK_ProductionStageCriteriaCategories_ProductionStages" />
+        <AssociationConnector Association="iERPBusinessModel.FK_ProductionStageCriteriaCategories_QualityCriteriaCategories" />
+        <AssociationConnector Association="iERPBusinessModel.FK_ProductionStageEquipments_ProductionStages" />
+        <AssociationConnector Association="iERPBusinessModel.FK_ProductionStageMaterials_ProductionStages" />
+        <AssociationConnector Association="iERPBusinessModel.FK_ProductionStageMaterials_StockProducts" />
+        <AssociationConnector Association="iERPBusinessModel.FK_ProductionStageProducts_ProductionStages" />
+        <AssociationConnector Association="iERPBusinessModel.FK_ProductionStageProducts_StockProducts" />
+        <AssociationConnector Association="iERPBusinessModel.FK_ProductionStages_StockProducts" />
+        <AssociationConnector Association="iERPBusinessModel.FK_dbo_ProfileAttachments_dbo_Profiles_ProfileID" />
+        <AssociationConnector Association="iERPBusinessModel.FK_dbo_ProfileBorrows_dbo_ProfileBorrowCategories_ProfileBorrowCategoryID" />
+        <AssociationConnector Association="iERPBusinessModel.FK_dbo_ProfileBorrows_dbo_Profiles_ProfileID" />
+        <AssociationConnector Association="iERPBusinessModel.FK_dbo_ProfileCancelEmployees_dbo_ProfileCancels_ProfileCancelID" />
+        <AssociationConnector Association="iERPBusinessModel.FK_dbo_ProfileCancels_dbo_ProfileCancelMethods_ProfileCancelMethodID" />
+        <AssociationConnector Association="iERPBusinessModel.FK_dbo_ProfileCancelProfiles_dbo_ProfileCancels_ProfileCancelID" />
+        <AssociationConnector Association="iERPBusinessModel.FK_dbo_ProfileCancelProfiles_dbo_Profiles_ProfileID" />
+        <AssociationConnector Association="iERPBusinessModel.FK_dbo_Profiles_dbo_ProfileCategories_ProfileCategoryID" />
+        <AssociationConnector Association="iERPBusinessModel.FK_dbo_Profiles_dbo_ProfileSecurities_ProfileSecurityID" />
+        <AssociationConnector Association="iERPBusinessModel.FK_dbo_QualityAuditPrograms_dbo_QualityAuditPlans_QualityAuditPlanID" />
+        <AssociationConnector Association="iERPBusinessModel.FK_QualityAuditProgramDepartments_QualityAuditPrograms" />
+        <AssociationConnector Association="iERPBusinessModel.FK_QualityAuditProgramEmployees_QualityAuditPrograms" />
+        <AssociationConnector Association="iERPBusinessModel.FK_QualityAuditProgramISOes_QualityAuditPrograms" />
+        <AssociationConnector Association="iERPBusinessModel.FK_QualityAuditResults_QualityAuditProgramISOIndexes" />
+        <AssociationConnector Association="iERPBusinessModel.FK_QualityAuditRecordedVotes_QualityAuditPrograms" />
+        <AssociationConnector Association="iERPBusinessModel.FK_QualityAuditResults_QualityNCs" />
+        <AssociationConnector Association="iERPBusinessModel.FK_dbo_QualityCAPARequirements_dbo_QualityNCs_QualityNCID" />
+        <AssociationConnector Association="iERPBusinessModel.FK_dbo_QualityCAPAs_dbo_QualityCAPARequirements_QualityCAPARequirementID" />
+        <AssociationConnector Association="iERPBusinessModel.FK_dbo_QualityCAPATasks_dbo_QualityCAPAs_QualityCAPAID" />
+        <AssociationConnector Association="iERPBusinessModel.FK_dbo_QualityCAPATasks_dbo_Tasks_TaskID" />
+        <AssociationConnector Association="iERPBusinessModel.FK_QualityCriterias_QualityCriteriaCategories" />
+        <AssociationConnector Association="iERPBusinessModel.FK_SupplierAuditResults_QualityCriterias" />
+        <AssociationConnector Association="iERPBusinessModel.FK_QualityMeetingAttachmentFiles_QualityMeetings" />
+        <AssociationConnector Association="iERPBusinessModel.FK_dbo_QualityMeetingObjects_dbo_QualityMeetings_QualityMeetingID" />
+        <AssociationConnector Association="iERPBusinessModel.FK_dbo_QualityMeetingProblems_dbo_QualityMeetings_QualityMeetingID" />
+        <AssociationConnector Association="iERPBusinessModel.FK_dbo_QualityMeetingTasks_dbo_QualityMeetingProblems_QualityMeetingProblemID" />
+        <AssociationConnector Association="iERPBusinessModel.FK_QualityMeetingResultAttachmentFiles_QualityMeetingResults" />
+        <AssociationConnector Association="iERPBusinessModel.FK_dbo_QualityMeetingResults_dbo_QualityMeetings_QualityMeetingID" />
+        <AssociationConnector Association="iERPBusinessModel.FK_dbo_QualityMeetingTasks_dbo_Tasks_TaskID" />
+        <AssociationConnector Association="iERPBusinessModel.FK_dbo_QualityNCEmployees_dbo_QualityNCs_QualityNCID" />
+        <AssociationConnector Association="iERPBusinessModel.FK_dbo_QualityNCRoles_dbo_QualityNCs_QualityNCID" />
+        <AssociationConnector Association="iERPBusinessModel.FK_dbo_QualityNCTasks_dbo_QualityNCs_QualityNCID" />
+        <AssociationConnector Association="iERPBusinessModel.FK_QualityNCStockAdjustments_QualityNCs" />
+        <AssociationConnector Association="iERPBusinessModel.FK_RiskAudits_QualityNCs" />
+        <AssociationConnector Association="iERPBusinessModel.FK_QualityNCStockAdjustments_StockAdjustments" />
+        <AssociationConnector Association="iERPBusinessModel.FK_dbo_QualityNCTasks_dbo_Tasks_TaskID" />
+        <AssociationConnector Association="iERPBusinessModel.FK_dbo_QualityPlans_dbo_QualityTargets_QualityTargetID" />
+        <AssociationConnector Association="iERPBusinessModel.FK_dbo_QualityPlanTasks_dbo_QualityPlans_QualityPlanID" />
+        <AssociationConnector Association="iERPBusinessModel.FK_dbo_ServicePlans_dbo_QualityPlans_QualityPlanID" />
+        <AssociationConnector Association="iERPBusinessModel.FK_SupplierAuditPlans_QualityPlans" />
+        <AssociationConnector Association="iERPBusinessModel.FK_dbo_QualityPlanTasks_dbo_Tasks_TaskID" />
+        <AssociationConnector Association="iERPBusinessModel.FK_QualityTargets_QualityTargetCategories" />
+        <AssociationConnector Association="iERPBusinessModel.FK_QualityTargets_QualityTargetLevels" />
+        <AssociationConnector Association="iERPBusinessModel.FK_Reports_ReportTemplates" />
+        <AssociationConnector Association="iERPBusinessModel.FK_RiskAudits_RiskControls" />
+        <AssociationConnector Association="iERPBusinessModel.FK_RiskContracts_Risks" />
+        <AssociationConnector Association="iERPBusinessModel.FK_RiskControls_Risks" />
+        <AssociationConnector Association="iERPBusinessModel.FK_RiskControlSolutions_RiskControls" />
+        <AssociationConnector Association="iERPBusinessModel.FK_RiskControlTasks_RiskControls" />
+        <AssociationConnector Association="iERPBusinessModel.FK_RiskControlSolutions_RiskLibrarySolutions" />
+        <AssociationConnector Association="iERPBusinessModel.FK_RiskControlTasks_Tasks" />
+        <AssociationConnector Association="iERPBusinessModel.FK_RiskIncedents_Risks" />
+        <AssociationConnector Association="iERPBusinessModel.FK_RiskLegals_Risks" />
+        <AssociationConnector Association="iERPBusinessModel.FK_RiskRegulatories_Risks" />
+        <AssociationConnector Association="iERPBusinessModel.FK_dbo_Services_dbo_ServiceCategories_ServiceCategoryID" />
+        <AssociationConnector Association="iERPBusinessModel.FK_dbo_ServiceCommandContracts_dbo_ServiceCommands_ServiceCommandID" />
+        <AssociationConnector Association="iERPBusinessModel.FK_dbo_ServicePlans_dbo_ServiceCommandContracts_ServiceCommandContractID" />
+        <AssociationConnector Association="iERPBusinessModel.FK_dbo_ServicePlanStages_dbo_ServicePlans_ServicePlanID" />
+        <AssociationConnector Association="iERPBusinessModel.FK_dbo_ServicePlanStages_dbo_ServiceStages_ServiceStageID" />
+        <AssociationConnector Association="iERPBusinessModel.FK_dbo_ServiceStages_dbo_Services_ServiceID" />
+        <AssociationConnector Association="iERPBusinessModel.FK_dbo_StockAdjustmentDetails_dbo_StockAdjustments_StockAdjustmentID" />
+        <AssociationConnector Association="iERPBusinessModel.FK_dbo_StockAdjustmentDetails_dbo_StockProducts_StockProductID" />
+        <AssociationConnector Association="iERPBusinessModel.FK_dbo_StockBuildDetails_dbo_StockBuilds_StockBuildID" />
+        <AssociationConnector Association="iERPBusinessModel.FK_dbo_StockInventories_dbo_StockProducts_StockProductID" />
+        <AssociationConnector Association="iERPBusinessModel.FK_dbo_StockInventoryDetails_dbo_StockInventories_StockInventoryID" />
+        <AssociationConnector Association="iERPBusinessModel.FK_dbo_StockInventoryDetails_dbo_StockProducts_StockProductID" />
+        <AssociationConnector Association="iERPBusinessModel.FK_dbo_StockInventoryDetails_dbo_Stocks_StockID" />
+        <AssociationConnector Association="iERPBusinessModel.FK_dbo_StockInwardDetails_dbo_StockInwards_StockInwardID" />
+        <AssociationConnector Association="iERPBusinessModel.FK_dbo_StockInwardDetails_dbo_StockProducts_StockProductID" />
+        <AssociationConnector Association="iERPBusinessModel.FK_dbo_StockOutwardDetails_dbo_StockOutwards_StockOutwardID" />
+        <AssociationConnector Association="iERPBusinessModel.FK_dbo_StockOutwardDetails_dbo_StockProducts_StockProductID" />
+        <AssociationConnector Association="iERPBusinessModel.FK_dbo_StockProductBuilds_dbo_StockProducts_StockProductID" />
+        <AssociationConnector Association="iERPBusinessModel.FK_dbo_StockProducts_dbo_StockProductGroups_StockProductGroupID" />
+        <AssociationConnector Association="iERPBusinessModel.FK_dbo_StockProducts_dbo_Stocks_StockID" />
+        <AssociationConnector Association="iERPBusinessModel.FK_dbo_StockTransferDetails_dbo_StockProducts_StockProductID" />
+        <AssociationConnector Association="iERPBusinessModel.FK_SuppliersOrderDetail_StockProducts" />
+        <AssociationConnector Association="iERPBusinessModel.FK_SuppliersOrderRequirementDetails_StockProducts" />
+        <AssociationConnector Association="iERPBusinessModel.FK_StockTransferDetails_StockTransfers" />
+        <AssociationConnector Association="iERPBusinessModel.FK_SupplierAudits_SupplierAuditPlans" />
+        <AssociationConnector Association="iERPBusinessModel.FK_SupplierAuditResults_SupplierAudits" />
+        <AssociationConnector Association="iERPBusinessModel.FK_SupplierAudits_Suppliers" />
+        <AssociationConnector Association="iERPBusinessModel.FK_SupplierBidToAttachmentFiles_SuppliersBidOrders" />
+        <AssociationConnector Association="iERPBusinessModel.FK_Suppliers_SuppliersGroups" />
+        <AssociationConnector Association="iERPBusinessModel.FK_SuppliersBidOrders_Suppliers" />
+        <AssociationConnector Association="iERPBusinessModel.FK_SuppliersOrder_Suppliers" />
+        <AssociationConnector Association="iERPBusinessModel.FK_SuppliersBidOrders_SuppliersOrders" />
+        <AssociationConnector Association="iERPBusinessModel.FK_SuppliersBill_SuppliersOrder" />
+        <AssociationConnector Association="iERPBusinessModel.FK_SuppliersOrderDetail_SuppliersOrder" />
+        <AssociationConnector Association="iERPBusinessModel.FK_SuppliersOrderRequirementDetails_SuppliersOrderRequirements" />
+        <AssociationConnector Association="iERPBusinessModel.FK_TaskAttachmentFiles_Tasks" />
+        <AssociationConnector Association="iERPBusinessModel.FK_dbo_TaskCalendars_dbo_TaskCalendarEvents_TaskCalendarEventID" />
+        <AssociationConnector Association="iERPBusinessModel.FK_dbo_Tasks_dbo_TaskCategories_TaskCategoryID" />
+        <AssociationConnector Association="iERPBusinessModel.FK_TaskCCs_Tasks" />
+        <AssociationConnector Association="iERPBusinessModel.FK_dbo_TaskChecks_dbo_Tasks_TaskID" />
+        <AssociationConnector Association="iERPBusinessModel.FK_TaskComment_Tasks" />
+        <AssociationConnector Association="iERPBusinessModel.FK_dbo_TaskHistories_dbo_Tasks_TaskID" />
+        <AssociationConnector Association="iERPBusinessModel.FK_dbo_Tasks_dbo_TaskLevels_TaskLevelID" />
+        <AssociationConnector Association="iERPBusinessModel.FK_TaskRequests_TaskLevels" />
+        <AssociationConnector Association="iERPBusinessModel.FK_TaskPerformAttachmentFiles_TaskPerforms" />
+        <AssociationConnector Association="iERPBusinessModel.FK_dbo_TaskPerforms_dbo_Tasks_TaskID" />
+        <AssociationConnector Association="iERPBusinessModel.FK_dbo_TaskPersonals_dbo_Tasks_TaskID" />
+        </Diagram>
+    </edmx:Diagrams>
+  </edmx:Designer>
+</edmx:Edmx>

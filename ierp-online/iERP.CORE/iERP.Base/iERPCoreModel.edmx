@@ -1,0 +1,724 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<edmx:Edmx Version="3.0" xmlns:edmx="http://schemas.microsoft.com/ado/2009/11/edmx">
+  <!-- EF Runtime content -->
+  <edmx:Runtime>
+    <!-- SSDL content -->
+    <edmx:StorageModels>
+    <Schema Namespace="iERPCoreModel.Store" Alias="Self" Provider="System.Data.SqlClient" ProviderManifestToken="2008" xmlns:store="http://schemas.microsoft.com/ado/2007/12/edm/EntityStoreSchemaGenerator" xmlns="http://schemas.microsoft.com/ado/2009/11/edm/ssdl">
+  <EntityContainer Name="iERPCoreModelStoreContainer">
+    <EntitySet Name="SystemActions" EntityType="iERPCoreModel.Store.SystemActions" store:Type="Tables" Schema="dbo" />
+    <EntitySet Name="SystemCustomers" EntityType="iERPCoreModel.Store.SystemCustomers" store:Type="Tables" Schema="dbo" />
+    <EntitySet Name="SystemFunctions" EntityType="iERPCoreModel.Store.SystemFunctions" store:Type="Tables" Schema="dbo" />
+    <EntitySet Name="SystemGroups" EntityType="iERPCoreModel.Store.SystemGroups" store:Type="Tables" Schema="dbo" />
+    <EntitySet Name="SystemModules" EntityType="iERPCoreModel.Store.SystemModules" store:Type="Tables" Schema="dbo" />
+    <EntitySet Name="SystemOrganizations" EntityType="iERPCoreModel.Store.SystemOrganizations" store:Type="Tables" Schema="dbo" />
+    <EntitySet Name="SystemPermissions" EntityType="iERPCoreModel.Store.SystemPermissions" store:Type="Tables" Schema="dbo" />
+    <EntitySet Name="SystemRoles" EntityType="iERPCoreModel.Store.SystemRoles" store:Type="Tables" Schema="dbo" />
+    <EntitySet Name="SystemUserInfomations" EntityType="iERPCoreModel.Store.SystemUserInfomations" store:Type="Tables" Schema="dbo" />
+    <EntitySet Name="SystemUsers" EntityType="iERPCoreModel.Store.SystemUsers" store:Type="Tables" Schema="dbo" />
+    <AssociationSet Name="FK_SystemRoles_SystemGroups" Association="iERPCoreModel.Store.FK_SystemRoles_SystemGroups">
+      <End Role="SystemGroup" EntitySet="SystemGroups" />
+      <End Role="SystemRole" EntitySet="SystemRoles" />
+    </AssociationSet>
+    <AssociationSet Name="FK_SystemOrganizations_SystemRoles" Association="iERPCoreModel.Store.FK_SystemOrganizations_SystemRoles">
+      <End Role="SystemRole" EntitySet="SystemRoles" />
+      <End Role="SystemOrganization" EntitySet="SystemOrganizations" />
+    </AssociationSet>
+    <AssociationSet Name="FK_SystemOrganizations_SystemUsers" Association="iERPCoreModel.Store.FK_SystemOrganizations_SystemUsers">
+      <End Role="SystemUser" EntitySet="SystemUsers" />
+      <End Role="SystemOrganization" EntitySet="SystemOrganizations" />
+    </AssociationSet>
+    <AssociationSet Name="FK_SystemPermissions_SystemRoles" Association="iERPCoreModel.Store.FK_SystemPermissions_SystemRoles">
+      <End Role="SystemRole" EntitySet="SystemRoles" />
+      <End Role="SystemPermission" EntitySet="SystemPermissions" />
+    </AssociationSet>
+    <AssociationSet Name="FK_SystemUsers_SystemUserInfomations" Association="iERPCoreModel.Store.FK_SystemUsers_SystemUserInfomations">
+      <End Role="SystemUserInfomation" EntitySet="SystemUserInfomations" />
+      <End Role="SystemUser" EntitySet="SystemUsers" />
+    </AssociationSet>
+  </EntityContainer>
+  <EntityType Name="SystemActions">
+    <Key>
+      <PropertyRef Name="ID" />
+    </Key>
+    <Property Name="ID" Type="int" StoreGeneratedPattern="Identity" Nullable="false" />
+    <Property Name="Code" Type="nvarchar" Nullable="false" MaxLength="100" />
+    <Property Name="Name" Type="nvarchar" Nullable="false" MaxLength="100" />
+    <Property Name="ModuleCode" Type="nvarchar" Nullable="false" MaxLength="100" />
+    <Property Name="FunctionCode" Type="nvarchar" Nullable="false" MaxLength="100" />
+    <Property Name="IsActive" Type="bit" Nullable="false" />
+    <Property Name="IsDelete" Type="bit" Nullable="false" />
+    <Property Name="Description" Type="nvarchar(max)" Nullable="true" />
+    <Property Name="CreateBy" Type="int" Nullable="true" />
+    <Property Name="CreateAt" Type="datetime" Nullable="true" />
+    <Property Name="UpdateBy" Type="int" Nullable="true" />
+    <Property Name="UpdateAt" Type="datetime" Nullable="true" />
+  </EntityType>
+  <EntityType Name="SystemCustomers">
+    <Key>
+      <PropertyRef Name="ID" />
+    </Key>
+    <Property Name="ID" Type="int" StoreGeneratedPattern="Identity" Nullable="false" />
+    <Property Name="GUID" Type="uniqueidentifier" Nullable="true" />
+    <Property Name="Name" Type="nvarchar" Nullable="false" MaxLength="50" />
+    <Property Name="Email" Type="nvarchar" Nullable="false" MaxLength="50" />
+    <Property Name="Phone" Type="nvarchar" Nullable="false" MaxLength="50" />
+    <Property Name="Address" Type="nvarchar" Nullable="true" MaxLength="50" />
+    <Property Name="Company" Type="nvarchar" Nullable="true" MaxLength="50" />
+    <Property Name="CountryID" Type="int" Nullable="true" />
+    <Property Name="IsActive" Type="bit" Nullable="true" />
+    <Property Name="ActiveAt" Type="datetime" Nullable="true" />
+    <Property Name="Code" Type="nvarchar" Nullable="true" MaxLength="50" />
+    <Property Name="DatabaseName" Type="nvarchar" Nullable="true" MaxLength="50" />
+    <Property Name="DatabaseDataSource" Type="nvarchar" Nullable="true" MaxLength="50" />
+    <Property Name="DatabaseUserID" Type="nvarchar" Nullable="true" MaxLength="50" />
+    <Property Name="DatabasePassword" Type="nvarchar" Nullable="true" MaxLength="50" />
+    <Property Name="Logo" Type="nvarchar(max)" Nullable="true" />
+    <Property Name="CreateAt" Type="datetime" Nullable="true" />
+    <Property Name="CreateBy" Type="int" Nullable="true" />
+    <Property Name="UpdateAt" Type="datetime" Nullable="true" />
+    <Property Name="UpdateBy" Type="int" Nullable="true" />
+  </EntityType>
+  <EntityType Name="SystemFunctions">
+    <Key>
+      <PropertyRef Name="ID" />
+    </Key>
+    <Property Name="ID" Type="int" StoreGeneratedPattern="Identity" Nullable="false" />
+    <Property Name="Code" Type="nvarchar" Nullable="false" MaxLength="100" />
+    <Property Name="Name" Type="nvarchar" Nullable="false" MaxLength="100" />
+    <Property Name="ModuleCode" Type="nvarchar" Nullable="false" MaxLength="100" />
+    <Property Name="ParentCode" Type="nvarchar" Nullable="true" MaxLength="100" />
+    <Property Name="IsGroup" Type="bit" Nullable="false" />
+    <Property Name="Url" Type="nvarchar" Nullable="true" MaxLength="200" />
+    <Property Name="IsActive" Type="bit" Nullable="false" />
+    <Property Name="IsShow" Type="bit" Nullable="false" />
+    <Property Name="IsDelete" Type="bit" Nullable="false" />
+    <Property Name="Icon" Type="nvarchar" Nullable="true" MaxLength="50" />
+    <Property Name="Position" Type="int" Nullable="true" />
+    <Property Name="Description" Type="nvarchar(max)" Nullable="true" />
+    <Property Name="CreateBy" Type="int" Nullable="true" />
+    <Property Name="CreateAt" Type="datetime" Nullable="true" />
+    <Property Name="UpdateBy" Type="int" Nullable="true" />
+    <Property Name="UpdateAt" Type="datetime" Nullable="true" />
+  </EntityType>
+  <EntityType Name="SystemGroups">
+    <Key>
+      <PropertyRef Name="ID" />
+    </Key>
+    <Property Name="ID" Type="int" StoreGeneratedPattern="Identity" Nullable="false" />
+    <Property Name="ParentID" Type="int" Nullable="false" />
+    <Property Name="Name" Type="nvarchar" Nullable="false" MaxLength="50" />
+    <Property Name="IsActive" Type="bit" Nullable="false" />
+    <Property Name="Description" Type="nvarchar" Nullable="true" MaxLength="50" />
+    <Property Name="CreateBy" Type="int" Nullable="true" />
+    <Property Name="CreateAt" Type="datetime" Nullable="true" />
+    <Property Name="UpdateBy" Type="int" Nullable="true" />
+    <Property Name="UpdateAt" Type="datetime" Nullable="true" />
+  </EntityType>
+  <EntityType Name="SystemModules">
+    <Key>
+      <PropertyRef Name="ID" />
+    </Key>
+    <Property Name="ID" Type="int" StoreGeneratedPattern="Identity" Nullable="false" />
+    <Property Name="Code" Type="nvarchar" Nullable="false" MaxLength="100" />
+    <Property Name="Name" Type="nvarchar" Nullable="false" MaxLength="100" />
+    <Property Name="IsActive" Type="bit" Nullable="false" />
+    <Property Name="IsShow" Type="bit" Nullable="false" />
+    <Property Name="IsDelete" Type="bit" Nullable="false" />
+    <Property Name="Icon" Type="nvarchar" Nullable="true" MaxLength="50" />
+    <Property Name="Position" Type="int" Nullable="true" />
+    <Property Name="Description" Type="nvarchar(max)" Nullable="true" />
+    <Property Name="CreateBy" Type="int" Nullable="true" />
+    <Property Name="CreateAt" Type="datetime" Nullable="true" />
+    <Property Name="UpdateBy" Type="int" Nullable="true" />
+    <Property Name="UpdateAt" Type="datetime" Nullable="true" />
+  </EntityType>
+  <EntityType Name="SystemOrganizations">
+    <Key>
+      <PropertyRef Name="ID" />
+    </Key>
+    <Property Name="ID" Type="int" StoreGeneratedPattern="Identity" Nullable="false" />
+    <Property Name="UserID" Type="int" Nullable="false" />
+    <Property Name="RoleID" Type="int" Nullable="false" />
+    <Property Name="CreateBy" Type="int" Nullable="true" />
+    <Property Name="CreateAt" Type="datetime" Nullable="true" />
+  </EntityType>
+  <EntityType Name="SystemPermissions">
+    <Key>
+      <PropertyRef Name="ID" />
+    </Key>
+    <Property Name="ID" Type="int" StoreGeneratedPattern="Identity" Nullable="false" />
+    <Property Name="ActionID" Type="int" Nullable="false" />
+    <Property Name="RoleID" Type="int" Nullable="false" />
+    <Property Name="CreateBy" Type="int" Nullable="true" />
+    <Property Name="CreateAt" Type="datetime" Nullable="true" />
+  </EntityType>
+  <EntityType Name="SystemRoles">
+    <Key>
+      <PropertyRef Name="ID" />
+    </Key>
+    <Property Name="ID" Type="int" StoreGeneratedPattern="Identity" Nullable="false" />
+    <Property Name="GroupID" Type="int" Nullable="false" />
+    <Property Name="Name" Type="nvarchar" Nullable="false" MaxLength="50" />
+    <Property Name="IsActive" Type="bit" Nullable="false" />
+    <Property Name="Description" Type="nvarchar" Nullable="true" MaxLength="50" />
+    <Property Name="CreateBy" Type="int" Nullable="true" />
+    <Property Name="CreateAt" Type="datetime" Nullable="true" />
+    <Property Name="UpdateBy" Type="int" Nullable="true" />
+    <Property Name="UpdateAt" Type="datetime" Nullable="true" />
+  </EntityType>
+  <EntityType Name="SystemUserInfomations">
+    <Key>
+      <PropertyRef Name="ID" />
+    </Key>
+    <Property Name="ID" Type="int" StoreGeneratedPattern="Identity" Nullable="false" />
+    <Property Name="Birthday" Type="datetime" Nullable="true" />
+    <Property Name="Address" Type="nvarchar" Nullable="true" MaxLength="50" />
+    <Property Name="Phone" Type="nvarchar" Nullable="true" MaxLength="50" />
+    <Property Name="CreateBy" Type="int" Nullable="true" />
+    <Property Name="CreateAt" Type="datetime" Nullable="true" />
+    <Property Name="UpdateBy" Type="int" Nullable="true" />
+    <Property Name="UpdateAt" Type="datetime" Nullable="true" />
+  </EntityType>
+  <EntityType Name="SystemUsers">
+    <Key>
+      <PropertyRef Name="ID" />
+    </Key>
+    <Property Name="ID" Type="int" StoreGeneratedPattern="Identity" Nullable="false" />
+    <Property Name="FullName" Type="nvarchar" Nullable="false" MaxLength="50" />
+    <Property Name="Account" Type="nvarchar" Nullable="false" MaxLength="50" />
+    <Property Name="Password" Type="nvarchar" Nullable="false" MaxLength="50" />
+    <Property Name="Email" Type="nvarchar" Nullable="false" MaxLength="50" />
+    <Property Name="IsActive" Type="bit" Nullable="false" />
+    <Property Name="ActiveAt" Type="datetime" Nullable="true" />
+    <Property Name="InfoID" Type="int" Nullable="true" />
+    <Property Name="CreateBy" Type="int" Nullable="true" />
+    <Property Name="CreateAt" Type="datetime" Nullable="true" />
+    <Property Name="UpdateBy" Type="int" Nullable="true" />
+    <Property Name="UpdateAt" Type="datetime" Nullable="true" />
+  </EntityType>
+  <Association Name="FK_SystemRoles_SystemGroups">
+    <End Role="SystemGroup" Type="iERPCoreModel.Store.SystemGroups" Multiplicity="1" />
+    <End Role="SystemRole" Type="iERPCoreModel.Store.SystemRoles" Multiplicity="*" />
+    <ReferentialConstraint>
+      <Principal Role="SystemGroup">
+        <PropertyRef Name="ID" />
+      </Principal>
+      <Dependent Role="SystemRole">
+        <PropertyRef Name="GroupID" />
+      </Dependent>
+    </ReferentialConstraint>
+  </Association>
+  <Association Name="FK_SystemOrganizations_SystemRoles">
+    <End Role="SystemRole" Type="iERPCoreModel.Store.SystemRoles" Multiplicity="1" />
+    <End Role="SystemOrganization" Type="iERPCoreModel.Store.SystemOrganizations" Multiplicity="*" />
+    <ReferentialConstraint>
+      <Principal Role="SystemRole">
+        <PropertyRef Name="ID" />
+      </Principal>
+      <Dependent Role="SystemOrganization">
+        <PropertyRef Name="RoleID" />
+      </Dependent>
+    </ReferentialConstraint>
+  </Association>
+  <Association Name="FK_SystemOrganizations_SystemUsers">
+    <End Role="SystemUser" Type="iERPCoreModel.Store.SystemUsers" Multiplicity="1" />
+    <End Role="SystemOrganization" Type="iERPCoreModel.Store.SystemOrganizations" Multiplicity="*" />
+    <ReferentialConstraint>
+      <Principal Role="SystemUser">
+        <PropertyRef Name="ID" />
+      </Principal>
+      <Dependent Role="SystemOrganization">
+        <PropertyRef Name="UserID" />
+      </Dependent>
+    </ReferentialConstraint>
+  </Association>
+  <Association Name="FK_SystemPermissions_SystemRoles">
+    <End Role="SystemRole" Type="iERPCoreModel.Store.SystemRoles" Multiplicity="1" />
+    <End Role="SystemPermission" Type="iERPCoreModel.Store.SystemPermissions" Multiplicity="*" />
+    <ReferentialConstraint>
+      <Principal Role="SystemRole">
+        <PropertyRef Name="ID" />
+      </Principal>
+      <Dependent Role="SystemPermission">
+        <PropertyRef Name="RoleID" />
+      </Dependent>
+    </ReferentialConstraint>
+  </Association>
+  <Association Name="FK_SystemUsers_SystemUserInfomations">
+    <End Role="SystemUserInfomation" Type="iERPCoreModel.Store.SystemUserInfomations" Multiplicity="0..1" />
+    <End Role="SystemUser" Type="iERPCoreModel.Store.SystemUsers" Multiplicity="*" />
+    <ReferentialConstraint>
+      <Principal Role="SystemUserInfomation">
+        <PropertyRef Name="ID" />
+      </Principal>
+      <Dependent Role="SystemUser">
+        <PropertyRef Name="InfoID" />
+      </Dependent>
+    </ReferentialConstraint>
+  </Association>
+</Schema></edmx:StorageModels>
+    <!-- CSDL content -->
+    <edmx:ConceptualModels>
+      <Schema Namespace="iERPCoreModel" Alias="Self" annotation:UseStrongSpatialTypes="false" xmlns:annotation="http://schemas.microsoft.com/ado/2009/02/edm/annotation" xmlns="http://schemas.microsoft.com/ado/2009/11/edm">
+        <EntityContainer Name="iERPDataEntities" annotation:LazyLoadingEnabled="true">
+          <EntitySet Name="SystemActions" EntityType="iERPCoreModel.SystemAction" />
+          <EntitySet Name="SystemCustomers" EntityType="iERPCoreModel.SystemCustomer" />
+          <EntitySet Name="SystemFunctions" EntityType="iERPCoreModel.SystemFunction" />
+          <EntitySet Name="SystemGroups" EntityType="iERPCoreModel.SystemGroup" />
+          <EntitySet Name="SystemModules" EntityType="iERPCoreModel.SystemModule" />
+          <EntitySet Name="SystemOrganizations" EntityType="iERPCoreModel.SystemOrganization" />
+          <EntitySet Name="SystemPermissions" EntityType="iERPCoreModel.SystemPermission" />
+          <EntitySet Name="SystemRoles" EntityType="iERPCoreModel.SystemRole" />
+          <EntitySet Name="SystemUserInfomations" EntityType="iERPCoreModel.SystemUserInfomation" />
+          <EntitySet Name="SystemUsers" EntityType="iERPCoreModel.SystemUser" />
+          <AssociationSet Name="FK_SystemRoles_SystemGroups" Association="iERPCoreModel.FK_SystemRoles_SystemGroups">
+            <End Role="SystemGroup" EntitySet="SystemGroups" />
+            <End Role="SystemRole" EntitySet="SystemRoles" />
+          </AssociationSet>
+          <AssociationSet Name="FK_SystemOrganizations_SystemRoles" Association="iERPCoreModel.FK_SystemOrganizations_SystemRoles">
+            <End Role="SystemRole" EntitySet="SystemRoles" />
+            <End Role="SystemOrganization" EntitySet="SystemOrganizations" />
+          </AssociationSet>
+          <AssociationSet Name="FK_SystemOrganizations_SystemUsers" Association="iERPCoreModel.FK_SystemOrganizations_SystemUsers">
+            <End Role="SystemUser" EntitySet="SystemUsers" />
+            <End Role="SystemOrganization" EntitySet="SystemOrganizations" />
+          </AssociationSet>
+          <AssociationSet Name="FK_SystemPermissions_SystemRoles" Association="iERPCoreModel.FK_SystemPermissions_SystemRoles">
+            <End Role="SystemRole" EntitySet="SystemRoles" />
+            <End Role="SystemPermission" EntitySet="SystemPermissions" />
+          </AssociationSet>
+          <AssociationSet Name="FK_SystemUsers_SystemUserInfomations" Association="iERPCoreModel.FK_SystemUsers_SystemUserInfomations">
+            <End Role="SystemUserInfomation" EntitySet="SystemUserInfomations" />
+            <End Role="SystemUser" EntitySet="SystemUsers" />
+          </AssociationSet>
+        </EntityContainer>
+        <EntityType Name="SystemAction">
+          <Key>
+            <PropertyRef Name="ID" />
+          </Key>
+          <Property Name="ID" Type="Int32" Nullable="false" annotation:StoreGeneratedPattern="Identity" />
+          <Property Name="Code" Type="String" Nullable="false" MaxLength="100" FixedLength="false" Unicode="true" />
+          <Property Name="Name" Type="String" Nullable="false" MaxLength="100" FixedLength="false" Unicode="true" />
+          <Property Name="ModuleCode" Type="String" Nullable="false" MaxLength="100" FixedLength="false" Unicode="true" />
+          <Property Name="FunctionCode" Type="String" Nullable="false" MaxLength="100" FixedLength="false" Unicode="true" />
+          <Property Name="IsActive" Type="Boolean" Nullable="false" />
+          <Property Name="IsDelete" Type="Boolean" Nullable="false" />
+          <Property Name="Description" Type="String" MaxLength="Max" FixedLength="false" Unicode="true" />
+          <Property Name="CreateBy" Type="Int32" />
+          <Property Name="CreateAt" Type="DateTime" Precision="3" />
+          <Property Name="UpdateBy" Type="Int32" />
+          <Property Name="UpdateAt" Type="DateTime" Precision="3" />
+        </EntityType>
+        <EntityType Name="SystemCustomer">
+          <Key>
+            <PropertyRef Name="ID" />
+          </Key>
+          <Property Name="ID" Type="Int32" Nullable="false" annotation:StoreGeneratedPattern="Identity" />
+          <Property Name="GUID" Type="Guid" />
+          <Property Name="Name" Type="String" Nullable="false" MaxLength="50" FixedLength="false" Unicode="true" />
+          <Property Name="Email" Type="String" Nullable="false" MaxLength="50" FixedLength="false" Unicode="true" />
+          <Property Name="Phone" Type="String" Nullable="false" MaxLength="50" FixedLength="false" Unicode="true" />
+          <Property Name="Address" Type="String" MaxLength="50" FixedLength="false" Unicode="true" />
+          <Property Name="Company" Type="String" MaxLength="50" FixedLength="false" Unicode="true" />
+          <Property Name="CountryID" Type="Int32" />
+          <Property Name="IsActive" Type="Boolean" />
+          <Property Name="ActiveAt" Type="DateTime" Precision="3" />
+          <Property Name="Code" Type="String" MaxLength="50" FixedLength="false" Unicode="true" />
+          <Property Name="DatabaseName" Type="String" MaxLength="50" FixedLength="false" Unicode="true" />
+          <Property Name="DatabaseDataSource" Type="String" MaxLength="50" FixedLength="false" Unicode="true" />
+          <Property Name="DatabaseUserID" Type="String" MaxLength="50" FixedLength="false" Unicode="true" />
+          <Property Name="DatabasePassword" Type="String" MaxLength="50" FixedLength="false" Unicode="true" />
+          <Property Name="Logo" Type="String" MaxLength="Max" FixedLength="false" Unicode="true" />
+          <Property Name="CreateAt" Type="DateTime" Precision="3" />
+          <Property Name="CreateBy" Type="Int32" />
+          <Property Name="UpdateAt" Type="DateTime" Precision="3" />
+          <Property Name="UpdateBy" Type="Int32" />
+        </EntityType>
+        <EntityType Name="SystemFunction">
+          <Key>
+            <PropertyRef Name="ID" />
+          </Key>
+          <Property Name="ID" Type="Int32" Nullable="false" annotation:StoreGeneratedPattern="Identity" />
+          <Property Name="Code" Type="String" Nullable="false" MaxLength="100" FixedLength="false" Unicode="true" />
+          <Property Name="Name" Type="String" Nullable="false" MaxLength="100" FixedLength="false" Unicode="true" />
+          <Property Name="ModuleCode" Type="String" Nullable="false" MaxLength="100" FixedLength="false" Unicode="true" />
+          <Property Name="ParentCode" Type="String" MaxLength="100" FixedLength="false" Unicode="true" />
+          <Property Name="IsGroup" Type="Boolean" Nullable="false" />
+          <Property Name="Url" Type="String" MaxLength="200" FixedLength="false" Unicode="true" />
+          <Property Name="IsActive" Type="Boolean" Nullable="false" />
+          <Property Name="IsShow" Type="Boolean" Nullable="false" />
+          <Property Name="IsDelete" Type="Boolean" Nullable="false" />
+          <Property Name="Icon" Type="String" MaxLength="50" FixedLength="false" Unicode="true" />
+          <Property Name="Position" Type="Int32" />
+          <Property Name="Description" Type="String" MaxLength="Max" FixedLength="false" Unicode="true" />
+          <Property Name="CreateBy" Type="Int32" />
+          <Property Name="CreateAt" Type="DateTime" Precision="3" />
+          <Property Name="UpdateBy" Type="Int32" />
+          <Property Name="UpdateAt" Type="DateTime" Precision="3" />
+        </EntityType>
+        <EntityType Name="SystemGroup">
+          <Key>
+            <PropertyRef Name="ID" />
+          </Key>
+          <Property Name="ID" Type="Int32" Nullable="false" annotation:StoreGeneratedPattern="Identity" />
+          <Property Name="ParentID" Type="Int32" Nullable="false" />
+          <Property Name="Name" Type="String" Nullable="false" MaxLength="50" FixedLength="false" Unicode="true" />
+          <Property Name="IsActive" Type="Boolean" Nullable="false" />
+          <Property Name="Description" Type="String" MaxLength="50" FixedLength="false" Unicode="true" />
+          <Property Name="CreateBy" Type="Int32" />
+          <Property Name="CreateAt" Type="DateTime" Precision="3" />
+          <Property Name="UpdateBy" Type="Int32" />
+          <Property Name="UpdateAt" Type="DateTime" Precision="3" />
+          <NavigationProperty Name="SystemRoles" Relationship="iERPCoreModel.FK_SystemRoles_SystemGroups" FromRole="SystemGroup" ToRole="SystemRole" />
+        </EntityType>
+        <EntityType Name="SystemModule">
+          <Key>
+            <PropertyRef Name="ID" />
+          </Key>
+          <Property Name="ID" Type="Int32" Nullable="false" annotation:StoreGeneratedPattern="Identity" />
+          <Property Name="Code" Type="String" Nullable="false" MaxLength="100" FixedLength="false" Unicode="true" />
+          <Property Name="Name" Type="String" Nullable="false" MaxLength="100" FixedLength="false" Unicode="true" />
+          <Property Name="IsActive" Type="Boolean" Nullable="false" />
+          <Property Name="IsShow" Type="Boolean" Nullable="false" />
+          <Property Name="IsDelete" Type="Boolean" Nullable="false" />
+          <Property Name="Icon" Type="String" MaxLength="50" FixedLength="false" Unicode="true" />
+          <Property Name="Position" Type="Int32" />
+          <Property Name="Description" Type="String" MaxLength="Max" FixedLength="false" Unicode="true" />
+          <Property Name="CreateBy" Type="Int32" />
+          <Property Name="CreateAt" Type="DateTime" Precision="3" />
+          <Property Name="UpdateBy" Type="Int32" />
+          <Property Name="UpdateAt" Type="DateTime" Precision="3" />
+        </EntityType>
+        <EntityType Name="SystemOrganization">
+          <Key>
+            <PropertyRef Name="ID" />
+          </Key>
+          <Property Name="ID" Type="Int32" Nullable="false" annotation:StoreGeneratedPattern="Identity" />
+          <Property Name="UserID" Type="Int32" Nullable="false" />
+          <Property Name="RoleID" Type="Int32" Nullable="false" />
+          <Property Name="CreateBy" Type="Int32" />
+          <Property Name="CreateAt" Type="DateTime" Precision="3" />
+          <NavigationProperty Name="SystemRole" Relationship="iERPCoreModel.FK_SystemOrganizations_SystemRoles" FromRole="SystemOrganization" ToRole="SystemRole" />
+          <NavigationProperty Name="SystemUser" Relationship="iERPCoreModel.FK_SystemOrganizations_SystemUsers" FromRole="SystemOrganization" ToRole="SystemUser" />
+        </EntityType>
+        <EntityType Name="SystemPermission">
+          <Key>
+            <PropertyRef Name="ID" />
+          </Key>
+          <Property Name="ID" Type="Int32" Nullable="false" annotation:StoreGeneratedPattern="Identity" />
+          <Property Name="ActionID" Type="Int32" Nullable="false" />
+          <Property Name="RoleID" Type="Int32" Nullable="false" />
+          <Property Name="CreateBy" Type="Int32" />
+          <Property Name="CreateAt" Type="DateTime" Precision="3" />
+          <NavigationProperty Name="SystemRole" Relationship="iERPCoreModel.FK_SystemPermissions_SystemRoles" FromRole="SystemPermission" ToRole="SystemRole" />
+        </EntityType>
+        <EntityType Name="SystemRole">
+          <Key>
+            <PropertyRef Name="ID" />
+          </Key>
+          <Property Name="ID" Type="Int32" Nullable="false" annotation:StoreGeneratedPattern="Identity" />
+          <Property Name="GroupID" Type="Int32" Nullable="false" />
+          <Property Name="Name" Type="String" Nullable="false" MaxLength="50" FixedLength="false" Unicode="true" />
+          <Property Name="IsActive" Type="Boolean" Nullable="false" />
+          <Property Name="Description" Type="String" MaxLength="50" FixedLength="false" Unicode="true" />
+          <Property Name="CreateBy" Type="Int32" />
+          <Property Name="CreateAt" Type="DateTime" Precision="3" />
+          <Property Name="UpdateBy" Type="Int32" />
+          <Property Name="UpdateAt" Type="DateTime" Precision="3" />
+          <NavigationProperty Name="SystemGroup" Relationship="iERPCoreModel.FK_SystemRoles_SystemGroups" FromRole="SystemRole" ToRole="SystemGroup" />
+          <NavigationProperty Name="SystemOrganizations" Relationship="iERPCoreModel.FK_SystemOrganizations_SystemRoles" FromRole="SystemRole" ToRole="SystemOrganization" />
+          <NavigationProperty Name="SystemPermissions" Relationship="iERPCoreModel.FK_SystemPermissions_SystemRoles" FromRole="SystemRole" ToRole="SystemPermission" />
+        </EntityType>
+        <EntityType Name="SystemUserInfomation">
+          <Key>
+            <PropertyRef Name="ID" />
+          </Key>
+          <Property Name="ID" Type="Int32" Nullable="false" annotation:StoreGeneratedPattern="Identity" />
+          <Property Name="Birthday" Type="DateTime" Precision="3" />
+          <Property Name="Address" Type="String" MaxLength="50" FixedLength="false" Unicode="true" />
+          <Property Name="Phone" Type="String" MaxLength="50" FixedLength="false" Unicode="true" />
+          <Property Name="CreateBy" Type="Int32" />
+          <Property Name="CreateAt" Type="DateTime" Precision="3" />
+          <Property Name="UpdateBy" Type="Int32" />
+          <Property Name="UpdateAt" Type="DateTime" Precision="3" />
+          <NavigationProperty Name="SystemUsers" Relationship="iERPCoreModel.FK_SystemUsers_SystemUserInfomations" FromRole="SystemUserInfomation" ToRole="SystemUser" />
+        </EntityType>
+        <EntityType Name="SystemUser">
+          <Key>
+            <PropertyRef Name="ID" />
+          </Key>
+          <Property Name="ID" Type="Int32" Nullable="false" annotation:StoreGeneratedPattern="Identity" />
+          <Property Name="FullName" Type="String" Nullable="false" MaxLength="50" FixedLength="false" Unicode="true" />
+          <Property Name="Account" Type="String" Nullable="false" MaxLength="50" FixedLength="false" Unicode="true" />
+          <Property Name="Password" Type="String" Nullable="false" MaxLength="50" FixedLength="false" Unicode="true" />
+          <Property Name="Email" Type="String" Nullable="false" MaxLength="50" FixedLength="false" Unicode="true" />
+          <Property Name="IsActive" Type="Boolean" Nullable="false" />
+          <Property Name="ActiveAt" Type="DateTime" Precision="3" />
+          <Property Name="InfoID" Type="Int32" />
+          <Property Name="CreateBy" Type="Int32" />
+          <Property Name="CreateAt" Type="DateTime" Precision="3" />
+          <Property Name="UpdateBy" Type="Int32" />
+          <Property Name="UpdateAt" Type="DateTime" Precision="3" />
+          <NavigationProperty Name="SystemOrganizations" Relationship="iERPCoreModel.FK_SystemOrganizations_SystemUsers" FromRole="SystemUser" ToRole="SystemOrganization" />
+          <NavigationProperty Name="SystemUserInfomation" Relationship="iERPCoreModel.FK_SystemUsers_SystemUserInfomations" FromRole="SystemUser" ToRole="SystemUserInfomation" />
+        </EntityType>
+        <Association Name="FK_SystemRoles_SystemGroups">
+          <End Type="iERPCoreModel.SystemGroup" Role="SystemGroup" Multiplicity="1" />
+          <End Type="iERPCoreModel.SystemRole" Role="SystemRole" Multiplicity="*" />
+          <ReferentialConstraint>
+            <Principal Role="SystemGroup">
+              <PropertyRef Name="ID" />
+            </Principal>
+            <Dependent Role="SystemRole">
+              <PropertyRef Name="GroupID" />
+            </Dependent>
+          </ReferentialConstraint>
+        </Association>
+        <Association Name="FK_SystemOrganizations_SystemRoles">
+          <End Type="iERPCoreModel.SystemRole" Role="SystemRole" Multiplicity="1" />
+          <End Type="iERPCoreModel.SystemOrganization" Role="SystemOrganization" Multiplicity="*" />
+          <ReferentialConstraint>
+            <Principal Role="SystemRole">
+              <PropertyRef Name="ID" />
+            </Principal>
+            <Dependent Role="SystemOrganization">
+              <PropertyRef Name="RoleID" />
+            </Dependent>
+          </ReferentialConstraint>
+        </Association>
+        <Association Name="FK_SystemOrganizations_SystemUsers">
+          <End Type="iERPCoreModel.SystemUser" Role="SystemUser" Multiplicity="1" />
+          <End Type="iERPCoreModel.SystemOrganization" Role="SystemOrganization" Multiplicity="*" />
+          <ReferentialConstraint>
+            <Principal Role="SystemUser">
+              <PropertyRef Name="ID" />
+            </Principal>
+            <Dependent Role="SystemOrganization">
+              <PropertyRef Name="UserID" />
+            </Dependent>
+          </ReferentialConstraint>
+        </Association>
+        <Association Name="FK_SystemPermissions_SystemRoles">
+          <End Type="iERPCoreModel.SystemRole" Role="SystemRole" Multiplicity="1" />
+          <End Type="iERPCoreModel.SystemPermission" Role="SystemPermission" Multiplicity="*" />
+          <ReferentialConstraint>
+            <Principal Role="SystemRole">
+              <PropertyRef Name="ID" />
+            </Principal>
+            <Dependent Role="SystemPermission">
+              <PropertyRef Name="RoleID" />
+            </Dependent>
+          </ReferentialConstraint>
+        </Association>
+        <Association Name="FK_SystemUsers_SystemUserInfomations">
+          <End Type="iERPCoreModel.SystemUserInfomation" Role="SystemUserInfomation" Multiplicity="0..1" />
+          <End Type="iERPCoreModel.SystemUser" Role="SystemUser" Multiplicity="*" />
+          <ReferentialConstraint>
+            <Principal Role="SystemUserInfomation">
+              <PropertyRef Name="ID" />
+            </Principal>
+            <Dependent Role="SystemUser">
+              <PropertyRef Name="InfoID" />
+            </Dependent>
+          </ReferentialConstraint>
+        </Association>
+        </Schema>
+    </edmx:ConceptualModels>
+    <!-- C-S mapping content -->
+    <edmx:Mappings>
+    <Mapping Space="C-S" xmlns="http://schemas.microsoft.com/ado/2009/11/mapping/cs">
+  <EntityContainerMapping StorageEntityContainer="iERPCoreModelStoreContainer" CdmEntityContainer="iERPDataEntities">
+    <EntitySetMapping Name="SystemActions">
+      <EntityTypeMapping TypeName="IsTypeOf(iERPCoreModel.SystemAction)">
+        <MappingFragment StoreEntitySet="SystemActions">
+          <ScalarProperty Name="ID" ColumnName="ID" />
+          <ScalarProperty Name="Code" ColumnName="Code" />
+          <ScalarProperty Name="Name" ColumnName="Name" />
+          <ScalarProperty Name="ModuleCode" ColumnName="ModuleCode" />
+          <ScalarProperty Name="FunctionCode" ColumnName="FunctionCode" />
+          <ScalarProperty Name="IsActive" ColumnName="IsActive" />
+          <ScalarProperty Name="IsDelete" ColumnName="IsDelete" />
+          <ScalarProperty Name="Description" ColumnName="Description" />
+          <ScalarProperty Name="CreateBy" ColumnName="CreateBy" />
+          <ScalarProperty Name="CreateAt" ColumnName="CreateAt" />
+          <ScalarProperty Name="UpdateBy" ColumnName="UpdateBy" />
+          <ScalarProperty Name="UpdateAt" ColumnName="UpdateAt" />
+        </MappingFragment>
+      </EntityTypeMapping>
+    </EntitySetMapping>
+    <EntitySetMapping Name="SystemCustomers">
+      <EntityTypeMapping TypeName="IsTypeOf(iERPCoreModel.SystemCustomer)">
+        <MappingFragment StoreEntitySet="SystemCustomers">
+          <ScalarProperty Name="ID" ColumnName="ID" />
+          <ScalarProperty Name="GUID" ColumnName="GUID" />
+          <ScalarProperty Name="Name" ColumnName="Name" />
+          <ScalarProperty Name="Email" ColumnName="Email" />
+          <ScalarProperty Name="Phone" ColumnName="Phone" />
+          <ScalarProperty Name="Address" ColumnName="Address" />
+          <ScalarProperty Name="Company" ColumnName="Company" />
+          <ScalarProperty Name="CountryID" ColumnName="CountryID" />
+          <ScalarProperty Name="IsActive" ColumnName="IsActive" />
+          <ScalarProperty Name="ActiveAt" ColumnName="ActiveAt" />
+          <ScalarProperty Name="Code" ColumnName="Code" />
+          <ScalarProperty Name="DatabaseName" ColumnName="DatabaseName" />
+          <ScalarProperty Name="DatabaseDataSource" ColumnName="DatabaseDataSource" />
+          <ScalarProperty Name="DatabaseUserID" ColumnName="DatabaseUserID" />
+          <ScalarProperty Name="DatabasePassword" ColumnName="DatabasePassword" />
+          <ScalarProperty Name="Logo" ColumnName="Logo" />
+          <ScalarProperty Name="CreateAt" ColumnName="CreateAt" />
+          <ScalarProperty Name="CreateBy" ColumnName="CreateBy" />
+          <ScalarProperty Name="UpdateAt" ColumnName="UpdateAt" />
+          <ScalarProperty Name="UpdateBy" ColumnName="UpdateBy" />
+        </MappingFragment>
+      </EntityTypeMapping>
+    </EntitySetMapping>
+    <EntitySetMapping Name="SystemFunctions">
+      <EntityTypeMapping TypeName="IsTypeOf(iERPCoreModel.SystemFunction)">
+        <MappingFragment StoreEntitySet="SystemFunctions">
+          <ScalarProperty Name="ID" ColumnName="ID" />
+          <ScalarProperty Name="Code" ColumnName="Code" />
+          <ScalarProperty Name="Name" ColumnName="Name" />
+          <ScalarProperty Name="ModuleCode" ColumnName="ModuleCode" />
+          <ScalarProperty Name="ParentCode" ColumnName="ParentCode" />
+          <ScalarProperty Name="IsGroup" ColumnName="IsGroup" />
+          <ScalarProperty Name="Url" ColumnName="Url" />
+          <ScalarProperty Name="IsActive" ColumnName="IsActive" />
+          <ScalarProperty Name="IsShow" ColumnName="IsShow" />
+          <ScalarProperty Name="IsDelete" ColumnName="IsDelete" />
+          <ScalarProperty Name="Icon" ColumnName="Icon" />
+          <ScalarProperty Name="Position" ColumnName="Position" />
+          <ScalarProperty Name="Description" ColumnName="Description" />
+          <ScalarProperty Name="CreateBy" ColumnName="CreateBy" />
+          <ScalarProperty Name="CreateAt" ColumnName="CreateAt" />
+          <ScalarProperty Name="UpdateBy" ColumnName="UpdateBy" />
+          <ScalarProperty Name="UpdateAt" ColumnName="UpdateAt" />
+        </MappingFragment>
+      </EntityTypeMapping>
+    </EntitySetMapping>
+    <EntitySetMapping Name="SystemGroups">
+      <EntityTypeMapping TypeName="IsTypeOf(iERPCoreModel.SystemGroup)">
+        <MappingFragment StoreEntitySet="SystemGroups">
+          <ScalarProperty Name="ID" ColumnName="ID" />
+          <ScalarProperty Name="ParentID" ColumnName="ParentID" />
+          <ScalarProperty Name="Name" ColumnName="Name" />
+          <ScalarProperty Name="IsActive" ColumnName="IsActive" />
+          <ScalarProperty Name="Description" ColumnName="Description" />
+          <ScalarProperty Name="CreateBy" ColumnName="CreateBy" />
+          <ScalarProperty Name="CreateAt" ColumnName="CreateAt" />
+          <ScalarProperty Name="UpdateBy" ColumnName="UpdateBy" />
+          <ScalarProperty Name="UpdateAt" ColumnName="UpdateAt" />
+        </MappingFragment>
+      </EntityTypeMapping>
+    </EntitySetMapping>
+    <EntitySetMapping Name="SystemModules">
+      <EntityTypeMapping TypeName="IsTypeOf(iERPCoreModel.SystemModule)">
+        <MappingFragment StoreEntitySet="SystemModules">
+          <ScalarProperty Name="ID" ColumnName="ID" />
+          <ScalarProperty Name="Code" ColumnName="Code" />
+          <ScalarProperty Name="Name" ColumnName="Name" />
+          <ScalarProperty Name="IsActive" ColumnName="IsActive" />
+          <ScalarProperty Name="IsShow" ColumnName="IsShow" />
+          <ScalarProperty Name="IsDelete" ColumnName="IsDelete" />
+          <ScalarProperty Name="Icon" ColumnName="Icon" />
+          <ScalarProperty Name="Position" ColumnName="Position" />
+          <ScalarProperty Name="Description" ColumnName="Description" />
+          <ScalarProperty Name="CreateBy" ColumnName="CreateBy" />
+          <ScalarProperty Name="CreateAt" ColumnName="CreateAt" />
+          <ScalarProperty Name="UpdateBy" ColumnName="UpdateBy" />
+          <ScalarProperty Name="UpdateAt" ColumnName="UpdateAt" />
+        </MappingFragment>
+      </EntityTypeMapping>
+    </EntitySetMapping>
+    <EntitySetMapping Name="SystemOrganizations">
+      <EntityTypeMapping TypeName="IsTypeOf(iERPCoreModel.SystemOrganization)">
+        <MappingFragment StoreEntitySet="SystemOrganizations">
+          <ScalarProperty Name="ID" ColumnName="ID" />
+          <ScalarProperty Name="UserID" ColumnName="UserID" />
+          <ScalarProperty Name="RoleID" ColumnName="RoleID" />
+          <ScalarProperty Name="CreateBy" ColumnName="CreateBy" />
+          <ScalarProperty Name="CreateAt" ColumnName="CreateAt" />
+        </MappingFragment>
+      </EntityTypeMapping>
+    </EntitySetMapping>
+    <EntitySetMapping Name="SystemPermissions">
+      <EntityTypeMapping TypeName="IsTypeOf(iERPCoreModel.SystemPermission)">
+        <MappingFragment StoreEntitySet="SystemPermissions">
+          <ScalarProperty Name="ID" ColumnName="ID" />
+          <ScalarProperty Name="ActionID" ColumnName="ActionID" />
+          <ScalarProperty Name="RoleID" ColumnName="RoleID" />
+          <ScalarProperty Name="CreateBy" ColumnName="CreateBy" />
+          <ScalarProperty Name="CreateAt" ColumnName="CreateAt" />
+        </MappingFragment>
+      </EntityTypeMapping>
+    </EntitySetMapping>
+    <EntitySetMapping Name="SystemRoles">
+      <EntityTypeMapping TypeName="IsTypeOf(iERPCoreModel.SystemRole)">
+        <MappingFragment StoreEntitySet="SystemRoles">
+          <ScalarProperty Name="ID" ColumnName="ID" />
+          <ScalarProperty Name="GroupID" ColumnName="GroupID" />
+          <ScalarProperty Name="Name" ColumnName="Name" />
+          <ScalarProperty Name="IsActive" ColumnName="IsActive" />
+          <ScalarProperty Name="Description" ColumnName="Description" />
+          <ScalarProperty Name="CreateBy" ColumnName="CreateBy" />
+          <ScalarProperty Name="CreateAt" ColumnName="CreateAt" />
+          <ScalarProperty Name="UpdateBy" ColumnName="UpdateBy" />
+          <ScalarProperty Name="UpdateAt" ColumnName="UpdateAt" />
+        </MappingFragment>
+      </EntityTypeMapping>
+    </EntitySetMapping>
+    <EntitySetMapping Name="SystemUserInfomations">
+      <EntityTypeMapping TypeName="IsTypeOf(iERPCoreModel.SystemUserInfomation)">
+        <MappingFragment StoreEntitySet="SystemUserInfomations">
+          <ScalarProperty Name="ID" ColumnName="ID" />
+          <ScalarProperty Name="Birthday" ColumnName="Birthday" />
+          <ScalarProperty Name="Address" ColumnName="Address" />
+          <ScalarProperty Name="Phone" ColumnName="Phone" />
+          <ScalarProperty Name="CreateBy" ColumnName="CreateBy" />
+          <ScalarProperty Name="CreateAt" ColumnName="CreateAt" />
+          <ScalarProperty Name="UpdateBy" ColumnName="UpdateBy" />
+          <ScalarProperty Name="UpdateAt" ColumnName="UpdateAt" />
+        </MappingFragment>
+      </EntityTypeMapping>
+    </EntitySetMapping>
+    <EntitySetMapping Name="SystemUsers">
+      <EntityTypeMapping TypeName="IsTypeOf(iERPCoreModel.SystemUser)">
+        <MappingFragment StoreEntitySet="SystemUsers">
+          <ScalarProperty Name="ID" ColumnName="ID" />
+          <ScalarProperty Name="FullName" ColumnName="FullName" />
+          <ScalarProperty Name="Account" ColumnName="Account" />
+          <ScalarProperty Name="Password" ColumnName="Password" />
+          <ScalarProperty Name="Email" ColumnName="Email" />
+          <ScalarProperty Name="IsActive" ColumnName="IsActive" />
+          <ScalarProperty Name="ActiveAt" ColumnName="ActiveAt" />
+          <ScalarProperty Name="InfoID" ColumnName="InfoID" />
+          <ScalarProperty Name="CreateBy" ColumnName="CreateBy" />
+          <ScalarProperty Name="CreateAt" ColumnName="CreateAt" />
+          <ScalarProperty Name="UpdateBy" ColumnName="UpdateBy" />
+          <ScalarProperty Name="UpdateAt" ColumnName="UpdateAt" />
+        </MappingFragment>
+      </EntityTypeMapping>
+    </EntitySetMapping>
+  </EntityContainerMapping>
+</Mapping></edmx:Mappings>
+  </edmx:Runtime>
+  <!-- EF Designer content (DO NOT EDIT MANUALLY BELOW HERE) -->
+  <Designer xmlns="http://schemas.microsoft.com/ado/2009/11/edmx">
+    <Connection>
+      <DesignerInfoPropertySet>
+        <DesignerProperty Name="MetadataArtifactProcessing" Value="EmbedInOutputAssembly" />
+      </DesignerInfoPropertySet>
+    </Connection>
+    <Options>
+      <DesignerInfoPropertySet>
+        <DesignerProperty Name="ValidateOnBuild" Value="true" />
+        <DesignerProperty Name="EnablePluralization" Value="true" />
+        <DesignerProperty Name="IncludeForeignKeysInModel" Value="true" />
+        <DesignerProperty Name="UseLegacyProvider" Value="False" />
+        <DesignerProperty Name="CodeGenerationStrategy" Value="None" />
+      </DesignerInfoPropertySet>
+    </Options>
+    <!-- Diagram content (shape and connector positions) -->
+    <Diagrams></Diagrams>
+  </Designer>
+</edmx:Edmx>

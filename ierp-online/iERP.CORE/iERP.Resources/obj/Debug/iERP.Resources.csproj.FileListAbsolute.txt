@@ -1,0 +1,32 @@
+E:\DAS_Working_Code\iERP.CORE\Source Code\iERP.Resources\bin\Debug\iERP.Resources.dll
+E:\DAS_Working_Code\iERP.CORE\Source Code\iERP.Resources\bin\Debug\iERP.Resources.pdb
+E:\DAS_Working_Code\iERP.CORE\Source Code\iERP.Resources\bin\Debug\vi\iERP.Resources.resources.dll
+E:\DAS_Working_Code\iERP.CORE\Source Code\iERP.Resources\obj\Debug\iERP.Resources.csprojAssemblyReference.cache
+E:\DAS_Working_Code\iERP.CORE\Source Code\iERP.Resources\obj\Debug\iERP.Resources.Resource.resources
+E:\DAS_Working_Code\iERP.CORE\Source Code\iERP.Resources\obj\Debug\iERP.Resources.Resource.vi.resources
+E:\DAS_Working_Code\iERP.CORE\Source Code\iERP.Resources\obj\Debug\iERP.Resources.csproj.GenerateResource.cache
+E:\DAS_Working_Code\iERP.CORE\Source Code\iERP.Resources\obj\Debug\iERP.Resources.csproj.CoreCompileInputs.cache
+E:\DAS_Working_Code\iERP.CORE\Source Code\iERP.Resources\obj\Debug\vi\iERP.Resources.resources.dll
+E:\DAS_Working_Code\iERP.CORE\Source Code\iERP.Resources\obj\Debug\iERP.Resources.dll
+E:\DAS_Working_Code\iERP.CORE\Source Code\iERP.Resources\obj\Debug\iERP.Resources.pdb
+D:\sources\Repos\DoAn2021\iso-online\iERP.CORE\iERP.Resources\bin\Debug\iERP.Resources.dll
+D:\sources\Repos\DoAn2021\iso-online\iERP.CORE\iERP.Resources\bin\Debug\iERP.Resources.pdb
+D:\sources\Repos\DoAn2021\iso-online\iERP.CORE\iERP.Resources\bin\Debug\vi\iERP.Resources.resources.dll
+D:\sources\Repos\DoAn2021\iso-online\iERP.CORE\iERP.Resources\obj\Debug\iERP.Resources.Resource.resources
+D:\sources\Repos\DoAn2021\iso-online\iERP.CORE\iERP.Resources\obj\Debug\iERP.Resources.Resource.vi.resources
+D:\sources\Repos\DoAn2021\iso-online\iERP.CORE\iERP.Resources\obj\Debug\iERP.Resources.csproj.GenerateResource.cache
+D:\sources\Repos\DoAn2021\iso-online\iERP.CORE\iERP.Resources\obj\Debug\iERP.Resources.csproj.CoreCompileInputs.cache
+D:\sources\Repos\DoAn2021\iso-online\iERP.CORE\iERP.Resources\obj\Debug\vi\iERP.Resources.resources.dll
+D:\sources\Repos\DoAn2021\iso-online\iERP.CORE\iERP.Resources\obj\Debug\iERP.Resources.dll
+D:\sources\Repos\DoAn2021\iso-online\iERP.CORE\iERP.Resources\obj\Debug\iERP.Resources.pdb
+D:\sources\Repos\iERP-System\iso-online\iERP.CORE\iERP.Resources\bin\Debug\iERP.Resources.dll
+D:\sources\Repos\iERP-System\iso-online\iERP.CORE\iERP.Resources\bin\Debug\iERP.Resources.pdb
+D:\sources\Repos\iERP-System\iso-online\iERP.CORE\iERP.Resources\bin\Debug\vi\iERP.Resources.resources.dll
+D:\sources\Repos\iERP-System\iso-online\iERP.CORE\iERP.Resources\obj\Debug\iERP.Resources.csproj.AssemblyReference.cache
+D:\sources\Repos\iERP-System\iso-online\iERP.CORE\iERP.Resources\obj\Debug\iERP.Resources.Resource.resources
+D:\sources\Repos\iERP-System\iso-online\iERP.CORE\iERP.Resources\obj\Debug\iERP.Resources.Resource.vi.resources
+D:\sources\Repos\iERP-System\iso-online\iERP.CORE\iERP.Resources\obj\Debug\iERP.Resources.csproj.GenerateResource.cache
+D:\sources\Repos\iERP-System\iso-online\iERP.CORE\iERP.Resources\obj\Debug\iERP.Resources.csproj.CoreCompileInputs.cache
+D:\sources\Repos\iERP-System\iso-online\iERP.CORE\iERP.Resources\obj\Debug\vi\iERP.Resources.resources.dll
+D:\sources\Repos\iERP-System\iso-online\iERP.CORE\iERP.Resources\obj\Debug\iERP.Resources.dll
+D:\sources\Repos\iERP-System\iso-online\iERP.CORE\iERP.Resources\obj\Debug\iERP.Resources.pdb

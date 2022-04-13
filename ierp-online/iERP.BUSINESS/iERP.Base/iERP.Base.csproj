@@ -1,0 +1,1176 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="12.0" DefaultTargets="Build" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <Import Project="$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props" Condition="Exists('$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props')" />
+  <PropertyGroup>
+    <Configuration Condition=" '$(Configuration)' == '' ">Debug</Configuration>
+    <Platform Condition=" '$(Platform)' == '' ">AnyCPU</Platform>
+    <ProjectGuid>{C3E4AF7A-DF80-4F80-B5B9-71BFF39A2E71}</ProjectGuid>
+    <OutputType>Library</OutputType>
+    <AppDesignerFolder>Properties</AppDesignerFolder>
+    <RootNamespace>iERP.Base</RootNamespace>
+    <AssemblyName>iERP.Base</AssemblyName>
+    <TargetFrameworkVersion>v4.8</TargetFrameworkVersion>
+    <FileAlignment>512</FileAlignment>
+    <SccProjectName>SAK</SccProjectName>
+    <SccLocalPath>SAK</SccLocalPath>
+    <SccAuxPath>SAK</SccAuxPath>
+    <SccProvider>SAK</SccProvider>
+    <TargetFrameworkProfile />
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Debug|AnyCPU' ">
+    <DebugSymbols>true</DebugSymbols>
+    <DebugType>full</DebugType>
+    <Optimize>false</Optimize>
+    <OutputPath>bin\Debug\</OutputPath>
+    <DefineConstants>DEBUG;TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+    <UseVSHostingProcess>false</UseVSHostingProcess>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Release|AnyCPU' ">
+    <DebugType>pdbonly</DebugType>
+    <Optimize>true</Optimize>
+    <OutputPath>bin\Release\</OutputPath>
+    <DefineConstants>TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+  </PropertyGroup>
+  <ItemGroup>
+    <Reference Include="EntityFramework, Version=6.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089, processorArchitecture=MSIL">
+      <SpecificVersion>False</SpecificVersion>
+      <HintPath>..\packages\EntityFramework.6.0.0\lib\net45\EntityFramework.dll</HintPath>
+    </Reference>
+    <Reference Include="EntityFramework.SqlServer, Version=6.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089, processorArchitecture=MSIL">
+      <SpecificVersion>False</SpecificVersion>
+      <HintPath>..\packages\EntityFramework.6.0.0\lib\net45\EntityFramework.SqlServer.dll</HintPath>
+    </Reference>
+    <Reference Include="Microsoft.Web.Helpers, Version=3.0.0.0, Culture=neutral, PublicKeyToken=31bf3856ad364e35, processorArchitecture=MSIL">
+      <HintPath>..\packages\Microsoft.AspNet.WebHelpers.3.2.7\lib\net45\Microsoft.Web.Helpers.dll</HintPath>
+    </Reference>
+    <Reference Include="Microsoft.Web.Infrastructure, Version=1.0.0.0, Culture=neutral, PublicKeyToken=31bf3856ad364e35, processorArchitecture=MSIL">
+      <HintPath>..\packages\Microsoft.Web.Infrastructure.1.0.0.0\lib\net40\Microsoft.Web.Infrastructure.dll</HintPath>
+    </Reference>
+    <Reference Include="System" />
+    <Reference Include="System.ComponentModel.DataAnnotations" />
+    <Reference Include="System.Core" />
+    <Reference Include="System.Runtime.Serialization" />
+    <Reference Include="System.Security" />
+    <Reference Include="System.Web.Helpers, Version=3.0.0.0, Culture=neutral, PublicKeyToken=31bf3856ad364e35, processorArchitecture=MSIL">
+      <HintPath>..\packages\Microsoft.AspNet.WebPages.3.2.7\lib\net45\System.Web.Helpers.dll</HintPath>
+    </Reference>
+    <Reference Include="System.Web.Razor, Version=3.0.0.0, Culture=neutral, PublicKeyToken=31bf3856ad364e35, processorArchitecture=MSIL">
+      <HintPath>..\packages\Microsoft.AspNet.Razor.3.2.7\lib\net45\System.Web.Razor.dll</HintPath>
+    </Reference>
+    <Reference Include="System.Web.WebPages, Version=3.0.0.0, Culture=neutral, PublicKeyToken=31bf3856ad364e35, processorArchitecture=MSIL">
+      <HintPath>..\packages\Microsoft.AspNet.WebPages.3.2.7\lib\net45\System.Web.WebPages.dll</HintPath>
+    </Reference>
+    <Reference Include="System.Web.WebPages.Deployment, Version=3.0.0.0, Culture=neutral, PublicKeyToken=31bf3856ad364e35, processorArchitecture=MSIL">
+      <HintPath>..\packages\Microsoft.AspNet.WebPages.3.2.7\lib\net45\System.Web.WebPages.Deployment.dll</HintPath>
+    </Reference>
+    <Reference Include="System.Web.WebPages.Razor, Version=3.0.0.0, Culture=neutral, PublicKeyToken=31bf3856ad364e35, processorArchitecture=MSIL">
+      <HintPath>..\packages\Microsoft.AspNet.WebPages.3.2.7\lib\net45\System.Web.WebPages.Razor.dll</HintPath>
+    </Reference>
+    <Reference Include="System.Xml.Linq" />
+    <Reference Include="System.Data.DataSetExtensions" />
+    <Reference Include="Microsoft.CSharp" />
+    <Reference Include="System.Data" />
+    <Reference Include="System.Xml" />
+    <Reference Include="WebMatrix.Data, Version=3.0.0.0, Culture=neutral, PublicKeyToken=31bf3856ad364e35, processorArchitecture=MSIL">
+      <HintPath>..\packages\Microsoft.AspNet.WebPages.Data.3.2.7\lib\net45\WebMatrix.Data.dll</HintPath>
+    </Reference>
+    <Reference Include="WebMatrix.WebData, Version=3.0.0.0, Culture=neutral, PublicKeyToken=31bf3856ad364e35, processorArchitecture=MSIL">
+      <HintPath>..\packages\Microsoft.AspNet.WebPages.WebData.3.2.7\lib\net45\WebMatrix.WebData.dll</HintPath>
+    </Reference>
+  </ItemGroup>
+  <ItemGroup>
+    <Compile Include="AccountingDebtType.cs">
+      <DependentUpon>iERPBusinessModel.tt</DependentUpon>
+    </Compile>
+    <Compile Include="AccountingPayment.cs">
+      <DependentUpon>iERPBusinessModel.tt</DependentUpon>
+    </Compile>
+    <Compile Include="AccountingPaymentPlan.cs">
+      <DependentUpon>iERPBusinessModel.tt</DependentUpon>
+    </Compile>
+    <Compile Include="AccountingReasonSpending.cs">
+      <DependentUpon>iERPBusinessModel.tt</DependentUpon>
+    </Compile>
+    <Compile Include="AccountingSpendingBill.cs">
+      <DependentUpon>iERPBusinessModel.tt</DependentUpon>
+    </Compile>
+    <Compile Include="AccountingSpendingBillDetail.cs">
+      <DependentUpon>iERPBusinessModel.tt</DependentUpon>
+    </Compile>
+    <Compile Include="AccountingSuggestAdvance.cs">
+      <DependentUpon>iERPBusinessModel.tt</DependentUpon>
+    </Compile>
+    <Compile Include="AttachmentFile.cs">
+      <DependentUpon>iERPBusinessModel.tt</DependentUpon>
+    </Compile>
+    <Compile Include="Audit.cs">
+      <DependentUpon>iERPBusinessModel.tt</DependentUpon>
+    </Compile>
+    <Compile Include="AuditResult.cs">
+      <DependentUpon>iERPBusinessModel.tt</DependentUpon>
+    </Compile>
+    <Compile Include="BusinessAction.cs">
+      <DependentUpon>iERPBusinessModel.tt</DependentUpon>
+    </Compile>
+    <Compile Include="BusinessFunction.cs">
+      <DependentUpon>iERPBusinessModel.tt</DependentUpon>
+    </Compile>
+    <Compile Include="BusinessModule.cs">
+      <DependentUpon>iERPBusinessModel.tt</DependentUpon>
+    </Compile>
+    <Compile Include="CalendarCategory.cs">
+      <DependentUpon>iERPBusinessModel.tt</DependentUpon>
+    </Compile>
+    <Compile Include="CalendarOverride.cs">
+      <DependentUpon>iERPBusinessModel.tt</DependentUpon>
+    </Compile>
+    <Compile Include="CalendarTimeOverride.cs">
+      <DependentUpon>iERPBusinessModel.tt</DependentUpon>
+    </Compile>
+    <Compile Include="CenterAction.cs">
+      <DependentUpon>iERPCenterModel.tt</DependentUpon>
+    </Compile>
+    <Compile Include="CenterAuditAnswer.cs">
+      <DependentUpon>iERPCenterModel.tt</DependentUpon>
+    </Compile>
+    <Compile Include="CenterAuditCategoryQuestion.cs">
+      <DependentUpon>iERPCenterModel.tt</DependentUpon>
+    </Compile>
+    <Compile Include="CenterAuditQuestion.cs">
+      <DependentUpon>iERPCenterModel.tt</DependentUpon>
+    </Compile>
+    <Compile Include="CenterDepartmentRequirment.cs">
+      <DependentUpon>iERPCenterModel.tt</DependentUpon>
+    </Compile>
+    <Compile Include="CenterDepartmentRequirmentAttachment.cs">
+      <DependentUpon>iERPCenterModel.tt</DependentUpon>
+    </Compile>
+    <Compile Include="CenterDepartmentRequirmentCategory.cs">
+      <DependentUpon>iERPCenterModel.tt</DependentUpon>
+    </Compile>
+    <Compile Include="CenterFunction.cs">
+      <DependentUpon>iERPCenterModel.tt</DependentUpon>
+    </Compile>
+    <Compile Include="CenterKPICriteria.cs">
+      <DependentUpon>iERPCenterModel.tt</DependentUpon>
+    </Compile>
+    <Compile Include="CenterKPICriteriaCategory.cs">
+      <DependentUpon>iERPCenterModel.tt</DependentUpon>
+    </Compile>
+    <Compile Include="CenterKPICriteriaPoint.cs">
+      <DependentUpon>iERPCenterModel.tt</DependentUpon>
+    </Compile>
+    <Compile Include="CenterModule.cs">
+      <DependentUpon>iERPCenterModel.tt</DependentUpon>
+    </Compile>
+    <Compile Include="CenterRisk.cs">
+      <DependentUpon>iERPCenterModel.tt</DependentUpon>
+    </Compile>
+    <Compile Include="CenterRiskCategory.cs">
+      <DependentUpon>iERPCenterModel.tt</DependentUpon>
+    </Compile>
+    <Compile Include="CenterRiskMethod.cs">
+      <DependentUpon>iERPCenterModel.tt</DependentUpon>
+    </Compile>
+    <Compile Include="CenterRiskTreatment.cs">
+      <DependentUpon>iERPCenterModel.tt</DependentUpon>
+    </Compile>
+    <Compile Include="CenterSystem.cs">
+      <DependentUpon>iERPCenterModel.tt</DependentUpon>
+    </Compile>
+    <Compile Include="Chat.cs">
+      <DependentUpon>iERPBusinessModel.tt</DependentUpon>
+    </Compile>
+    <Compile Include="CommonCity.cs">
+      <DependentUpon>iERPBusinessModel.tt</DependentUpon>
+    </Compile>
+    <Compile Include="CommonCountry.cs">
+      <DependentUpon>iERPBusinessModel.tt</DependentUpon>
+    </Compile>
+    <Compile Include="Customer.cs">
+      <DependentUpon>iERPBusinessModel.tt</DependentUpon>
+    </Compile>
+    <Compile Include="CustomerAssess.cs">
+      <DependentUpon>iERPBusinessModel.tt</DependentUpon>
+    </Compile>
+    <Compile Include="CustomerAssessObject.cs">
+      <DependentUpon>iERPBusinessModel.tt</DependentUpon>
+    </Compile>
+    <Compile Include="CustomerAssessResult.cs">
+      <DependentUpon>iERPBusinessModel.tt</DependentUpon>
+    </Compile>
+    <Compile Include="CustomerCampaign.cs">
+      <DependentUpon>iERPBusinessModel.tt</DependentUpon>
+    </Compile>
+    <Compile Include="CustomerCampaignAudit.cs">
+      <DependentUpon>iERPBusinessModel.tt</DependentUpon>
+    </Compile>
+    <Compile Include="CustomerCampaignPlan.cs">
+      <DependentUpon>iERPBusinessModel.tt</DependentUpon>
+    </Compile>
+    <Compile Include="CustomerCampaignTarget.cs">
+      <DependentUpon>iERPBusinessModel.tt</DependentUpon>
+    </Compile>
+    <Compile Include="CustomerCare.cs">
+      <DependentUpon>iERPBusinessModel.tt</DependentUpon>
+    </Compile>
+    <Compile Include="CustomerCareObject.cs">
+      <DependentUpon>iERPBusinessModel.tt</DependentUpon>
+    </Compile>
+    <Compile Include="CustomerCareResult.cs">
+      <DependentUpon>iERPBusinessModel.tt</DependentUpon>
+    </Compile>
+    <Compile Include="CustomerCategory.cs">
+      <DependentUpon>iERPBusinessModel.tt</DependentUpon>
+    </Compile>
+    <Compile Include="CustomerCategoryCustomer.cs">
+      <DependentUpon>iERPBusinessModel.tt</DependentUpon>
+    </Compile>
+    <Compile Include="CustomerCategoryDepartment.cs">
+      <DependentUpon>iERPBusinessModel.tt</DependentUpon>
+    </Compile>
+    <Compile Include="CustomerContact.cs">
+      <DependentUpon>iERPBusinessModel.tt</DependentUpon>
+    </Compile>
+    <Compile Include="CustomerContactCalendar.cs">
+      <DependentUpon>iERPBusinessModel.tt</DependentUpon>
+    </Compile>
+    <Compile Include="CustomerContactForm.cs">
+      <DependentUpon>iERPBusinessModel.tt</DependentUpon>
+    </Compile>
+    <Compile Include="CustomerContactHistory.cs">
+      <DependentUpon>iERPBusinessModel.tt</DependentUpon>
+    </Compile>
+    <Compile Include="CustomerContactHistoryAttachmentFile.cs">
+      <DependentUpon>iERPBusinessModel.tt</DependentUpon>
+    </Compile>
+    <Compile Include="CustomerContract.cs">
+      <DependentUpon>iERPBusinessModel.tt</DependentUpon>
+    </Compile>
+    <Compile Include="CustomerContractAttachmentFile.cs">
+      <DependentUpon>iERPBusinessModel.tt</DependentUpon>
+    </Compile>
+    <Compile Include="CustomerCriteria.cs">
+      <DependentUpon>iERPBusinessModel.tt</DependentUpon>
+    </Compile>
+    <Compile Include="CustomerCriteriaCategory.cs">
+      <DependentUpon>iERPBusinessModel.tt</DependentUpon>
+    </Compile>
+    <Compile Include="CustomerFeedback.cs">
+      <DependentUpon>iERPBusinessModel.tt</DependentUpon>
+    </Compile>
+    <Compile Include="CustomerOrder.cs">
+      <DependentUpon>iERPBusinessModel.tt</DependentUpon>
+    </Compile>
+    <Compile Include="CustomerOrderAttachmentFile.cs">
+      <DependentUpon>iERPBusinessModel.tt</DependentUpon>
+    </Compile>
+    <Compile Include="CustomerSurvey.cs">
+      <DependentUpon>iERPBusinessModel.tt</DependentUpon>
+    </Compile>
+    <Compile Include="CustomerSurveyObject.cs">
+      <DependentUpon>iERPBusinessModel.tt</DependentUpon>
+    </Compile>
+    <Compile Include="CustomerSurveyQuestion.cs">
+      <DependentUpon>iERPBusinessModel.tt</DependentUpon>
+    </Compile>
+    <Compile Include="CustomerSurveyResult.cs">
+      <DependentUpon>iERPBusinessModel.tt</DependentUpon>
+    </Compile>
+    <Compile Include="CustomerSystem.cs">
+      <DependentUpon>iERPCenterModel.tt</DependentUpon>
+    </Compile>
+    <Compile Include="CustomerSystemModule.cs">
+      <DependentUpon>iERPCenterModel.tt</DependentUpon>
+    </Compile>
+    <Compile Include="CustomerType.cs">
+      <DependentUpon>iERPBusinessModel.tt</DependentUpon>
+    </Compile>
+    <Compile Include="DepartmentBroad.cs">
+      <DependentUpon>iERPBusinessModel.tt</DependentUpon>
+    </Compile>
+    <Compile Include="DepartmentBroadCategory.cs">
+      <DependentUpon>iERPBusinessModel.tt</DependentUpon>
+    </Compile>
+    <Compile Include="DepartmentLegal.cs">
+      <DependentUpon>iERPBusinessModel.tt</DependentUpon>
+    </Compile>
+    <Compile Include="DepartmentLegalAttachment.cs">
+      <DependentUpon>iERPBusinessModel.tt</DependentUpon>
+    </Compile>
+    <Compile Include="DepartmentLegalAuditResult.cs">
+      <DependentUpon>iERPBusinessModel.tt</DependentUpon>
+    </Compile>
+    <Compile Include="DepartmentPolicy.cs">
+      <DependentUpon>iERPBusinessModel.tt</DependentUpon>
+    </Compile>
+    <Compile Include="DepartmentPolicyAttachment.cs">
+      <DependentUpon>iERPBusinessModel.tt</DependentUpon>
+    </Compile>
+    <Compile Include="DepartmentRegulatory.cs">
+      <DependentUpon>iERPBusinessModel.tt</DependentUpon>
+    </Compile>
+    <Compile Include="DepartmentRegulatoryAttachment.cs">
+      <DependentUpon>iERPBusinessModel.tt</DependentUpon>
+    </Compile>
+    <Compile Include="DepartmentRegulatoryAuditResult.cs">
+      <DependentUpon>iERPBusinessModel.tt</DependentUpon>
+    </Compile>
+    <Compile Include="DepartmentRequirment.cs">
+      <DependentUpon>iERPBusinessModel.tt</DependentUpon>
+    </Compile>
+    <Compile Include="DepartmentRequirmentAttachment.cs">
+      <DependentUpon>iERPBusinessModel.tt</DependentUpon>
+    </Compile>
+    <Compile Include="DepartmentRequirmentAuditResult.cs">
+      <DependentUpon>iERPBusinessModel.tt</DependentUpon>
+    </Compile>
+    <Compile Include="DispatchCategory.cs">
+      <DependentUpon>iERPBusinessModel.tt</DependentUpon>
+    </Compile>
+    <Compile Include="DispatchGo.cs">
+      <DependentUpon>iERPBusinessModel.tt</DependentUpon>
+    </Compile>
+    <Compile Include="DispatchGoAttachmentFile.cs">
+      <DependentUpon>iERPBusinessModel.tt</DependentUpon>
+    </Compile>
+    <Compile Include="DispatchGoCC.cs">
+      <DependentUpon>iERPBusinessModel.tt</DependentUpon>
+    </Compile>
+    <Compile Include="DispatchGoDepartment.cs">
+      <DependentUpon>iERPBusinessModel.tt</DependentUpon>
+    </Compile>
+    <Compile Include="DispatchGoEmployee.cs">
+      <DependentUpon>iERPBusinessModel.tt</DependentUpon>
+    </Compile>
+    <Compile Include="DispatchGoOutSide.cs">
+      <DependentUpon>iERPBusinessModel.tt</DependentUpon>
+    </Compile>
+    <Compile Include="DispatchGoTask.cs">
+      <DependentUpon>iERPBusinessModel.tt</DependentUpon>
+    </Compile>
+    <Compile Include="DispatchMethod.cs">
+      <DependentUpon>iERPBusinessModel.tt</DependentUpon>
+    </Compile>
+    <Compile Include="DispatchSecurity.cs">
+      <DependentUpon>iERPBusinessModel.tt</DependentUpon>
+    </Compile>
+    <Compile Include="DispatchTo.cs">
+      <DependentUpon>iERPBusinessModel.tt</DependentUpon>
+    </Compile>
+    <Compile Include="DispatchToAttachmentFile.cs">
+      <DependentUpon>iERPBusinessModel.tt</DependentUpon>
+    </Compile>
+    <Compile Include="DispatchToCC.cs">
+      <DependentUpon>iERPBusinessModel.tt</DependentUpon>
+    </Compile>
+    <Compile Include="DispatchToDepartment.cs">
+      <DependentUpon>iERPBusinessModel.tt</DependentUpon>
+    </Compile>
+    <Compile Include="DispatchToEmployee.cs">
+      <DependentUpon>iERPBusinessModel.tt</DependentUpon>
+    </Compile>
+    <Compile Include="DispatchToTask.cs">
+      <DependentUpon>iERPBusinessModel.tt</DependentUpon>
+    </Compile>
+    <Compile Include="DispatchUrgency.cs">
+      <DependentUpon>iERPBusinessModel.tt</DependentUpon>
+    </Compile>
+    <Compile Include="Document.cs">
+      <DependentUpon>iERPBusinessModel.tt</DependentUpon>
+    </Compile>
+    <Compile Include="DocumentAttachment.cs">
+      <DependentUpon>iERPBusinessModel.tt</DependentUpon>
+    </Compile>
+    <Compile Include="DocumentAttachmentFile.cs">
+      <DependentUpon>iERPBusinessModel.tt</DependentUpon>
+    </Compile>
+    <Compile Include="DocumentCategory.cs">
+      <DependentUpon>iERPBusinessModel.tt</DependentUpon>
+    </Compile>
+    <Compile Include="DocumentDistribution.cs">
+      <DependentUpon>iERPBusinessModel.tt</DependentUpon>
+    </Compile>
+    <Compile Include="DocumentRequirement.cs">
+      <DependentUpon>iERPBusinessModel.tt</DependentUpon>
+    </Compile>
+    <Compile Include="DocumentSecurity.cs">
+      <DependentUpon>iERPBusinessModel.tt</DependentUpon>
+    </Compile>
+    <Compile Include="DocumentTask.cs">
+      <DependentUpon>iERPBusinessModel.tt</DependentUpon>
+    </Compile>
+    <Compile Include="EquipmentCalibration.cs">
+      <DependentUpon>iERPBusinessModel.tt</DependentUpon>
+    </Compile>
+    <Compile Include="EquipmentMeasure.cs">
+      <DependentUpon>iERPBusinessModel.tt</DependentUpon>
+    </Compile>
+    <Compile Include="EquipmentMeasureAttachmentFile.cs">
+      <DependentUpon>iERPBusinessModel.tt</DependentUpon>
+    </Compile>
+    <Compile Include="EquipmentMeasureCalibration.cs">
+      <DependentUpon>iERPBusinessModel.tt</DependentUpon>
+    </Compile>
+    <Compile Include="EquipmentMeasureCalibrationResult.cs">
+      <DependentUpon>iERPBusinessModel.tt</DependentUpon>
+    </Compile>
+    <Compile Include="EquipmentMeasureCategory.cs">
+      <DependentUpon>iERPBusinessModel.tt</DependentUpon>
+    </Compile>
+    <Compile Include="EquipmentMeasureDepartment.cs">
+      <DependentUpon>iERPBusinessModel.tt</DependentUpon>
+    </Compile>
+    <Compile Include="EquipmentProduction.cs">
+      <DependentUpon>iERPBusinessModel.tt</DependentUpon>
+    </Compile>
+    <Compile Include="EquipmentProductionAttach.cs">
+      <DependentUpon>iERPBusinessModel.tt</DependentUpon>
+    </Compile>
+    <Compile Include="EquipmentProductionAttachmentFile.cs">
+      <DependentUpon>iERPBusinessModel.tt</DependentUpon>
+    </Compile>
+    <Compile Include="EquipmentProductionCategory.cs">
+      <DependentUpon>iERPBusinessModel.tt</DependentUpon>
+    </Compile>
+    <Compile Include="EquipmentProductionDepartment.cs">
+      <DependentUpon>iERPBusinessModel.tt</DependentUpon>
+    </Compile>
+    <Compile Include="EquipmentProductionError.cs">
+      <DependentUpon>iERPBusinessModel.tt</DependentUpon>
+    </Compile>
+    <Compile Include="EquipmentProductionHistory.cs">
+      <DependentUpon>iERPBusinessModel.tt</DependentUpon>
+    </Compile>
+    <Compile Include="EquipmentProductionMaintain.cs">
+      <DependentUpon>iERPBusinessModel.tt</DependentUpon>
+    </Compile>
+    <Compile Include="File.cs">
+      <DependentUpon>iERPCenterModel.tt</DependentUpon>
+    </Compile>
+    <Compile Include="HumanAbsent.cs">
+      <DependentUpon>iERPBusinessModel.tt</DependentUpon>
+    </Compile>
+    <Compile Include="HumanAbsentType.cs">
+      <DependentUpon>iERPBusinessModel.tt</DependentUpon>
+    </Compile>
+    <Compile Include="HumanAnswer.cs">
+      <DependentUpon>iERPBusinessModel.tt</DependentUpon>
+    </Compile>
+    <Compile Include="HumanAuditCriteria.cs">
+      <DependentUpon>iERPBusinessModel.tt</DependentUpon>
+    </Compile>
+    <Compile Include="HumanAuditCriteriaCategory.cs">
+      <DependentUpon>iERPBusinessModel.tt</DependentUpon>
+    </Compile>
+    <Compile Include="HumanAuditCriteriaPoint.cs">
+      <DependentUpon>iERPBusinessModel.tt</DependentUpon>
+    </Compile>
+    <Compile Include="HumanAuditDepartment.cs">
+      <DependentUpon>iERPBusinessModel.tt</DependentUpon>
+    </Compile>
+    <Compile Include="HumanAuditGradation.cs">
+      <DependentUpon>iERPBusinessModel.tt</DependentUpon>
+    </Compile>
+    <Compile Include="HumanAuditGradationCriteria.cs">
+      <DependentUpon>iERPBusinessModel.tt</DependentUpon>
+    </Compile>
+    <Compile Include="HumanAuditGradationCriteriaPoint.cs">
+      <DependentUpon>iERPBusinessModel.tt</DependentUpon>
+    </Compile>
+    <Compile Include="HumanAuditGradationRole.cs">
+      <DependentUpon>iERPBusinessModel.tt</DependentUpon>
+    </Compile>
+    <Compile Include="HumanAuditLevel.cs">
+      <DependentUpon>iERPBusinessModel.tt</DependentUpon>
+    </Compile>
+    <Compile Include="HumanAuditTick.cs">
+      <DependentUpon>iERPBusinessModel.tt</DependentUpon>
+    </Compile>
+    <Compile Include="HumanAuditTickResult.cs">
+      <DependentUpon>iERPBusinessModel.tt</DependentUpon>
+    </Compile>
+    <Compile Include="HumanAuditTickResultBonusScore.cs">
+      <DependentUpon>iERPBusinessModel.tt</DependentUpon>
+    </Compile>
+    <Compile Include="HumanCategoryQuestion.cs">
+      <DependentUpon>iERPBusinessModel.tt</DependentUpon>
+    </Compile>
+    <Compile Include="HumanDepartment.cs">
+      <DependentUpon>iERPBusinessModel.tt</DependentUpon>
+    </Compile>
+    <Compile Include="HumanEmployee.cs">
+      <DependentUpon>iERPBusinessModel.tt</DependentUpon>
+    </Compile>
+    <Compile Include="HumanEmployeeAudit.cs">
+      <DependentUpon>iERPBusinessModel.tt</DependentUpon>
+    </Compile>
+    <Compile Include="HumanEmployeeTimeKeeping.cs">
+      <DependentUpon>iERPBusinessModel.tt</DependentUpon>
+    </Compile>
+    <Compile Include="HumanOrganization.cs">
+      <DependentUpon>iERPBusinessModel.tt</DependentUpon>
+    </Compile>
+    <Compile Include="HumanPermission.cs">
+      <DependentUpon>iERPBusinessModel.tt</DependentUpon>
+    </Compile>
+    <Compile Include="HumanPhaseAudit.cs">
+      <DependentUpon>iERPBusinessModel.tt</DependentUpon>
+    </Compile>
+    <Compile Include="HumanProfileAssess.cs">
+      <DependentUpon>iERPBusinessModel.tt</DependentUpon>
+    </Compile>
+    <Compile Include="HumanProfileAttachment.cs">
+      <DependentUpon>iERPBusinessModel.tt</DependentUpon>
+    </Compile>
+    <Compile Include="HumanProfileCertificate.cs">
+      <DependentUpon>iERPBusinessModel.tt</DependentUpon>
+    </Compile>
+    <Compile Include="HumanProfileContract.cs">
+      <DependentUpon>iERPBusinessModel.tt</DependentUpon>
+    </Compile>
+    <Compile Include="HumanProfileCuriculmViate.cs">
+      <DependentUpon>iERPBusinessModel.tt</DependentUpon>
+    </Compile>
+    <Compile Include="HumanProfileDiploma.cs">
+      <DependentUpon>iERPBusinessModel.tt</DependentUpon>
+    </Compile>
+    <Compile Include="HumanProfileDiscipline.cs">
+      <DependentUpon>iERPBusinessModel.tt</DependentUpon>
+    </Compile>
+    <Compile Include="HumanProfileInsurance.cs">
+      <DependentUpon>iERPBusinessModel.tt</DependentUpon>
+    </Compile>
+    <Compile Include="HumanProfileRelationship.cs">
+      <DependentUpon>iERPBusinessModel.tt</DependentUpon>
+    </Compile>
+    <Compile Include="HumanProfileReward.cs">
+      <DependentUpon>iERPBusinessModel.tt</DependentUpon>
+    </Compile>
+    <Compile Include="HumanProfileSalary.cs">
+      <DependentUpon>iERPBusinessModel.tt</DependentUpon>
+    </Compile>
+    <Compile Include="HumanProfileTraining.cs">
+      <DependentUpon>iERPBusinessModel.tt</DependentUpon>
+    </Compile>
+    <Compile Include="HumanProfileWorkExperience.cs">
+      <DependentUpon>iERPBusinessModel.tt</DependentUpon>
+    </Compile>
+    <Compile Include="HumanProfileWorkTrial.cs">
+      <DependentUpon>iERPBusinessModel.tt</DependentUpon>
+    </Compile>
+    <Compile Include="HumanProfileWorkTrialResult.cs">
+      <DependentUpon>iERPBusinessModel.tt</DependentUpon>
+    </Compile>
+    <Compile Include="HumanQuestion.cs">
+      <DependentUpon>iERPBusinessModel.tt</DependentUpon>
+    </Compile>
+    <Compile Include="HumanRecruitmentCriteria.cs">
+      <DependentUpon>iERPBusinessModel.tt</DependentUpon>
+    </Compile>
+    <Compile Include="HumanRecruitmentInterview.cs">
+      <DependentUpon>iERPBusinessModel.tt</DependentUpon>
+    </Compile>
+    <Compile Include="HumanRecruitmentPlan.cs">
+      <DependentUpon>iERPBusinessModel.tt</DependentUpon>
+    </Compile>
+    <Compile Include="HumanRecruitmentPlanInterview.cs">
+      <DependentUpon>iERPBusinessModel.tt</DependentUpon>
+    </Compile>
+    <Compile Include="HumanRecruitmentPlanRequirement.cs">
+      <DependentUpon>iERPBusinessModel.tt</DependentUpon>
+    </Compile>
+    <Compile Include="HumanRecruitmentProfile.cs">
+      <DependentUpon>iERPBusinessModel.tt</DependentUpon>
+    </Compile>
+    <Compile Include="HumanRecruitmentProfileInterview.cs">
+      <DependentUpon>iERPBusinessModel.tt</DependentUpon>
+    </Compile>
+    <Compile Include="HumanRecruitmentProfileResult.cs">
+      <DependentUpon>iERPBusinessModel.tt</DependentUpon>
+    </Compile>
+    <Compile Include="HumanRecruitmentRequirement.cs">
+      <DependentUpon>iERPBusinessModel.tt</DependentUpon>
+    </Compile>
+    <Compile Include="HumanRecruitmentReview.cs">
+      <DependentUpon>iERPBusinessModel.tt</DependentUpon>
+    </Compile>
+    <Compile Include="HumanRecruitmentTask.cs">
+      <DependentUpon>iERPBusinessModel.tt</DependentUpon>
+    </Compile>
+    <Compile Include="HumanResultAnswer.cs">
+      <DependentUpon>iERPBusinessModel.tt</DependentUpon>
+    </Compile>
+    <Compile Include="HumanResultQuestion.cs">
+      <DependentUpon>iERPBusinessModel.tt</DependentUpon>
+    </Compile>
+    <Compile Include="HumanRole.cs">
+      <DependentUpon>iERPBusinessModel.tt</DependentUpon>
+    </Compile>
+    <Compile Include="HumanTrainingPlan.cs">
+      <DependentUpon>iERPBusinessModel.tt</DependentUpon>
+    </Compile>
+    <Compile Include="HumanTrainingPlanAttachment.cs">
+      <DependentUpon>iERPBusinessModel.tt</DependentUpon>
+    </Compile>
+    <Compile Include="HumanTrainingPlanDetail.cs">
+      <DependentUpon>iERPBusinessModel.tt</DependentUpon>
+    </Compile>
+    <Compile Include="HumanTrainingPlanRequirement.cs">
+      <DependentUpon>iERPBusinessModel.tt</DependentUpon>
+    </Compile>
+    <Compile Include="HumanTrainingPractioner.cs">
+      <DependentUpon>iERPBusinessModel.tt</DependentUpon>
+    </Compile>
+    <Compile Include="HumanTrainingPractionerRank.cs">
+      <DependentUpon>iERPBusinessModel.tt</DependentUpon>
+    </Compile>
+    <Compile Include="HumanTrainingRequirement.cs">
+      <DependentUpon>iERPBusinessModel.tt</DependentUpon>
+    </Compile>
+    <Compile Include="HumanTrainingRequirementEmployee.cs">
+      <DependentUpon>iERPBusinessModel.tt</DependentUpon>
+    </Compile>
+    <Compile Include="HumanUser.cs">
+      <DependentUpon>iERPBusinessModel.tt</DependentUpon>
+    </Compile>
+    <Compile Include="iERPBusinessModel.Context.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>iERPBusinessModel.Context.tt</DependentUpon>
+    </Compile>
+    <Compile Include="iERPBusinessModel.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>iERPBusinessModel.tt</DependentUpon>
+    </Compile>
+    <Compile Include="iERPBusinessModel.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>iERPBusinessModel.edmx</DependentUpon>
+    </Compile>
+    <Compile Include="iERPCenterModel.Context.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>iERPCenterModel.Context.tt</DependentUpon>
+    </Compile>
+    <Compile Include="iERPCenterModel.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>iERPCenterModel.tt</DependentUpon>
+    </Compile>
+    <Compile Include="iERPCenterModel.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>iERPCenterModel.edmx</DependentUpon>
+    </Compile>
+    <Compile Include="ISOControl.cs">
+      <DependentUpon>iERPCenterModel.tt</DependentUpon>
+    </Compile>
+    <Compile Include="ISOIndex.cs">
+      <DependentUpon>iERPCenterModel.tt</DependentUpon>
+    </Compile>
+    <Compile Include="ISOIndexCriteria.cs">
+      <DependentUpon>iERPCenterModel.tt</DependentUpon>
+    </Compile>
+    <Compile Include="ISOIndexFunction.cs">
+      <DependentUpon>iERPCenterModel.tt</DependentUpon>
+    </Compile>
+    <Compile Include="ISOIndexModule.cs">
+      <DependentUpon>iERPCenterModel.tt</DependentUpon>
+    </Compile>
+    <Compile Include="ISOMeeting.cs">
+      <DependentUpon>iERPCenterModel.tt</DependentUpon>
+    </Compile>
+    <Compile Include="ISONaceCode.cs">
+      <DependentUpon>iERPCenterModel.tt</DependentUpon>
+    </Compile>
+    <Compile Include="ISOStandard.cs">
+      <DependentUpon>iERPCenterModel.tt</DependentUpon>
+    </Compile>
+    <Compile Include="ISOStandardLibrary.cs">
+      <DependentUpon>iERPCenterModel.tt</DependentUpon>
+    </Compile>
+    <Compile Include="ISOStandardModule.cs">
+      <DependentUpon>iERPCenterModel.tt</DependentUpon>
+    </Compile>
+    <Compile Include="Notify.cs">
+      <DependentUpon>iERPBusinessModel.tt</DependentUpon>
+    </Compile>
+    <Compile Include="ProductDevelopmentRequirement.cs">
+      <DependentUpon>iERPBusinessModel.tt</DependentUpon>
+    </Compile>
+    <Compile Include="ProductDevelopmentRequirementAttachmentFile.cs">
+      <DependentUpon>iERPBusinessModel.tt</DependentUpon>
+    </Compile>
+    <Compile Include="ProductDevelopmentRequirementPlan.cs">
+      <DependentUpon>iERPBusinessModel.tt</DependentUpon>
+    </Compile>
+    <Compile Include="ProductDevelopmentRequirementPlanDocument.cs">
+      <DependentUpon>iERPBusinessModel.tt</DependentUpon>
+    </Compile>
+    <Compile Include="ProductionCommand.cs">
+      <DependentUpon>iERPBusinessModel.tt</DependentUpon>
+    </Compile>
+    <Compile Include="ProductionLevel.cs">
+      <DependentUpon>iERPBusinessModel.tt</DependentUpon>
+    </Compile>
+    <Compile Include="ProductionPerform.cs">
+      <DependentUpon>iERPBusinessModel.tt</DependentUpon>
+    </Compile>
+    <Compile Include="ProductionPerformHistory.cs">
+      <DependentUpon>iERPBusinessModel.tt</DependentUpon>
+    </Compile>
+    <Compile Include="ProductionPerformMateria.cs">
+      <DependentUpon>iERPBusinessModel.tt</DependentUpon>
+    </Compile>
+    <Compile Include="ProductionPerformProductError.cs">
+      <DependentUpon>iERPBusinessModel.tt</DependentUpon>
+    </Compile>
+    <Compile Include="ProductionPerformResult.cs">
+      <DependentUpon>iERPBusinessModel.tt</DependentUpon>
+    </Compile>
+    <Compile Include="ProductionPlan.cs">
+      <DependentUpon>iERPBusinessModel.tt</DependentUpon>
+    </Compile>
+    <Compile Include="ProductionPlanEquipment.cs">
+      <DependentUpon>iERPBusinessModel.tt</DependentUpon>
+    </Compile>
+    <Compile Include="ProductionPlanMaterial.cs">
+      <DependentUpon>iERPBusinessModel.tt</DependentUpon>
+    </Compile>
+    <Compile Include="ProductionPlanProduct.cs">
+      <DependentUpon>iERPBusinessModel.tt</DependentUpon>
+    </Compile>
+    <Compile Include="ProductionPlanProductDetail.cs">
+      <DependentUpon>iERPBusinessModel.tt</DependentUpon>
+    </Compile>
+    <Compile Include="ProductionRequirement.cs">
+      <DependentUpon>iERPBusinessModel.tt</DependentUpon>
+    </Compile>
+    <Compile Include="ProductionShift.cs">
+      <DependentUpon>iERPBusinessModel.tt</DependentUpon>
+    </Compile>
+    <Compile Include="ProductionStage.cs">
+      <DependentUpon>iERPBusinessModel.tt</DependentUpon>
+    </Compile>
+    <Compile Include="ProductionStageCriteriaCategory.cs">
+      <DependentUpon>iERPBusinessModel.tt</DependentUpon>
+    </Compile>
+    <Compile Include="ProductionStageEquipment.cs">
+      <DependentUpon>iERPBusinessModel.tt</DependentUpon>
+    </Compile>
+    <Compile Include="ProductionStageMaterial.cs">
+      <DependentUpon>iERPBusinessModel.tt</DependentUpon>
+    </Compile>
+    <Compile Include="ProductionStageProduct.cs">
+      <DependentUpon>iERPBusinessModel.tt</DependentUpon>
+    </Compile>
+    <Compile Include="Profile.cs">
+      <DependentUpon>iERPBusinessModel.tt</DependentUpon>
+    </Compile>
+    <Compile Include="ProfileAttachmentFile.cs">
+      <DependentUpon>iERPBusinessModel.tt</DependentUpon>
+    </Compile>
+    <Compile Include="ProfileBorrow.cs">
+      <DependentUpon>iERPBusinessModel.tt</DependentUpon>
+    </Compile>
+    <Compile Include="ProfileBorrowCategory.cs">
+      <DependentUpon>iERPBusinessModel.tt</DependentUpon>
+    </Compile>
+    <Compile Include="ProfileCancel.cs">
+      <DependentUpon>iERPBusinessModel.tt</DependentUpon>
+    </Compile>
+    <Compile Include="ProfileCancelEmployee.cs">
+      <DependentUpon>iERPBusinessModel.tt</DependentUpon>
+    </Compile>
+    <Compile Include="ProfileCancelMethod.cs">
+      <DependentUpon>iERPBusinessModel.tt</DependentUpon>
+    </Compile>
+    <Compile Include="ProfileCancelProfile.cs">
+      <DependentUpon>iERPBusinessModel.tt</DependentUpon>
+    </Compile>
+    <Compile Include="ProfileCategory.cs">
+      <DependentUpon>iERPBusinessModel.tt</DependentUpon>
+    </Compile>
+    <Compile Include="ProfileSecurity.cs">
+      <DependentUpon>iERPBusinessModel.tt</DependentUpon>
+    </Compile>
+    <Compile Include="Properties\AssemblyInfo.cs" />
+    <Compile Include="PushModelContext.cs" />
+    <Compile Include="QualityAuditPlan.cs">
+      <DependentUpon>iERPBusinessModel.tt</DependentUpon>
+    </Compile>
+    <Compile Include="QualityAuditProgram.cs">
+      <DependentUpon>iERPBusinessModel.tt</DependentUpon>
+    </Compile>
+    <Compile Include="QualityAuditProgramDepartment.cs">
+      <DependentUpon>iERPBusinessModel.tt</DependentUpon>
+    </Compile>
+    <Compile Include="QualityAuditProgramEmployee.cs">
+      <DependentUpon>iERPBusinessModel.tt</DependentUpon>
+    </Compile>
+    <Compile Include="QualityAuditProgramISO.cs">
+      <DependentUpon>iERPBusinessModel.tt</DependentUpon>
+    </Compile>
+    <Compile Include="QualityAuditRecordedVote.cs">
+      <DependentUpon>iERPBusinessModel.tt</DependentUpon>
+    </Compile>
+    <Compile Include="QualityAuditResult.cs">
+      <DependentUpon>iERPBusinessModel.tt</DependentUpon>
+    </Compile>
+    <Compile Include="QualityCAPA.cs">
+      <DependentUpon>iERPBusinessModel.tt</DependentUpon>
+    </Compile>
+    <Compile Include="QualityCAPARequirement.cs">
+      <DependentUpon>iERPBusinessModel.tt</DependentUpon>
+    </Compile>
+    <Compile Include="QualityCAPATask.cs">
+      <DependentUpon>iERPBusinessModel.tt</DependentUpon>
+    </Compile>
+    <Compile Include="QualityCriteria.cs">
+      <DependentUpon>iERPBusinessModel.tt</DependentUpon>
+    </Compile>
+    <Compile Include="QualityCriteriaCategory.cs">
+      <DependentUpon>iERPBusinessModel.tt</DependentUpon>
+    </Compile>
+    <Compile Include="QualityMeeting.cs">
+      <DependentUpon>iERPBusinessModel.tt</DependentUpon>
+    </Compile>
+    <Compile Include="QualityMeetingAttachmentFile.cs">
+      <DependentUpon>iERPBusinessModel.tt</DependentUpon>
+    </Compile>
+    <Compile Include="QualityMeetingObject.cs">
+      <DependentUpon>iERPBusinessModel.tt</DependentUpon>
+    </Compile>
+    <Compile Include="QualityMeetingProblem.cs">
+      <DependentUpon>iERPBusinessModel.tt</DependentUpon>
+    </Compile>
+    <Compile Include="QualityMeetingResult.cs">
+      <DependentUpon>iERPBusinessModel.tt</DependentUpon>
+    </Compile>
+    <Compile Include="QualityMeetingResultAttachmentFile.cs">
+      <DependentUpon>iERPBusinessModel.tt</DependentUpon>
+    </Compile>
+    <Compile Include="QualityMeetingTask.cs">
+      <DependentUpon>iERPBusinessModel.tt</DependentUpon>
+    </Compile>
+    <Compile Include="QualityNC.cs">
+      <DependentUpon>iERPBusinessModel.tt</DependentUpon>
+    </Compile>
+    <Compile Include="QualityNCEmployee.cs">
+      <DependentUpon>iERPBusinessModel.tt</DependentUpon>
+    </Compile>
+    <Compile Include="QualityNCRole.cs">
+      <DependentUpon>iERPBusinessModel.tt</DependentUpon>
+    </Compile>
+    <Compile Include="QualityNCStockAdjustment.cs">
+      <DependentUpon>iERPBusinessModel.tt</DependentUpon>
+    </Compile>
+    <Compile Include="QualityNCTask.cs">
+      <DependentUpon>iERPBusinessModel.tt</DependentUpon>
+    </Compile>
+    <Compile Include="QualityPlan.cs">
+      <DependentUpon>iERPBusinessModel.tt</DependentUpon>
+    </Compile>
+    <Compile Include="QualityPlanTask.cs">
+      <DependentUpon>iERPBusinessModel.tt</DependentUpon>
+    </Compile>
+    <Compile Include="QualityTarget.cs">
+      <DependentUpon>iERPBusinessModel.tt</DependentUpon>
+    </Compile>
+    <Compile Include="QualityTargetCategory.cs">
+      <DependentUpon>iERPBusinessModel.tt</DependentUpon>
+    </Compile>
+    <Compile Include="QualityTargetLevel.cs">
+      <DependentUpon>iERPBusinessModel.tt</DependentUpon>
+    </Compile>
+    <Compile Include="Report.cs">
+      <DependentUpon>iERPBusinessModel.tt</DependentUpon>
+    </Compile>
+    <Compile Include="ReportTemplate.cs">
+      <DependentUpon>iERPBusinessModel.tt</DependentUpon>
+    </Compile>
+    <Compile Include="Risk.cs">
+      <DependentUpon>iERPBusinessModel.tt</DependentUpon>
+    </Compile>
+    <Compile Include="RiskAudit.cs">
+      <DependentUpon>iERPBusinessModel.tt</DependentUpon>
+    </Compile>
+    <Compile Include="RiskContract.cs">
+      <DependentUpon>iERPBusinessModel.tt</DependentUpon>
+    </Compile>
+    <Compile Include="RiskControl.cs">
+      <DependentUpon>iERPBusinessModel.tt</DependentUpon>
+    </Compile>
+    <Compile Include="RiskControlSolution.cs">
+      <DependentUpon>iERPBusinessModel.tt</DependentUpon>
+    </Compile>
+    <Compile Include="RiskControlTask.cs">
+      <DependentUpon>iERPBusinessModel.tt</DependentUpon>
+    </Compile>
+    <Compile Include="RiskIncedent.cs">
+      <DependentUpon>iERPBusinessModel.tt</DependentUpon>
+    </Compile>
+    <Compile Include="RiskLegal.cs">
+      <DependentUpon>iERPBusinessModel.tt</DependentUpon>
+    </Compile>
+    <Compile Include="RiskLevel.cs">
+      <DependentUpon>iERPBusinessModel.tt</DependentUpon>
+    </Compile>
+    <Compile Include="RiskLibrarySolution.cs">
+      <DependentUpon>iERPBusinessModel.tt</DependentUpon>
+    </Compile>
+    <Compile Include="RiskRegulatory.cs">
+      <DependentUpon>iERPBusinessModel.tt</DependentUpon>
+    </Compile>
+    <Compile Include="Service.cs">
+      <DependentUpon>iERPBusinessModel.tt</DependentUpon>
+    </Compile>
+    <Compile Include="ServiceCategory.cs">
+      <DependentUpon>iERPBusinessModel.tt</DependentUpon>
+    </Compile>
+    <Compile Include="ServiceCommand.cs">
+      <DependentUpon>iERPBusinessModel.tt</DependentUpon>
+    </Compile>
+    <Compile Include="ServiceCommandContract.cs">
+      <DependentUpon>iERPBusinessModel.tt</DependentUpon>
+    </Compile>
+    <Compile Include="ServicePlan.cs">
+      <DependentUpon>iERPBusinessModel.tt</DependentUpon>
+    </Compile>
+    <Compile Include="ServicePlanStage.cs">
+      <DependentUpon>iERPBusinessModel.tt</DependentUpon>
+    </Compile>
+    <Compile Include="ServiceStage.cs">
+      <DependentUpon>iERPBusinessModel.tt</DependentUpon>
+    </Compile>
+    <Compile Include="Stock.cs">
+      <DependentUpon>iERPBusinessModel.tt</DependentUpon>
+    </Compile>
+    <Compile Include="StockAdjustment.cs">
+      <DependentUpon>iERPBusinessModel.tt</DependentUpon>
+    </Compile>
+    <Compile Include="StockAdjustmentDetail.cs">
+      <DependentUpon>iERPBusinessModel.tt</DependentUpon>
+    </Compile>
+    <Compile Include="StockBuild.cs">
+      <DependentUpon>iERPBusinessModel.tt</DependentUpon>
+    </Compile>
+    <Compile Include="StockBuildDetail.cs">
+      <DependentUpon>iERPBusinessModel.tt</DependentUpon>
+    </Compile>
+    <Compile Include="StockInventory.cs">
+      <DependentUpon>iERPBusinessModel.tt</DependentUpon>
+    </Compile>
+    <Compile Include="StockInventoryDetail.cs">
+      <DependentUpon>iERPBusinessModel.tt</DependentUpon>
+    </Compile>
+    <Compile Include="StockInward.cs">
+      <DependentUpon>iERPBusinessModel.tt</DependentUpon>
+    </Compile>
+    <Compile Include="StockInwardDetail.cs">
+      <DependentUpon>iERPBusinessModel.tt</DependentUpon>
+    </Compile>
+    <Compile Include="StockListCurrency.cs">
+      <DependentUpon>iERPBusinessModel.tt</DependentUpon>
+    </Compile>
+    <Compile Include="StockOutward.cs">
+      <DependentUpon>iERPBusinessModel.tt</DependentUpon>
+    </Compile>
+    <Compile Include="StockOutwardDetail.cs">
+      <DependentUpon>iERPBusinessModel.tt</DependentUpon>
+    </Compile>
+    <Compile Include="StockProduct.cs">
+      <DependentUpon>iERPBusinessModel.tt</DependentUpon>
+    </Compile>
+    <Compile Include="StockProductBuild.cs">
+      <DependentUpon>iERPBusinessModel.tt</DependentUpon>
+    </Compile>
+    <Compile Include="StockProductGroup.cs">
+      <DependentUpon>iERPBusinessModel.tt</DependentUpon>
+    </Compile>
+    <Compile Include="StockProductModel.cs">
+      <DependentUpon>iERPBusinessModel.tt</DependentUpon>
+    </Compile>
+    <Compile Include="StockProductPrice.cs">
+      <DependentUpon>iERPBusinessModel.tt</DependentUpon>
+    </Compile>
+    <Compile Include="StockProductType.cs">
+      <DependentUpon>iERPBusinessModel.tt</DependentUpon>
+    </Compile>
+    <Compile Include="StockTransfer.cs">
+      <DependentUpon>iERPBusinessModel.tt</DependentUpon>
+    </Compile>
+    <Compile Include="StockTransferDetail.cs">
+      <DependentUpon>iERPBusinessModel.tt</DependentUpon>
+    </Compile>
+    <Compile Include="StockTransferRef.cs">
+      <DependentUpon>iERPBusinessModel.tt</DependentUpon>
+    </Compile>
+    <Compile Include="StockUnit.cs">
+      <DependentUpon>iERPBusinessModel.tt</DependentUpon>
+    </Compile>
+    <Compile Include="Supplier.cs">
+      <DependentUpon>iERPBusinessModel.tt</DependentUpon>
+    </Compile>
+    <Compile Include="SupplierAudit.cs">
+      <DependentUpon>iERPBusinessModel.tt</DependentUpon>
+    </Compile>
+    <Compile Include="SupplierAuditPlan.cs">
+      <DependentUpon>iERPBusinessModel.tt</DependentUpon>
+    </Compile>
+    <Compile Include="SupplierAuditResult.cs">
+      <DependentUpon>iERPBusinessModel.tt</DependentUpon>
+    </Compile>
+    <Compile Include="SupplierBidToAttachmentFile.cs">
+      <DependentUpon>iERPBusinessModel.tt</DependentUpon>
+    </Compile>
+    <Compile Include="SuppliersBidOrder.cs">
+      <DependentUpon>iERPBusinessModel.tt</DependentUpon>
+    </Compile>
+    <Compile Include="SuppliersBill.cs">
+      <DependentUpon>iERPBusinessModel.tt</DependentUpon>
+    </Compile>
+    <Compile Include="SuppliersGroup.cs">
+      <DependentUpon>iERPBusinessModel.tt</DependentUpon>
+    </Compile>
+    <Compile Include="SuppliersOrder.cs">
+      <DependentUpon>iERPBusinessModel.tt</DependentUpon>
+    </Compile>
+    <Compile Include="SuppliersOrderDetail.cs">
+      <DependentUpon>iERPBusinessModel.tt</DependentUpon>
+    </Compile>
+    <Compile Include="SuppliersOrderRequirement.cs">
+      <DependentUpon>iERPBusinessModel.tt</DependentUpon>
+    </Compile>
+    <Compile Include="SuppliersOrderRequirementDetail.cs">
+      <DependentUpon>iERPBusinessModel.tt</DependentUpon>
+    </Compile>
+    <Compile Include="Task.cs">
+      <DependentUpon>iERPBusinessModel.tt</DependentUpon>
+    </Compile>
+    <Compile Include="TaskAttachmentFile.cs">
+      <DependentUpon>iERPBusinessModel.tt</DependentUpon>
+    </Compile>
+    <Compile Include="TaskCalendar.cs">
+      <DependentUpon>iERPBusinessModel.tt</DependentUpon>
+    </Compile>
+    <Compile Include="TaskCalendarEvent.cs">
+      <DependentUpon>iERPBusinessModel.tt</DependentUpon>
+    </Compile>
+    <Compile Include="TaskCategory.cs">
+      <DependentUpon>iERPBusinessModel.tt</DependentUpon>
+    </Compile>
+    <Compile Include="TaskCC.cs">
+      <DependentUpon>iERPBusinessModel.tt</DependentUpon>
+    </Compile>
+    <Compile Include="TaskCheck.cs">
+      <DependentUpon>iERPBusinessModel.tt</DependentUpon>
+    </Compile>
+    <Compile Include="TaskComment.cs">
+      <DependentUpon>iERPBusinessModel.tt</DependentUpon>
+    </Compile>
+    <Compile Include="TaskHistory.cs">
+      <DependentUpon>iERPBusinessModel.tt</DependentUpon>
+    </Compile>
+    <Compile Include="TaskLevel.cs">
+      <DependentUpon>iERPBusinessModel.tt</DependentUpon>
+    </Compile>
+    <Compile Include="TaskPerform.cs">
+      <DependentUpon>iERPBusinessModel.tt</DependentUpon>
+    </Compile>
+    <Compile Include="TaskPerformAttachmentFile.cs">
+      <DependentUpon>iERPBusinessModel.tt</DependentUpon>
+    </Compile>
+    <Compile Include="TaskPersonal.cs">
+      <DependentUpon>iERPBusinessModel.tt</DependentUpon>
+    </Compile>
+    <Compile Include="TaskRequest.cs">
+      <DependentUpon>iERPBusinessModel.tt</DependentUpon>
+    </Compile>
+    <Compile Include="TemplateExport.cs">
+      <DependentUpon>iERPBusinessModel.tt</DependentUpon>
+    </Compile>
+    <Compile Include="TemplateExportField.cs">
+      <DependentUpon>iERPBusinessModel.tt</DependentUpon>
+    </Compile>
+    <Compile Include="TemplateExportFieldStyle.cs">
+      <DependentUpon>iERPBusinessModel.tt</DependentUpon>
+    </Compile>
+    <Compile Include="Tutorial.cs">
+      <DependentUpon>iERPCenterModel.tt</DependentUpon>
+    </Compile>
+    <Compile Include="V3ProblemEvent.cs">
+      <DependentUpon>iERPBusinessModel.tt</DependentUpon>
+    </Compile>
+    <Compile Include="V3ProblemAttachmentFile.cs">
+      <DependentUpon>iERPBusinessModel.tt</DependentUpon>
+    </Compile>
+  </ItemGroup>
+  <ItemGroup>
+    <Service Include="{508349B6-6B84-4DF5-91F0-309BEEBAD82D}" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="App.Config">
+      <SubType>Designer</SubType>
+    </None>
+    <EntityDeploy Include="iERPCenterModel.edmx">
+      <Generator>EntityModelCodeGenerator</Generator>
+      <LastGenOutput>iERPCenterModel.Designer.cs</LastGenOutput>
+    </EntityDeploy>
+    <EntityDeploy Include="iERPBusinessModel.edmx">
+      <Generator>EntityModelCodeGenerator</Generator>
+      <LastGenOutput>iERPBusinessModel.Designer.cs</LastGenOutput>
+    </EntityDeploy>
+    <None Include="iERPBusinessModel.Context.tt">
+      <Generator>TextTemplatingFileGenerator</Generator>
+      <DependentUpon>iERPBusinessModel.edmx</DependentUpon>
+      <LastGenOutput>iERPBusinessModel.Context.cs</LastGenOutput>
+    </None>
+    <None Include="iERPBusinessModel.edmx.diagram">
+      <DependentUpon>iERPBusinessModel.edmx</DependentUpon>
+    </None>
+    <None Include="iERPBusinessModel.tt">
+      <Generator>TextTemplatingFileGenerator</Generator>
+      <DependentUpon>iERPBusinessModel.edmx</DependentUpon>
+      <LastGenOutput>iERPBusinessModel.cs</LastGenOutput>
+    </None>
+    <None Include="iERPCenterModel.Context.tt">
+      <Generator>TextTemplatingFileGenerator</Generator>
+      <DependentUpon>iERPCenterModel.edmx</DependentUpon>
+      <LastGenOutput>iERPCenterModel.Context.cs</LastGenOutput>
+    </None>
+    <None Include="iERPCenterModel.edmx.diagram">
+      <DependentUpon>iERPCenterModel.edmx</DependentUpon>
+    </None>
+    <None Include="iERPCenterModel.tt">
+      <Generator>TextTemplatingFileGenerator</Generator>
+      <DependentUpon>iERPCenterModel.edmx</DependentUpon>
+      <LastGenOutput>iERPCenterModel.cs</LastGenOutput>
+    </None>
+    <None Include="packages.config" />
+  </ItemGroup>
+  <ItemGroup>
+    <Content Include="iERPBusinessModel.edmx.sql" />
+    <Content Include="iERPCenterModel.edmx.sql" />
+  </ItemGroup>
+  <ItemGroup>
+    <ProjectReference Include="..\iERP.Core\iERP.Core.csproj">
+      <Project>{68defa9f-b411-4bc8-920a-b7fe32b08c4b}</Project>
+      <Name>iERP.Core</Name>
+    </ProjectReference>
+  </ItemGroup>
+  <Import Project="$(MSBuildToolsPath)\Microsoft.CSharp.targets" />
+  <!-- To modify your build process, add your task inside one of the targets below and uncomment it. 
+       Other similar extension points exist, see Microsoft.Common.targets.
+  <Target Name="BeforeBuild">
+  </Target>
+  <Target Name="AfterBuild">
+  </Target>
+  -->
+</Project>

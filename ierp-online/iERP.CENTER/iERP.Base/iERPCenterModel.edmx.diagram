@@ -1,0 +1,157 @@
+<?xml version="1.0" encoding="utf-8"?>
+<edmx:Edmx Version="3.0" xmlns:edmx="http://schemas.microsoft.com/ado/2009/11/edmx">
+ <!-- EF Designer content (DO NOT EDIT MANUALLY BELOW HERE) -->
+  <edmx:Designer xmlns="http://schemas.microsoft.com/ado/2009/11/edmx">
+    <!-- Diagram content (shape and connector positions) -->
+    <edmx:Diagrams>
+      <Diagram DiagramId="081b3130f4fb4dac9d1af82290bc9e06" Name="Diagram1" ZoomLevel="56">
+        <EntityTypeShape EntityType="iERPCenterModel.CenterAction" Width="1.5" PointX="7.75" PointY="6.125" />
+        <EntityTypeShape EntityType="iERPCenterModel.CenterAuditAnswer" Width="1.5" PointX="27.5" PointY="1.875" />
+        <EntityTypeShape EntityType="iERPCenterModel.CenterAuditCategoryQuestion" Width="1.5" PointX="23" PointY="1.5" />
+        <EntityTypeShape EntityType="iERPCenterModel.CenterAuditQuestion" Width="1.5" PointX="25.25" PointY="1.625" />
+        <EntityTypeShape EntityType="iERPCenterModel.CenterDepartmentRequirmentAttachment" Width="1.5" PointX="23.25" PointY="19.375" />
+        <EntityTypeShape EntityType="iERPCenterModel.CenterDepartmentRequirmentCategory" Width="1.5" PointX="18.75" PointY="26.5" />
+        <EntityTypeShape EntityType="iERPCenterModel.CenterDepartmentRequirment" Width="1.5" PointX="21" PointY="18.5" />
+        <EntityTypeShape EntityType="iERPCenterModel.CenterFunction" Width="1.5" PointX="16" PointY="6.125" />
+        <EntityTypeShape EntityType="iERPCenterModel.CenterKPICriteriaCategory" Width="1.5" PointX="23" PointY="5.75" />
+        <EntityTypeShape EntityType="iERPCenterModel.CenterKPICriteriaPoint" Width="1.5" PointX="27.5" PointY="5.875" />
+        <EntityTypeShape EntityType="iERPCenterModel.CenterKPICriteria" Width="1.5" PointX="25.25" PointY="5.75" />
+        <EntityTypeShape EntityType="iERPCenterModel.CenterModule" Width="1.5" PointX="11.25" PointY="31.125" />
+        <EntityTypeShape EntityType="iERPCenterModel.CenterRiskCategory" Width="1.5" PointX="16" PointY="29.875" />
+        <EntityTypeShape EntityType="iERPCenterModel.CenterRiskMethod" Width="1.5" PointX="18.25" PointY="34.875" />
+        <EntityTypeShape EntityType="iERPCenterModel.CenterRisk" Width="1.5" PointX="18.25" PointY="29.75" />
+        <EntityTypeShape EntityType="iERPCenterModel.CenterRiskTreatment" Width="1.5" PointX="20.5" PointY="29.875" />
+        <EntityTypeShape EntityType="iERPCenterModel.CenterSystem" Width="1.5" PointX="6" PointY="24.25" />
+        <EntityTypeShape EntityType="iERPCenterModel.CustomerRegisterDataSize" Width="1.5" PointX="8.25" PointY="31" />
+        <EntityTypeShape EntityType="iERPCenterModel.CustomerRegisterProduct" Width="1.5" PointX="11.25" PointY="36.5" />
+        <EntityTypeShape EntityType="iERPCenterModel.CustomerRegisterService" Width="1.5" PointX="12" PointY="45.875" />
+        <EntityTypeShape EntityType="iERPCenterModel.Customer" Width="1.5" PointX="3" PointY="35.875" />
+        <EntityTypeShape EntityType="iERPCenterModel.CustomerSystemMail" Width="1.5" PointX="10.5" PointY="61.375" />
+        <EntityTypeShape EntityType="iERPCenterModel.CustomerSystemModule" Width="1.5" PointX="13.5" PointY="41.625" />
+        <EntityTypeShape EntityType="iERPCenterModel.CustomerSystem" Width="1.5" PointX="8.25" PointY="42.25" />
+        <EntityTypeShape EntityType="iERPCenterModel.File" Width="1.5" PointX="0.75" PointY="36.875" />
+        <EntityTypeShape EntityType="iERPCenterModel.ISOControl" Width="1.5" PointX="16" PointY="37.75" />
+        <EntityTypeShape EntityType="iERPCenterModel.ISOIndexCriteria" Width="1.5" PointX="18.25" PointY="16.75" />
+        <EntityTypeShape EntityType="iERPCenterModel.ISOIndex" Width="1.5" PointX="16" PointY="12.375" />
+        <EntityTypeShape EntityType="iERPCenterModel.ISOIndexFunction" Width="1.5" PointX="18.25" PointY="12.875" />
+        <EntityTypeShape EntityType="iERPCenterModel.ISOIndexModule" Width="1.5" PointX="18.25" PointY="22.375" />
+        <EntityTypeShape EntityType="iERPCenterModel.ISOMeeting" Width="1.5" PointX="16" PointY="22.375" />
+        <EntityTypeShape EntityType="iERPCenterModel.ISONaceCode" Width="1.5" PointX="20.75" PointY="3.625" />
+        <EntityTypeShape EntityType="iERPCenterModel.ISOStandardLibrary" Width="1.5" PointX="16" PointY="18.375" />
+        <EntityTypeShape EntityType="iERPCenterModel.ISOStandardModule" Width="1.5" PointX="21" PointY="25.625" />
+        <EntityTypeShape EntityType="iERPCenterModel.ISOStandard" Width="1.5" PointX="13.75" PointY="18.5" />
+        <EntityTypeShape EntityType="iERPCenterModel.SystemDepartment" Width="1.5" PointX="0.75" PointY="2.625" />
+        <EntityTypeShape EntityType="iERPCenterModel.SystemInformation" Width="1.5" PointX="8.25" PointY="12.25" />
+        <EntityTypeShape EntityType="iERPCenterModel.SystemOrganization" Width="1.5" PointX="5.25" PointY="2.875" />
+        <EntityTypeShape EntityType="iERPCenterModel.SystemPermission" Width="1.5" PointX="5.25" PointY="6.125" />
+        <EntityTypeShape EntityType="iERPCenterModel.SystemRole" Width="1.5" PointX="3" PointY="2.375" />
+        <EntityTypeShape EntityType="iERPCenterModel.SystemUser" Width="1.5" PointX="3" PointY="7" />
+        <EntityTypeShape EntityType="iERPCenterModel.Tutorial" Width="1.5" PointX="3" PointY="65" />
+        <EntityTypeShape EntityType="iERPCenterModel.WebAuditor" Width="1.5" PointX="9.75" PointY="6.125" />
+        <EntityTypeShape EntityType="iERPCenterModel.WebContact" Width="1.5" PointX="10.75" PointY="11.125" />
+        <EntityTypeShape EntityType="iERPCenterModel.WebCustomerCity" Width="1.5" PointX="0.75" PointY="32.75" />
+        <EntityTypeShape EntityType="iERPCenterModel.WebCustomerComment" Width="1.5" PointX="3" PointY="69.125" />
+        <EntityTypeShape EntityType="iERPCenterModel.WebCustomer" Width="1.5" PointX="0.75" PointY="12.125" />
+        <EntityTypeShape EntityType="iERPCenterModel.WebFaqAnswer" Width="1.5" PointX="12.25" PointY="1.375" />
+        <EntityTypeShape EntityType="iERPCenterModel.WebFaqCategory" Width="1.5" PointX="7.75" PointY="1.375" />
+        <EntityTypeShape EntityType="iERPCenterModel.WebFaqQuestion" Width="1.5" PointX="10" PointY="1.375" />
+        <EntityTypeShape EntityType="iERPCenterModel.WebLibrary" Width="1.5" PointX="16" PointY="0.75" />
+        <EntityTypeShape EntityType="iERPCenterModel.WebLibraryCategory" Width="1.5" PointX="13.75" PointY="14" />
+        <EntityTypeShape EntityType="iERPCenterModel.WebLibraryItem" Width="1.5" PointX="18.25" PointY="7.5" />
+        <EntityTypeShape EntityType="iERPCenterModel.WebNew" Width="1.5" PointX="6" PointY="36.875" />
+        <EntityTypeShape EntityType="iERPCenterModel.WebNewsCategory" Width="1.5" PointX="3.75" PointY="31.75" />
+        <EntityTypeShape EntityType="iERPCenterModel.WebProductCategory" Width="1.5" PointX="5.25" PointY="50.125" />
+        <EntityTypeShape EntityType="iERPCenterModel.WebProductDataSize" Width="1.5" PointX="9" PointY="49.5" />
+        <EntityTypeShape EntityType="iERPCenterModel.WebProductItem" Width="1.5" PointX="19.75" PointY="53.5" />
+        <EntityTypeShape EntityType="iERPCenterModel.WebProductMethod" Width="1.5" PointX="9" PointY="21.875" />
+        <EntityTypeShape EntityType="iERPCenterModel.WebProductModule" Width="1.5" PointX="16.75" PointY="53.125" />
+        <EntityTypeShape EntityType="iERPCenterModel.WebProduct" Width="1.5" PointX="14.5" PointY="52.5" />
+        <EntityTypeShape EntityType="iERPCenterModel.WebProductScope" Width="1.5" PointX="9" PointY="26.25" />
+        <EntityTypeShape EntityType="iERPCenterModel.WebRecruimentProfile" Width="1.5" PointX="9" PointY="37.25" />
+        <EntityTypeShape EntityType="iERPCenterModel.WebRecruiment" Width="1.5" PointX="6.75" PointY="17.75" />
+        <EntityTypeShape EntityType="iERPCenterModel.WebServiceCategory" Width="1.5" PointX="5.25" PointY="55.375" />
+        <EntityTypeShape EntityType="iERPCenterModel.WebServiceComment" Width="1.5" PointX="12" PointY="55.5" />
+        <EntityTypeShape EntityType="iERPCenterModel.WebServiceItemFile" Width="1.5" PointX="6" PointY="42.625" />
+        <EntityTypeShape EntityType="iERPCenterModel.WebServiceItem" Width="1.5" PointX="9.75" PointY="54.375" />
+        <EntityTypeShape EntityType="iERPCenterModel.WebService" Width="1.5" PointX="7.5" PointY="55.125" />
+        <EntityTypeShape EntityType="iERPCenterModel.WebServiceStage" Width="1.5" PointX="6" PointY="31.375" />
+        <EntityTypeShape EntityType="iERPCenterModel.WebSitemap" Width="1.5" PointX="3" PointY="54.375" />
+        <AssociationConnector Association="iERPCenterModel.FK_CenterAuditAnswers_CenterAuditQuestions" />
+        <AssociationConnector Association="iERPCenterModel.FK_CenterAuditCategoryQuestions_ISONaceCodes" />
+        <AssociationConnector Association="iERPCenterModel.FK_CenterAuditQuestions_CenterAuditCategoryQuestions" />
+        <AssociationConnector Association="iERPCenterModel.FK_DepartmentRequirmentAttachments_DepartmentRequirments" />
+        <AssociationConnector Association="iERPCenterModel.FK_CenterDepartmentRequirments_CenterDepartmentRequirmentCategories" />
+        <AssociationConnector Association="iERPCenterModel.FK_CenterDepartmentRequirments_ISOStandards" />
+        <AssociationConnector Association="iERPCenterModel.FK_ISOIndexFunctions_CenterFunctions" />
+        <AssociationConnector Association="iERPCenterModel.FK_CenterKPICriteriaCategories_ISONaceCodes" />
+        <AssociationConnector Association="iERPCenterModel.FK_CenterKPICriterias_CenterKPICriteriaCategories" />
+        <AssociationConnector Association="iERPCenterModel.FK_CenterKPICriteriaPoints_CenterKPICriterias" />
+        <AssociationConnector Association="iERPCenterModel.FK_CustomerSystemModules_CenterModules1" />
+        <AssociationConnector Association="iERPCenterModel.FK_dbo_ISOModules_dbo_CenterModules_CenterModuleID" />
+        <AssociationConnector Association="iERPCenterModel.FK_ISOClauseModules_CenterModules" />
+        <AssociationConnector Association="iERPCenterModel.FK_WebProductModules_CenterModules" />
+        <AssociationConnector Association="iERPCenterModel.FK_Risk_RiskCategories" />
+        <AssociationConnector Association="iERPCenterModel.FK_RiskCategories_ISOStandards" />
+        <AssociationConnector Association="iERPCenterModel.FK_CenterRiskTreatments_CenterRiskMethods" />
+        <AssociationConnector Association="iERPCenterModel.FK_CenterRiskTreatments_CenterRisks" />
+        <AssociationConnector Association="iERPCenterModel.FK_CustomerRegisterDataSizes_CenterSystems1" />
+        <AssociationConnector Association="iERPCenterModel.FK_CustomerSystems_CenterSystems" />
+        <AssociationConnector Association="iERPCenterModel.FK_SystemInformations_CenterSystems" />
+        <AssociationConnector Association="iERPCenterModel.FK_WebProductCategories_CenterSystems" />
+        <AssociationConnector Association="iERPCenterModel.FK_CustomerRegisterDataSizes_Customers" />
+        <AssociationConnector Association="iERPCenterModel.FK_CustomerRegisterProducts_Customers" />
+        <AssociationConnector Association="iERPCenterModel.FK_CustomerRegisterProducts_WebCommonDataSizes" />
+        <AssociationConnector Association="iERPCenterModel.FK_CustomerRegisterProducts_WebCommonMethods" />
+        <AssociationConnector Association="iERPCenterModel.FK_CustomerRegisterProducts_WebCommonScopes" />
+        <AssociationConnector Association="iERPCenterModel.FK_CustomerRegisterProducts_WebProducts1" />
+        <AssociationConnector Association="iERPCenterModel.FK_CustomerRegisterServiceTrainings_Customers" />
+        <AssociationConnector Association="iERPCenterModel.FK_CustomerRegisterServiceTrainings_WebServiceTrainings" />
+        <AssociationConnector Association="iERPCenterModel.FK_Customers_Files" />
+        <AssociationConnector Association="iERPCenterModel.FK_Customers_WebCustomerCities" />
+        <AssociationConnector Association="iERPCenterModel.FK_dbo_CustomerSystems_dbo_Customers_Customer_ID" />
+        <AssociationConnector Association="iERPCenterModel.FK_CustomerSystemMails_CustomerSystems" />
+        <AssociationConnector Association="iERPCenterModel.FK_CustomerSystemModules_CustomerSystems1" />
+        <AssociationConnector Association="iERPCenterModel.FK_CustomerSystems_Files" />
+        <AssociationConnector Association="iERPCenterModel.FK_Tutorials_AttachmentFiles" />
+        <AssociationConnector Association="iERPCenterModel.FK_WebCustomerComments_Files" />
+        <AssociationConnector Association="iERPCenterModel.FK_WebNews_Files" />
+        <AssociationConnector Association="iERPCenterModel.FK_WebRecruitmentProfiles_Files" />
+        <AssociationConnector Association="iERPCenterModel.FK_WebServiceItemFiles_Files" />
+        <AssociationConnector Association="iERPCenterModel.FK_WebServiceStages_Files" />
+        <AssociationConnector Association="iERPCenterModel.FK_WebSitemaps_Files" />
+        <AssociationConnector Association="iERPCenterModel.FK_RiskTempControls_ISOStandards" />
+        <AssociationConnector Association="iERPCenterModel.FK_ISOClauseCriterias_ISOClauses" />
+        <AssociationConnector Association="iERPCenterModel.FK_dbo_ISOStandards_dbo_ISOes_ISOID" />
+        <AssociationConnector Association="iERPCenterModel.FK_ISOClauseModules_ISOClauses" />
+        <AssociationConnector Association="iERPCenterModel.FK_ISOIndexFunctions_ISOIndexes" />
+        <AssociationConnector Association="iERPCenterModel.FK_dbo_ISOMeetings_dbo_ISOes_ISOID" />
+        <AssociationConnector Association="iERPCenterModel.FK_ISOStandardLibraries_ISOStandards" />
+        <AssociationConnector Association="iERPCenterModel.FK_ISOStandardLibraries_WebLibraryCategories" />
+        <AssociationConnector Association="iERPCenterModel.FK_dbo_ISOModules_dbo_ISOes_ISOID" />
+        <AssociationConnector Association="iERPCenterModel.FK_dbo_SystemRoles_dbo_SystemDepartments_SystemDepartmentID" />
+        <AssociationConnector Association="iERPCenterModel.FK_dbo_SystemOrganizations_dbo_SystemRoles_SystemRoleID" />
+        <AssociationConnector Association="iERPCenterModel.FK_dbo_SystemOrganizations_dbo_SystemUsers_SystemUserID" />
+        <AssociationConnector Association="iERPCenterModel.FK_dbo_SystemPermissions_dbo_SystemRoles_SystemRoleID" />
+        <AssociationConnector Association="iERPCenterModel.FK_WebFaqAnswers_WebFaqQuestions" />
+        <AssociationConnector Association="iERPCenterModel.FK_WebFAQs_WebFAQCategories1" />
+        <AssociationConnector Association="iERPCenterModel.FK_WebLibraries_WebLibraryCategories" />
+        <AssociationConnector Association="iERPCenterModel.FK_WebLibraryItems_WebLibraries" />
+        <AssociationConnector Association="iERPCenterModel.FK_WebNews_WebNewsCategories" />
+        <AssociationConnector Association="iERPCenterModel.FK_WebProductCategories_WebSitemaps" />
+        <AssociationConnector Association="iERPCenterModel.FK_WebProducts_WebProductCategories" />
+        <AssociationConnector Association="iERPCenterModel.FK_WebProductPrices_WebCommonMethods" />
+        <AssociationConnector Association="iERPCenterModel.FK_WebProductPrices_WebProducts" />
+        <AssociationConnector Association="iERPCenterModel.FK_WebProductModules_WebProducts" />
+        <AssociationConnector Association="iERPCenterModel.FK_WebProducts_WebSitemaps" />
+        <AssociationConnector Association="iERPCenterModel.FK_WebRecruitmentProfiles_WebRecruitments1" />
+        <AssociationConnector Association="iERPCenterModel.FK_WebServiceCategories_WebSitemaps" />
+        <AssociationConnector Association="iERPCenterModel.FK_WebServices_WebServiceCategories" />
+        <AssociationConnector Association="iERPCenterModel.FK_WebServiceTrainingComments_WebServiceTrainings" />
+        <AssociationConnector Association="iERPCenterModel.FK_WebServiceItemFiles_WebServiceItems" />
+        <AssociationConnector Association="iERPCenterModel.FK_WebServiceTrainings_WebServices" />
+        <AssociationConnector Association="iERPCenterModel.FK_WebServices_WebSitemaps" />
+        <AssociationConnector Association="iERPCenterModel.FK_WebServiceStages_WebServices" />
+      </Diagram>
+    </edmx:Diagrams>
+  </edmx:Designer>
+</edmx:Edmx>

@@ -1,0 +1,14 @@
+﻿using iERP.Core;
+using System;
+using System.Collections.Generic;
+using System.Linq;
+using System.Text;
+using System.Threading.Tasks;
+
+namespace iERP.Items
+{
+    public class ImageItem
+    {
+        public AttachmentFileItem BrowseImage { get; set; }
+    }
+}

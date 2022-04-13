@@ -1,0 +1,20 @@
+2022-03-10 10:04:57.481 +07:00 [INF] Request starting HTTP/1.1 GET http://localhost:54365/swagger/index.html  
+2022-03-10 10:04:57.391 +07:00 [INF] Application started. Press Ctrl+C to shut down.
+2022-03-10 10:04:57.570 +07:00 [INF] Hosting environment: Development
+2022-03-10 10:04:57.570 +07:00 [INF] Content root path: D:\sources\Repos\iERP-System\isoonline-apis\API\ISO.API
+2022-03-10 10:04:57.620 +07:00 [WRN] Failed to determine the https port for redirect.
+2022-03-10 10:04:58.116 +07:00 [INF] Request finished in 636.3963ms 200 text/html;charset=utf-8
+2022-03-10 10:04:58.190 +07:00 [INF] Request starting HTTP/1.1 GET http://localhost:54365/_framework/aspnetcore-browser-refresh.js  
+2022-03-10 10:04:58.196 +07:00 [INF] Request finished in 6.7467ms 200 application/javascript; charset=utf-8
+2022-03-10 10:04:58.215 +07:00 [INF] Request starting HTTP/1.1 GET http://localhost:54365/_vs/browserLink  
+2022-03-10 10:04:58.874 +07:00 [INF] Request finished in 659.0517ms 200 text/javascript; charset=UTF-8
+2022-03-10 10:04:58.924 +07:00 [INF] Request starting HTTP/1.1 GET http://localhost:54365/swagger/v1/swagger.json  
+2022-03-10 10:04:59.899 +07:00 [INF] Request finished in 974.9064ms 200 application/json;charset=utf-8
+2022-03-10 10:09:15.353 +07:00 [INF] Request starting HTTP/1.1 GET http://localhost:54365/api/ShiftHistoryAPI/GetByUserID?userID=1  
+2022-03-10 10:09:15.364 +07:00 [INF] Executing endpoint 'ISO.API.Controllers.ShiftHistoryAPI.GetByUserID (ISO.API)'
+2022-03-10 10:09:15.462 +07:00 [INF] Route matched with {action = "GetByUserID", controller = "ShiftHistoryAPI"}. Executing controller action with signature Microsoft.AspNetCore.Mvc.IActionResult GetByUserID(Int32) on controller ISO.API.Controllers.ShiftHistoryAPI (ISO.API).
+2022-03-10 10:09:15.966 +07:00 [INF] Authorization failed for the request at filter 'ISO.API.Middleware.RsaAuthorizeAttribute'.
+2022-03-10 10:09:15.968 +07:00 [INF] Executing JsonResult, writing value of type 'ISO.API.Middleware.CustomError'.
+2022-03-10 10:09:15.975 +07:00 [INF] Executed action ISO.API.Controllers.ShiftHistoryAPI.GetByUserID (ISO.API) in 508.2865ms
+2022-03-10 10:09:15.976 +07:00 [INF] Executed endpoint 'ISO.API.Controllers.ShiftHistoryAPI.GetByUserID (ISO.API)'
+2022-03-10 10:09:15.976 +07:00 [INF] Request finished in 623.2533ms 401 application/json; charset=utf-8

@@ -1,0 +1,284 @@
+2022-03-09 11:50:55.494 +07:00 [INF] Application started. Press Ctrl+C to shut down.
+2022-03-09 11:50:55.563 +07:00 [INF] Request starting HTTP/1.1 GET http://localhost:54365/swagger  
+2022-03-09 11:50:55.672 +07:00 [INF] Hosting environment: Development
+2022-03-09 11:50:55.672 +07:00 [INF] Content root path: D:\sources\Repos\iERP-System\isoonline-apis\API\ISO.API
+2022-03-09 11:50:55.717 +07:00 [WRN] Failed to determine the https port for redirect.
+2022-03-09 11:50:55.860 +07:00 [INF] Request finished in 300.3451ms 301 
+2022-03-09 11:50:55.872 +07:00 [INF] Request starting HTTP/1.1 GET http://localhost:54365/swagger/index.html  
+2022-03-09 11:50:56.087 +07:00 [INF] Request finished in 214.871ms 200 text/html;charset=utf-8
+2022-03-09 11:50:56.089 +07:00 [INF] Request starting HTTP/1.1 GET http://localhost:54365/swagger/swagger-ui.css  
+2022-03-09 11:50:56.092 +07:00 [INF] Request starting HTTP/1.1 GET http://localhost:54365/swagger/swagger-ui-bundle.js  
+2022-03-09 11:50:56.092 +07:00 [INF] Request starting HTTP/1.1 GET http://localhost:54365/swagger/swagger-ui-standalone-preset.js  
+2022-03-09 11:50:56.116 +07:00 [INF] Sending file. Request path: '/swagger-ui-standalone-preset.js'. Physical path: 'N/A'
+2022-03-09 11:50:56.116 +07:00 [INF] Sending file. Request path: '/swagger-ui-bundle.js'. Physical path: 'N/A'
+2022-03-09 11:50:56.116 +07:00 [INF] Sending file. Request path: '/swagger-ui.css'. Physical path: 'N/A'
+2022-03-09 11:50:56.116 +07:00 [INF] Request finished in 26.8611ms 200 text/css
+2022-03-09 11:50:56.116 +07:00 [INF] Request finished in 23.6281ms 200 application/javascript
+2022-03-09 11:50:56.116 +07:00 [INF] Request finished in 23.6353ms 200 application/javascript
+2022-03-09 11:50:56.162 +07:00 [INF] Request starting HTTP/1.1 GET http://localhost:54365/_framework/aspnetcore-browser-refresh.js  
+2022-03-09 11:50:56.165 +07:00 [INF] Request finished in 2.5112ms 200 application/javascript; charset=utf-8
+2022-03-09 11:50:56.172 +07:00 [INF] Request starting HTTP/1.1 GET http://localhost:54365/_vs/browserLink  
+2022-03-09 11:50:56.229 +07:00 [INF] Request finished in 56.4998ms 200 text/javascript; charset=UTF-8
+2022-03-09 11:50:56.375 +07:00 [INF] Request starting HTTP/1.1 GET http://localhost:54365/swagger/v1/swagger.json  
+2022-03-09 11:50:56.430 +07:00 [INF] Request starting HTTP/1.1 GET http://localhost:54365/swagger/favicon-32x32.png  
+2022-03-09 11:50:56.430 +07:00 [INF] Sending file. Request path: '/favicon-32x32.png'. Physical path: 'N/A'
+2022-03-09 11:50:56.431 +07:00 [INF] Request finished in 1.0448ms 200 image/png
+2022-03-09 11:50:57.076 +07:00 [INF] Request finished in 700.2343ms 200 application/json;charset=utf-8
+2022-03-09 11:51:18.351 +07:00 [INF] Application started. Press Ctrl+C to shut down.
+2022-03-09 11:51:18.366 +07:00 [INF] Request starting HTTP/1.1 GET http://localhost:54365/swagger/index.html  
+2022-03-09 11:51:18.390 +07:00 [INF] Hosting environment: Development
+2022-03-09 11:51:18.390 +07:00 [INF] Content root path: D:\sources\Repos\iERP-System\isoonline-apis\API\ISO.API
+2022-03-09 11:51:18.412 +07:00 [WRN] Failed to determine the https port for redirect.
+2022-03-09 11:51:18.563 +07:00 [INF] Request starting HTTP/1.1 GET http://localhost:54365/_framework/aspnetcore-browser-refresh.js  
+2022-03-09 11:51:18.564 +07:00 [INF] Request starting HTTP/1.1 GET http://localhost:54365/_vs/browserLink  
+2022-03-09 11:51:18.566 +07:00 [INF] Request finished in 203.0557ms 200 text/html;charset=utf-8
+2022-03-09 11:51:18.567 +07:00 [INF] Request finished in 4.2382ms 200 application/javascript; charset=utf-8
+2022-03-09 11:51:18.584 +07:00 [INF] Request finished in 19.4843ms 200 text/javascript; charset=UTF-8
+2022-03-09 11:51:18.826 +07:00 [INF] Request starting HTTP/1.1 GET http://localhost:54365/swagger/v1/swagger.json  
+2022-03-09 11:51:19.561 +07:00 [INF] Request finished in 734.8359ms 200 application/json;charset=utf-8
+2022-03-09 11:51:24.017 +07:00 [INF] Request starting HTTP/1.1 GET http://localhost:54365/swagger/index.html  
+2022-03-09 11:51:24.032 +07:00 [INF] Request finished in 14.4695ms 200 text/html;charset=utf-8
+2022-03-09 11:51:24.066 +07:00 [INF] Request starting HTTP/1.1 GET http://localhost:54365/_vs/browserLink  
+2022-03-09 11:51:24.066 +07:00 [INF] Request starting HTTP/1.1 GET http://localhost:54365/_framework/aspnetcore-browser-refresh.js  
+2022-03-09 11:51:24.066 +07:00 [INF] Request finished in 0.4162ms 200 application/javascript; charset=utf-8
+2022-03-09 11:51:24.070 +07:00 [INF] Request finished in 4.2559ms 200 text/javascript; charset=UTF-8
+2022-03-09 11:51:24.224 +07:00 [INF] Request starting HTTP/1.1 GET http://localhost:54365/swagger/v1/swagger.json  
+2022-03-09 11:51:24.676 +07:00 [INF] Request finished in 452.6926ms 200 application/json;charset=utf-8
+2022-03-09 11:53:56.742 +07:00 [INF] Request starting HTTP/1.1 GET http://localhost:54365/  
+2022-03-09 11:53:57.071 +07:00 [INF] Http Request Information:
+Schema:http Host: localhost:54365 Path: / QueryString:  Request Body: 
+2022-03-09 11:53:57.078 +07:00 [INF] Http Response Information:
+Schema:http Host: localhost:54365 Path: / QueryString:  Response Body: 
+2022-03-09 11:53:57.080 +07:00 [INF] Request finished in 338.5646ms 404 
+2022-03-09 11:54:12.130 +07:00 [INF] Request starting HTTP/1.1 GET http://localhost:54365/swagger/index.html  
+2022-03-09 11:54:12.149 +07:00 [INF] Request finished in 18.8884ms 200 text/html;charset=utf-8
+2022-03-09 11:54:12.248 +07:00 [INF] Request starting HTTP/1.1 GET http://localhost:54365/_framework/aspnetcore-browser-refresh.js  
+2022-03-09 11:54:12.249 +07:00 [INF] Request finished in 0.6419ms 200 application/javascript; charset=utf-8
+2022-03-09 11:54:12.271 +07:00 [INF] Request starting HTTP/1.1 GET http://localhost:54365/_vs/browserLink  
+2022-03-09 11:54:12.280 +07:00 [INF] Request finished in 8.9832ms 200 text/javascript; charset=UTF-8
+2022-03-09 11:54:12.493 +07:00 [INF] Request starting HTTP/1.1 GET http://localhost:54365/swagger/v1/swagger.json  
+2022-03-09 11:54:13.304 +07:00 [INF] Request finished in 811.194ms 200 application/json;charset=utf-8
+2022-03-09 11:55:03.697 +07:00 [INF] Request starting HTTP/1.1 GET http://localhost:54365/api/ShiftHistoryAPI/GetByUserID?userID=1  
+2022-03-09 11:55:03.720 +07:00 [INF] Executing endpoint 'ISO.API.Controllers.ShiftHistoryAPI.GetByUserID (ISO.API)'
+2022-03-09 11:55:03.825 +07:00 [INF] Route matched with {action = "GetByUserID", controller = "ShiftHistoryAPI"}. Executing controller action with signature Microsoft.AspNetCore.Mvc.IActionResult GetByUserID(Int32) on controller ISO.API.Controllers.ShiftHistoryAPI (ISO.API).
+2022-03-09 11:55:04.610 +07:00 [INF] Authorization failed for the request at filter 'ISO.API.Middleware.RsaAuthorizeAttribute'.
+2022-03-09 11:55:04.615 +07:00 [INF] Executing JsonResult, writing value of type 'ISO.API.Middleware.CustomError'.
+2022-03-09 11:55:04.631 +07:00 [INF] Executed action ISO.API.Controllers.ShiftHistoryAPI.GetByUserID (ISO.API) in 795.7412ms
+2022-03-09 11:55:04.632 +07:00 [INF] Executed endpoint 'ISO.API.Controllers.ShiftHistoryAPI.GetByUserID (ISO.API)'
+2022-03-09 11:55:04.632 +07:00 [INF] Request finished in 935.8598ms 401 application/json; charset=utf-8
+2022-03-09 11:58:42.671 +07:00 [INF] Request starting HTTP/1.1 POST http://localhost:54365/api/ProfileHumanPermissionAPI/CheckProfileHumanPermission application/json; charset=utf-8 217
+2022-03-09 11:58:42.695 +07:00 [INF] Executing endpoint 'ISO.API.Controllers.ProfileHumanPermissionAPI.CheckProfileHumanPermission (ISO.API)'
+2022-03-09 11:58:42.698 +07:00 [INF] Route matched with {action = "CheckProfileHumanPermission", controller = "ProfileHumanPermissionAPI"}. Executing controller action with signature Microsoft.AspNetCore.Mvc.IActionResult CheckProfileHumanPermission(ISO.API.Models.RequestModel`1[ISO.API.Models.ProfileCuriculmDeparmentTitle.CheckProfileHumanPermissionRequest]) on controller ISO.API.Controllers.ProfileHumanPermissionAPI (ISO.API).
+2022-03-09 11:58:43.125 +07:00 [INF] Authorization failed for the request at filter 'ISO.API.Middleware.RsaAuthorizeAttribute'.
+2022-03-09 11:58:43.126 +07:00 [INF] Executing JsonResult, writing value of type 'ISO.API.Middleware.CustomError'.
+2022-03-09 11:58:43.138 +07:00 [INF] Executed action ISO.API.Controllers.ProfileHumanPermissionAPI.CheckProfileHumanPermission (ISO.API) in 439.9899ms
+2022-03-09 11:58:43.139 +07:00 [INF] Executed endpoint 'ISO.API.Controllers.ProfileHumanPermissionAPI.CheckProfileHumanPermission (ISO.API)'
+2022-03-09 11:58:43.139 +07:00 [INF] Request finished in 469.5035ms 401 application/json; charset=utf-8
+2022-03-09 11:58:47.199 +07:00 [INF] Request starting HTTP/1.1 GET http://localhost:54365/api/EducationFieldAPI/GetAll  
+2022-03-09 11:58:47.202 +07:00 [INF] Executing endpoint 'ISO.API.Controllers.EducationFieldAPI.GetAll (ISO.API)'
+2022-03-09 11:58:47.246 +07:00 [INF] Route matched with {action = "GetAll", controller = "EducationFieldAPI"}. Executing controller action with signature Microsoft.AspNetCore.Mvc.IActionResult GetAll() on controller ISO.API.Controllers.EducationFieldAPI (ISO.API).
+2022-03-09 11:58:47.252 +07:00 [INF] Authorization failed for the request at filter 'ISO.API.Middleware.RsaAuthorizeAttribute'.
+2022-03-09 11:58:47.253 +07:00 [INF] Executing JsonResult, writing value of type 'ISO.API.Middleware.CustomError'.
+2022-03-09 11:58:47.253 +07:00 [INF] Executed action ISO.API.Controllers.EducationFieldAPI.GetAll (ISO.API) in 6.8906ms
+2022-03-09 11:58:47.254 +07:00 [INF] Executed endpoint 'ISO.API.Controllers.EducationFieldAPI.GetAll (ISO.API)'
+2022-03-09 11:58:47.254 +07:00 [INF] Request finished in 55.4281ms 401 application/json; charset=utf-8
+2022-03-09 11:58:47.308 +07:00 [INF] Request starting HTTP/1.1 GET http://localhost:54365/api/EducationTypeAPI/GetAll  
+2022-03-09 11:58:47.308 +07:00 [INF] Executing endpoint 'ISO.API.Controllers.EducationTypeAPI.GetAll (ISO.API)'
+2022-03-09 11:58:47.311 +07:00 [INF] Route matched with {action = "GetAll", controller = "EducationTypeAPI"}. Executing controller action with signature Microsoft.AspNetCore.Mvc.IActionResult GetAll() on controller ISO.API.Controllers.EducationTypeAPI (ISO.API).
+2022-03-09 11:58:47.315 +07:00 [INF] Authorization failed for the request at filter 'ISO.API.Middleware.RsaAuthorizeAttribute'.
+2022-03-09 11:58:47.315 +07:00 [INF] Executing JsonResult, writing value of type 'ISO.API.Middleware.CustomError'.
+2022-03-09 11:58:47.316 +07:00 [INF] Executed action ISO.API.Controllers.EducationTypeAPI.GetAll (ISO.API) in 4.3795ms
+2022-03-09 11:58:47.316 +07:00 [INF] Executed endpoint 'ISO.API.Controllers.EducationTypeAPI.GetAll (ISO.API)'
+2022-03-09 11:58:47.316 +07:00 [INF] Request finished in 8.4905ms 401 application/json; charset=utf-8
+2022-03-09 11:58:47.340 +07:00 [INF] Request starting HTTP/1.1 GET http://localhost:54365/api/EducationOrgAPI/GetAll  
+2022-03-09 11:58:47.341 +07:00 [INF] Executing endpoint 'ISO.API.Controllers.EducationOrgAPI.GetAll (ISO.API)'
+2022-03-09 11:58:47.342 +07:00 [INF] Route matched with {action = "GetAll", controller = "EducationOrgAPI"}. Executing controller action with signature Microsoft.AspNetCore.Mvc.IActionResult GetAll() on controller ISO.API.Controllers.EducationOrgAPI (ISO.API).
+2022-03-09 11:58:47.345 +07:00 [INF] Authorization failed for the request at filter 'ISO.API.Middleware.RsaAuthorizeAttribute'.
+2022-03-09 11:58:47.345 +07:00 [INF] Executing JsonResult, writing value of type 'ISO.API.Middleware.CustomError'.
+2022-03-09 11:58:47.345 +07:00 [INF] Executed action ISO.API.Controllers.EducationOrgAPI.GetAll (ISO.API) in 2.9463ms
+2022-03-09 11:58:47.345 +07:00 [INF] Executed endpoint 'ISO.API.Controllers.EducationOrgAPI.GetAll (ISO.API)'
+2022-03-09 11:58:47.346 +07:00 [INF] Request finished in 5.1507ms 401 application/json; charset=utf-8
+2022-03-09 11:58:47.371 +07:00 [INF] Request starting HTTP/1.1 GET http://localhost:54365/api/EducationLevelAPI/GetAll  
+2022-03-09 11:58:47.372 +07:00 [INF] Executing endpoint 'ISO.API.Controllers.EducationLevelAPI.GetAll (ISO.API)'
+2022-03-09 11:58:47.373 +07:00 [INF] Route matched with {action = "GetAll", controller = "EducationLevelAPI"}. Executing controller action with signature Microsoft.AspNetCore.Mvc.IActionResult GetAll() on controller ISO.API.Controllers.EducationLevelAPI (ISO.API).
+2022-03-09 11:58:47.375 +07:00 [INF] Authorization failed for the request at filter 'ISO.API.Middleware.RsaAuthorizeAttribute'.
+2022-03-09 11:58:47.375 +07:00 [INF] Executing JsonResult, writing value of type 'ISO.API.Middleware.CustomError'.
+2022-03-09 11:58:47.376 +07:00 [INF] Executed action ISO.API.Controllers.EducationLevelAPI.GetAll (ISO.API) in 2.7059ms
+2022-03-09 11:58:47.376 +07:00 [INF] Executed endpoint 'ISO.API.Controllers.EducationLevelAPI.GetAll (ISO.API)'
+2022-03-09 11:58:47.376 +07:00 [INF] Request finished in 4.6626ms 401 application/json; charset=utf-8
+2022-03-09 11:58:47.399 +07:00 [INF] Request starting HTTP/1.1 GET http://localhost:54365/api/CertificateLevelAPI/GetAll  
+2022-03-09 11:58:47.399 +07:00 [INF] Executing endpoint 'ISO.API.Controllers.CertificateLevelAPI.GetAll (ISO.API)'
+2022-03-09 11:58:47.401 +07:00 [INF] Route matched with {action = "GetAll", controller = "CertificateLevelAPI"}. Executing controller action with signature Microsoft.AspNetCore.Mvc.IActionResult GetAll() on controller ISO.API.Controllers.CertificateLevelAPI (ISO.API).
+2022-03-09 11:58:47.404 +07:00 [INF] Authorization failed for the request at filter 'ISO.API.Middleware.RsaAuthorizeAttribute'.
+2022-03-09 11:58:47.404 +07:00 [INF] Executing JsonResult, writing value of type 'ISO.API.Middleware.CustomError'.
+2022-03-09 11:58:47.404 +07:00 [INF] Executed action ISO.API.Controllers.CertificateLevelAPI.GetAll (ISO.API) in 3.1368ms
+2022-03-09 11:58:47.404 +07:00 [INF] Executed endpoint 'ISO.API.Controllers.CertificateLevelAPI.GetAll (ISO.API)'
+2022-03-09 11:58:47.405 +07:00 [INF] Request finished in 6.061ms 401 application/json; charset=utf-8
+2022-03-09 11:58:47.427 +07:00 [INF] Request starting HTTP/1.1 GET http://localhost:54365/api/CertificateLevelAPI/GetAll  
+2022-03-09 11:58:47.430 +07:00 [INF] Executing endpoint 'ISO.API.Controllers.CertificateLevelAPI.GetAll (ISO.API)'
+2022-03-09 11:58:47.431 +07:00 [INF] Route matched with {action = "GetAll", controller = "CertificateLevelAPI"}. Executing controller action with signature Microsoft.AspNetCore.Mvc.IActionResult GetAll() on controller ISO.API.Controllers.CertificateLevelAPI (ISO.API).
+2022-03-09 11:58:47.434 +07:00 [INF] Authorization failed for the request at filter 'ISO.API.Middleware.RsaAuthorizeAttribute'.
+2022-03-09 11:58:47.434 +07:00 [INF] Executing JsonResult, writing value of type 'ISO.API.Middleware.CustomError'.
+2022-03-09 11:58:47.435 +07:00 [INF] Executed action ISO.API.Controllers.CertificateLevelAPI.GetAll (ISO.API) in 3.825ms
+2022-03-09 11:58:47.435 +07:00 [INF] Executed endpoint 'ISO.API.Controllers.CertificateLevelAPI.GetAll (ISO.API)'
+2022-03-09 11:58:47.435 +07:00 [INF] Request finished in 8.4235ms 401 application/json; charset=utf-8
+2022-03-09 11:58:47.458 +07:00 [INF] Request starting HTTP/1.1 GET http://localhost:54365/api/CertificateTypeAPI/GetAll  
+2022-03-09 11:58:47.458 +07:00 [INF] Executing endpoint 'ISO.API.Controllers.CertificateTypeAPI.GetAll (ISO.API)'
+2022-03-09 11:58:47.460 +07:00 [INF] Route matched with {action = "GetAll", controller = "CertificateTypeAPI"}. Executing controller action with signature Microsoft.AspNetCore.Mvc.IActionResult GetAll() on controller ISO.API.Controllers.CertificateTypeAPI (ISO.API).
+2022-03-09 11:58:47.464 +07:00 [INF] Authorization failed for the request at filter 'ISO.API.Middleware.RsaAuthorizeAttribute'.
+2022-03-09 11:58:47.464 +07:00 [INF] Executing JsonResult, writing value of type 'ISO.API.Middleware.CustomError'.
+2022-03-09 11:58:47.464 +07:00 [INF] Executed action ISO.API.Controllers.CertificateTypeAPI.GetAll (ISO.API) in 4.4987ms
+2022-03-09 11:58:47.465 +07:00 [INF] Executed endpoint 'ISO.API.Controllers.CertificateTypeAPI.GetAll (ISO.API)'
+2022-03-09 11:58:47.465 +07:00 [INF] Request finished in 6.9892ms 401 application/json; charset=utf-8
+2022-03-09 11:58:47.498 +07:00 [INF] Request starting HTTP/1.1 GET http://localhost:54365/api/AwardCategoryAPI/GetAll  
+2022-03-09 11:58:47.499 +07:00 [INF] Executing endpoint 'ISO.API.Controllers.V3_HumanProfileCategory.AwardCategoryAPI.GetAll (ISO.API)'
+2022-03-09 11:58:47.502 +07:00 [INF] Route matched with {action = "GetAll", controller = "AwardCategoryAPI"}. Executing controller action with signature Microsoft.AspNetCore.Mvc.IActionResult GetAll() on controller ISO.API.Controllers.V3_HumanProfileCategory.AwardCategoryAPI (ISO.API).
+2022-03-09 11:58:47.507 +07:00 [INF] Authorization failed for the request at filter 'ISO.API.Middleware.RsaAuthorizeAttribute'.
+2022-03-09 11:58:47.507 +07:00 [INF] Executing JsonResult, writing value of type 'ISO.API.Middleware.CustomError'.
+2022-03-09 11:58:47.507 +07:00 [INF] Executed action ISO.API.Controllers.V3_HumanProfileCategory.AwardCategoryAPI.GetAll (ISO.API) in 4.7157ms
+2022-03-09 11:58:47.507 +07:00 [INF] Executed endpoint 'ISO.API.Controllers.V3_HumanProfileCategory.AwardCategoryAPI.GetAll (ISO.API)'
+2022-03-09 11:58:47.508 +07:00 [INF] Request finished in 9.8046ms 401 application/json; charset=utf-8
+2022-03-09 11:58:47.617 +07:00 [INF] Request starting HTTP/1.1 POST http://localhost:54365/api/HumanEmployeeAPI/GetListByDepartmentID application/json; charset=utf-8 689
+2022-03-09 11:58:47.617 +07:00 [INF] Executing endpoint 'ISO.API.Controllers.HumanEmployeeAPI.GetListByDepartmentID (ISO.API)'
+2022-03-09 11:58:47.619 +07:00 [INF] Route matched with {action = "GetListByDepartmentID", controller = "HumanEmployeeAPI"}. Executing controller action with signature Microsoft.AspNetCore.Mvc.IActionResult GetListByDepartmentID(ISO.API.Models.RequestModel`1[ISO.API.Models.HumanEmployee.HumanEmployeeSearchRequest]) on controller ISO.API.Controllers.HumanEmployeeAPI (ISO.API).
+2022-03-09 11:58:47.624 +07:00 [INF] Authorization failed for the request at filter 'ISO.API.Middleware.RsaAuthorizeAttribute'.
+2022-03-09 11:58:47.624 +07:00 [INF] Executing JsonResult, writing value of type 'ISO.API.Middleware.CustomError'.
+2022-03-09 11:58:47.625 +07:00 [INF] Executed action ISO.API.Controllers.HumanEmployeeAPI.GetListByDepartmentID (ISO.API) in 5.0955ms
+2022-03-09 11:58:47.625 +07:00 [INF] Executed endpoint 'ISO.API.Controllers.HumanEmployeeAPI.GetListByDepartmentID (ISO.API)'
+2022-03-09 11:58:47.625 +07:00 [INF] Request finished in 8.4004ms 401 application/json; charset=utf-8
+2022-03-09 12:00:55.736 +07:00 [INF] Request starting HTTP/1.1 GET http://localhost:54365/api/ShiftHistoryAPI/GetByUserID?userID=1  
+2022-03-09 12:00:55.782 +07:00 [INF] Executing endpoint 'ISO.API.Controllers.ShiftHistoryAPI.GetByUserID (ISO.API)'
+2022-03-09 12:00:55.790 +07:00 [INF] Route matched with {action = "GetByUserID", controller = "ShiftHistoryAPI"}. Executing controller action with signature Microsoft.AspNetCore.Mvc.IActionResult GetByUserID(Int32) on controller ISO.API.Controllers.ShiftHistoryAPI (ISO.API).
+2022-03-09 12:00:55.847 +07:00 [INF] Authorization failed for the request at filter 'ISO.API.Middleware.RsaAuthorizeAttribute'.
+2022-03-09 12:00:55.847 +07:00 [INF] Executing JsonResult, writing value of type 'ISO.API.Middleware.CustomError'.
+2022-03-09 12:00:55.848 +07:00 [INF] Executed action ISO.API.Controllers.ShiftHistoryAPI.GetByUserID (ISO.API) in 57.6094ms
+2022-03-09 12:00:55.849 +07:00 [INF] Executed endpoint 'ISO.API.Controllers.ShiftHistoryAPI.GetByUserID (ISO.API)'
+2022-03-09 12:00:55.850 +07:00 [INF] Request finished in 113.8647ms 401 application/json; charset=utf-8
+2022-03-09 12:26:42.852 +07:00 [INF] Request starting HTTP/1.1 GET http://localhost:54365/api/ShiftHistoryAPI/GetByUserID?userID=1  
+2022-03-09 12:26:42.902 +07:00 [INF] Executing endpoint 'ISO.API.Controllers.ShiftHistoryAPI.GetByUserID (ISO.API)'
+2022-03-09 12:26:42.914 +07:00 [INF] Route matched with {action = "GetByUserID", controller = "ShiftHistoryAPI"}. Executing controller action with signature Microsoft.AspNetCore.Mvc.IActionResult GetByUserID(Int32) on controller ISO.API.Controllers.ShiftHistoryAPI (ISO.API).
+2022-03-09 12:26:42.985 +07:00 [INF] Authorization failed for the request at filter 'ISO.API.Middleware.RsaAuthorizeAttribute'.
+2022-03-09 12:26:42.992 +07:00 [INF] Executing JsonResult, writing value of type 'ISO.API.Middleware.CustomError'.
+2022-03-09 12:26:43.016 +07:00 [INF] Executed action ISO.API.Controllers.ShiftHistoryAPI.GetByUserID (ISO.API) in 100.7742ms
+2022-03-09 12:26:43.016 +07:00 [INF] Executed endpoint 'ISO.API.Controllers.ShiftHistoryAPI.GetByUserID (ISO.API)'
+2022-03-09 12:26:43.017 +07:00 [INF] Request finished in 172.6427ms 401 application/json; charset=utf-8
+2022-03-09 12:29:02.621 +07:00 [INF] Request starting HTTP/1.1 POST http://localhost:54365/api/ProfileHumanPermissionAPI/CheckProfileHumanPermission application/json; charset=utf-8 217
+2022-03-09 12:29:02.630 +07:00 [INF] Executing endpoint 'ISO.API.Controllers.ProfileHumanPermissionAPI.CheckProfileHumanPermission (ISO.API)'
+2022-03-09 12:29:02.633 +07:00 [INF] Route matched with {action = "CheckProfileHumanPermission", controller = "ProfileHumanPermissionAPI"}. Executing controller action with signature Microsoft.AspNetCore.Mvc.IActionResult CheckProfileHumanPermission(ISO.API.Models.RequestModel`1[ISO.API.Models.ProfileCuriculmDeparmentTitle.CheckProfileHumanPermissionRequest]) on controller ISO.API.Controllers.ProfileHumanPermissionAPI (ISO.API).
+2022-03-09 12:29:03.040 +07:00 [INF] Authorization failed for the request at filter 'ISO.API.Middleware.RsaAuthorizeAttribute'.
+2022-03-09 12:29:03.040 +07:00 [INF] Executing JsonResult, writing value of type 'ISO.API.Middleware.CustomError'.
+2022-03-09 12:29:03.041 +07:00 [INF] Executed action ISO.API.Controllers.ProfileHumanPermissionAPI.CheckProfileHumanPermission (ISO.API) in 407.5046ms
+2022-03-09 12:29:03.041 +07:00 [INF] Executed endpoint 'ISO.API.Controllers.ProfileHumanPermissionAPI.CheckProfileHumanPermission (ISO.API)'
+2022-03-09 12:29:03.041 +07:00 [INF] Request finished in 422.1793ms 401 application/json; charset=utf-8
+2022-03-09 12:29:10.454 +07:00 [INF] Request starting HTTP/1.1 GET http://localhost:54365/api/EducationFieldAPI/GetAll  
+2022-03-09 12:29:10.458 +07:00 [INF] Executing endpoint 'ISO.API.Controllers.EducationFieldAPI.GetAll (ISO.API)'
+2022-03-09 12:29:10.462 +07:00 [INF] Route matched with {action = "GetAll", controller = "EducationFieldAPI"}. Executing controller action with signature Microsoft.AspNetCore.Mvc.IActionResult GetAll() on controller ISO.API.Controllers.EducationFieldAPI (ISO.API).
+2022-03-09 12:29:10.469 +07:00 [INF] Authorization failed for the request at filter 'ISO.API.Middleware.RsaAuthorizeAttribute'.
+2022-03-09 12:29:10.470 +07:00 [INF] Executing JsonResult, writing value of type 'ISO.API.Middleware.CustomError'.
+2022-03-09 12:29:10.471 +07:00 [INF] Executed action ISO.API.Controllers.EducationFieldAPI.GetAll (ISO.API) in 8.202ms
+2022-03-09 12:29:10.471 +07:00 [INF] Executed endpoint 'ISO.API.Controllers.EducationFieldAPI.GetAll (ISO.API)'
+2022-03-09 12:29:10.471 +07:00 [INF] Request finished in 17.5979ms 401 application/json; charset=utf-8
+2022-03-09 12:29:10.524 +07:00 [INF] Request starting HTTP/1.1 GET http://localhost:54365/api/EducationTypeAPI/GetAll  
+2022-03-09 12:29:10.528 +07:00 [INF] Executing endpoint 'ISO.API.Controllers.EducationTypeAPI.GetAll (ISO.API)'
+2022-03-09 12:29:10.530 +07:00 [INF] Route matched with {action = "GetAll", controller = "EducationTypeAPI"}. Executing controller action with signature Microsoft.AspNetCore.Mvc.IActionResult GetAll() on controller ISO.API.Controllers.EducationTypeAPI (ISO.API).
+2022-03-09 12:29:10.541 +07:00 [INF] Authorization failed for the request at filter 'ISO.API.Middleware.RsaAuthorizeAttribute'.
+2022-03-09 12:29:10.541 +07:00 [INF] Executing JsonResult, writing value of type 'ISO.API.Middleware.CustomError'.
+2022-03-09 12:29:10.542 +07:00 [INF] Executed action ISO.API.Controllers.EducationTypeAPI.GetAll (ISO.API) in 11.6345ms
+2022-03-09 12:29:10.542 +07:00 [INF] Executed endpoint 'ISO.API.Controllers.EducationTypeAPI.GetAll (ISO.API)'
+2022-03-09 12:29:10.542 +07:00 [INF] Request finished in 18.2519ms 401 application/json; charset=utf-8
+2022-03-09 12:29:10.578 +07:00 [INF] Request starting HTTP/1.1 GET http://localhost:54365/api/EducationOrgAPI/GetAll  
+2022-03-09 12:29:10.583 +07:00 [INF] Executing endpoint 'ISO.API.Controllers.EducationOrgAPI.GetAll (ISO.API)'
+2022-03-09 12:29:10.587 +07:00 [INF] Route matched with {action = "GetAll", controller = "EducationOrgAPI"}. Executing controller action with signature Microsoft.AspNetCore.Mvc.IActionResult GetAll() on controller ISO.API.Controllers.EducationOrgAPI (ISO.API).
+2022-03-09 12:29:10.594 +07:00 [INF] Authorization failed for the request at filter 'ISO.API.Middleware.RsaAuthorizeAttribute'.
+2022-03-09 12:29:10.595 +07:00 [INF] Executing JsonResult, writing value of type 'ISO.API.Middleware.CustomError'.
+2022-03-09 12:29:10.596 +07:00 [INF] Executed action ISO.API.Controllers.EducationOrgAPI.GetAll (ISO.API) in 8.8759ms
+2022-03-09 12:29:10.597 +07:00 [INF] Executed endpoint 'ISO.API.Controllers.EducationOrgAPI.GetAll (ISO.API)'
+2022-03-09 12:29:10.598 +07:00 [INF] Request finished in 20.5843ms 401 application/json; charset=utf-8
+2022-03-09 12:29:10.648 +07:00 [INF] Request starting HTTP/1.1 GET http://localhost:54365/api/EducationLevelAPI/GetAll  
+2022-03-09 12:29:10.651 +07:00 [INF] Executing endpoint 'ISO.API.Controllers.EducationLevelAPI.GetAll (ISO.API)'
+2022-03-09 12:29:10.652 +07:00 [INF] Route matched with {action = "GetAll", controller = "EducationLevelAPI"}. Executing controller action with signature Microsoft.AspNetCore.Mvc.IActionResult GetAll() on controller ISO.API.Controllers.EducationLevelAPI (ISO.API).
+2022-03-09 12:29:10.656 +07:00 [INF] Authorization failed for the request at filter 'ISO.API.Middleware.RsaAuthorizeAttribute'.
+2022-03-09 12:29:10.656 +07:00 [INF] Executing JsonResult, writing value of type 'ISO.API.Middleware.CustomError'.
+2022-03-09 12:29:10.656 +07:00 [INF] Executed action ISO.API.Controllers.EducationLevelAPI.GetAll (ISO.API) in 3.7365ms
+2022-03-09 12:29:10.657 +07:00 [INF] Executed endpoint 'ISO.API.Controllers.EducationLevelAPI.GetAll (ISO.API)'
+2022-03-09 12:29:10.657 +07:00 [INF] Request finished in 8.8345ms 401 application/json; charset=utf-8
+2022-03-09 12:29:10.690 +07:00 [INF] Request starting HTTP/1.1 GET http://localhost:54365/api/CertificateLevelAPI/GetAll  
+2022-03-09 12:29:10.691 +07:00 [INF] Executing endpoint 'ISO.API.Controllers.CertificateLevelAPI.GetAll (ISO.API)'
+2022-03-09 12:29:10.691 +07:00 [INF] Route matched with {action = "GetAll", controller = "CertificateLevelAPI"}. Executing controller action with signature Microsoft.AspNetCore.Mvc.IActionResult GetAll() on controller ISO.API.Controllers.CertificateLevelAPI (ISO.API).
+2022-03-09 12:29:10.697 +07:00 [INF] Authorization failed for the request at filter 'ISO.API.Middleware.RsaAuthorizeAttribute'.
+2022-03-09 12:29:10.697 +07:00 [INF] Executing JsonResult, writing value of type 'ISO.API.Middleware.CustomError'.
+2022-03-09 12:29:10.698 +07:00 [INF] Executed action ISO.API.Controllers.CertificateLevelAPI.GetAll (ISO.API) in 6.1413ms
+2022-03-09 12:29:10.699 +07:00 [INF] Executed endpoint 'ISO.API.Controllers.CertificateLevelAPI.GetAll (ISO.API)'
+2022-03-09 12:29:10.699 +07:00 [INF] Request finished in 9.3105ms 401 application/json; charset=utf-8
+2022-03-09 12:29:10.732 +07:00 [INF] Request starting HTTP/1.1 GET http://localhost:54365/api/CertificateLevelAPI/GetAll  
+2022-03-09 12:29:10.733 +07:00 [INF] Executing endpoint 'ISO.API.Controllers.CertificateLevelAPI.GetAll (ISO.API)'
+2022-03-09 12:29:10.733 +07:00 [INF] Route matched with {action = "GetAll", controller = "CertificateLevelAPI"}. Executing controller action with signature Microsoft.AspNetCore.Mvc.IActionResult GetAll() on controller ISO.API.Controllers.CertificateLevelAPI (ISO.API).
+2022-03-09 12:29:10.737 +07:00 [INF] Authorization failed for the request at filter 'ISO.API.Middleware.RsaAuthorizeAttribute'.
+2022-03-09 12:29:10.737 +07:00 [INF] Executing JsonResult, writing value of type 'ISO.API.Middleware.CustomError'.
+2022-03-09 12:29:10.737 +07:00 [INF] Executed action ISO.API.Controllers.CertificateLevelAPI.GetAll (ISO.API) in 4.0549ms
+2022-03-09 12:29:10.738 +07:00 [INF] Executed endpoint 'ISO.API.Controllers.CertificateLevelAPI.GetAll (ISO.API)'
+2022-03-09 12:29:10.738 +07:00 [INF] Request finished in 6.2625ms 401 application/json; charset=utf-8
+2022-03-09 12:29:10.766 +07:00 [INF] Request starting HTTP/1.1 GET http://localhost:54365/api/CertificateTypeAPI/GetAll  
+2022-03-09 12:29:10.768 +07:00 [INF] Executing endpoint 'ISO.API.Controllers.CertificateTypeAPI.GetAll (ISO.API)'
+2022-03-09 12:29:10.768 +07:00 [INF] Route matched with {action = "GetAll", controller = "CertificateTypeAPI"}. Executing controller action with signature Microsoft.AspNetCore.Mvc.IActionResult GetAll() on controller ISO.API.Controllers.CertificateTypeAPI (ISO.API).
+2022-03-09 12:29:10.774 +07:00 [INF] Authorization failed for the request at filter 'ISO.API.Middleware.RsaAuthorizeAttribute'.
+2022-03-09 12:29:10.774 +07:00 [INF] Executing JsonResult, writing value of type 'ISO.API.Middleware.CustomError'.
+2022-03-09 12:29:10.774 +07:00 [INF] Executed action ISO.API.Controllers.CertificateTypeAPI.GetAll (ISO.API) in 4.9698ms
+2022-03-09 12:29:10.774 +07:00 [INF] Executed endpoint 'ISO.API.Controllers.CertificateTypeAPI.GetAll (ISO.API)'
+2022-03-09 12:29:10.774 +07:00 [INF] Request finished in 7.9545ms 401 application/json; charset=utf-8
+2022-03-09 12:29:10.808 +07:00 [INF] Request starting HTTP/1.1 GET http://localhost:54365/api/AwardCategoryAPI/GetAll  
+2022-03-09 12:29:10.812 +07:00 [INF] Executing endpoint 'ISO.API.Controllers.V3_HumanProfileCategory.AwardCategoryAPI.GetAll (ISO.API)'
+2022-03-09 12:29:10.813 +07:00 [INF] Route matched with {action = "GetAll", controller = "AwardCategoryAPI"}. Executing controller action with signature Microsoft.AspNetCore.Mvc.IActionResult GetAll() on controller ISO.API.Controllers.V3_HumanProfileCategory.AwardCategoryAPI (ISO.API).
+2022-03-09 12:29:10.818 +07:00 [INF] Authorization failed for the request at filter 'ISO.API.Middleware.RsaAuthorizeAttribute'.
+2022-03-09 12:29:10.818 +07:00 [INF] Executing JsonResult, writing value of type 'ISO.API.Middleware.CustomError'.
+2022-03-09 12:29:10.818 +07:00 [INF] Executed action ISO.API.Controllers.V3_HumanProfileCategory.AwardCategoryAPI.GetAll (ISO.API) in 4.1361ms
+2022-03-09 12:29:10.818 +07:00 [INF] Executed endpoint 'ISO.API.Controllers.V3_HumanProfileCategory.AwardCategoryAPI.GetAll (ISO.API)'
+2022-03-09 12:29:10.819 +07:00 [INF] Request finished in 10.8962ms 401 application/json; charset=utf-8
+2022-03-09 12:29:10.883 +07:00 [INF] Request starting HTTP/1.1 GET http://localhost:54365/api/EthnicAPI/GetAll  
+2022-03-09 12:29:10.888 +07:00 [INF] Executing endpoint 'ISO.API.Controllers.EthnicAPI.GetAll (ISO.API)'
+2022-03-09 12:29:10.973 +07:00 [INF] Route matched with {action = "GetAll", controller = "EthnicAPI"}. Executing controller action with signature Microsoft.AspNetCore.Mvc.IActionResult GetAll() on controller ISO.API.Controllers.EthnicAPI (ISO.API).
+2022-03-09 12:29:10.980 +07:00 [INF] Authorization failed for the request at filter 'ISO.API.Middleware.RsaAuthorizeAttribute'.
+2022-03-09 12:29:10.981 +07:00 [INF] Executing JsonResult, writing value of type 'ISO.API.Middleware.CustomError'.
+2022-03-09 12:29:10.982 +07:00 [INF] Executed action ISO.API.Controllers.EthnicAPI.GetAll (ISO.API) in 8.088ms
+2022-03-09 12:29:10.982 +07:00 [INF] Executed endpoint 'ISO.API.Controllers.EthnicAPI.GetAll (ISO.API)'
+2022-03-09 12:29:10.982 +07:00 [INF] Request finished in 99.6239ms 401 application/json; charset=utf-8
+2022-03-09 12:29:11.485 +07:00 [INF] Request starting HTTP/1.1 POST http://localhost:54365/api/HumanEmployeeAPI/GetListByDepartmentID application/json; charset=utf-8 689
+2022-03-09 12:29:11.491 +07:00 [INF] Executing endpoint 'ISO.API.Controllers.HumanEmployeeAPI.GetListByDepartmentID (ISO.API)'
+2022-03-09 12:29:11.491 +07:00 [INF] Route matched with {action = "GetListByDepartmentID", controller = "HumanEmployeeAPI"}. Executing controller action with signature Microsoft.AspNetCore.Mvc.IActionResult GetListByDepartmentID(ISO.API.Models.RequestModel`1[ISO.API.Models.HumanEmployee.HumanEmployeeSearchRequest]) on controller ISO.API.Controllers.HumanEmployeeAPI (ISO.API).
+2022-03-09 12:29:11.550 +07:00 [INF] Authorization failed for the request at filter 'ISO.API.Middleware.RsaAuthorizeAttribute'.
+2022-03-09 12:29:11.550 +07:00 [INF] Executing JsonResult, writing value of type 'ISO.API.Middleware.CustomError'.
+2022-03-09 12:29:11.551 +07:00 [INF] Executed action ISO.API.Controllers.HumanEmployeeAPI.GetListByDepartmentID (ISO.API) in 12.5937ms
+2022-03-09 12:29:11.552 +07:00 [INF] Executed endpoint 'ISO.API.Controllers.HumanEmployeeAPI.GetListByDepartmentID (ISO.API)'
+2022-03-09 12:29:11.552 +07:00 [INF] Request finished in 67.0142ms 401 application/json; charset=utf-8
+2022-03-09 12:29:11.892 +07:00 [INF] Request starting HTTP/1.1 GET http://localhost:54365/api/EducationTypeAPI/GetAll  
+2022-03-09 12:29:11.894 +07:00 [INF] Executing endpoint 'ISO.API.Controllers.EducationTypeAPI.GetAll (ISO.API)'
+2022-03-09 12:29:11.895 +07:00 [INF] Route matched with {action = "GetAll", controller = "EducationTypeAPI"}. Executing controller action with signature Microsoft.AspNetCore.Mvc.IActionResult GetAll() on controller ISO.API.Controllers.EducationTypeAPI (ISO.API).
+2022-03-09 12:29:11.902 +07:00 [INF] Authorization failed for the request at filter 'ISO.API.Middleware.RsaAuthorizeAttribute'.
+2022-03-09 12:29:11.902 +07:00 [INF] Executing JsonResult, writing value of type 'ISO.API.Middleware.CustomError'.
+2022-03-09 12:29:11.903 +07:00 [INF] Executed action ISO.API.Controllers.EducationTypeAPI.GetAll (ISO.API) in 7.6076ms
+2022-03-09 12:29:11.904 +07:00 [INF] Executed endpoint 'ISO.API.Controllers.EducationTypeAPI.GetAll (ISO.API)'
+2022-03-09 12:29:11.905 +07:00 [INF] Request finished in 16.8694ms 401 application/json; charset=utf-8
+2022-03-09 12:29:12.396 +07:00 [INF] Request starting HTTP/1.1 GET http://localhost:54365/api/ReligionAPI/GetAll  
+2022-03-09 12:29:12.398 +07:00 [INF] Executing endpoint 'ISO.API.Controllers.ReligionAPI.GetAll (ISO.API)'
+2022-03-09 12:29:12.402 +07:00 [INF] Route matched with {action = "GetAll", controller = "ReligionAPI"}. Executing controller action with signature Microsoft.AspNetCore.Mvc.IActionResult GetAll() on controller ISO.API.Controllers.ReligionAPI (ISO.API).
+2022-03-09 12:29:12.406 +07:00 [INF] Authorization failed for the request at filter 'ISO.API.Middleware.RsaAuthorizeAttribute'.
+2022-03-09 12:29:12.406 +07:00 [INF] Executing JsonResult, writing value of type 'ISO.API.Middleware.CustomError'.
+2022-03-09 12:29:12.407 +07:00 [INF] Executed action ISO.API.Controllers.ReligionAPI.GetAll (ISO.API) in 5.0391ms
+2022-03-09 12:29:12.407 +07:00 [INF] Executed endpoint 'ISO.API.Controllers.ReligionAPI.GetAll (ISO.API)'
+2022-03-09 12:29:12.408 +07:00 [INF] Request finished in 11.8582ms 401 application/json; charset=utf-8
+2022-03-09 12:29:12.981 +07:00 [INF] Request starting HTTP/1.1 POST http://localhost:54365/api/HumanEmployeeAPI/GetListByDepartmentID application/json; charset=utf-8 689
+2022-03-09 12:29:12.982 +07:00 [INF] Executing endpoint 'ISO.API.Controllers.HumanEmployeeAPI.GetListByDepartmentID (ISO.API)'
+2022-03-09 12:29:12.982 +07:00 [INF] Route matched with {action = "GetListByDepartmentID", controller = "HumanEmployeeAPI"}. Executing controller action with signature Microsoft.AspNetCore.Mvc.IActionResult GetListByDepartmentID(ISO.API.Models.RequestModel`1[ISO.API.Models.HumanEmployee.HumanEmployeeSearchRequest]) on controller ISO.API.Controllers.HumanEmployeeAPI (ISO.API).
+2022-03-09 12:29:12.989 +07:00 [INF] Authorization failed for the request at filter 'ISO.API.Middleware.RsaAuthorizeAttribute'.
+2022-03-09 12:29:12.989 +07:00 [INF] Executing JsonResult, writing value of type 'ISO.API.Middleware.CustomError'.
+2022-03-09 12:29:12.990 +07:00 [INF] Executed action ISO.API.Controllers.HumanEmployeeAPI.GetListByDepartmentID (ISO.API) in 7.4729ms
+2022-03-09 12:29:12.990 +07:00 [INF] Executed endpoint 'ISO.API.Controllers.HumanEmployeeAPI.GetListByDepartmentID (ISO.API)'
+2022-03-09 12:29:12.991 +07:00 [INF] Request finished in 9.6387ms 401 application/json; charset=utf-8
+2022-03-09 12:29:13.424 +07:00 [INF] Request starting HTTP/1.1 GET http://localhost:54365/api/EducationResultAPI/GetAll  
+2022-03-09 12:29:13.426 +07:00 [INF] Executing endpoint 'ISO.API.Controllers.EducationResultAPI.GetAll (ISO.API)'
+2022-03-09 12:29:13.431 +07:00 [INF] Route matched with {action = "GetAll", controller = "EducationResultAPI"}. Executing controller action with signature Microsoft.AspNetCore.Mvc.IActionResult GetAll() on controller ISO.API.Controllers.EducationResultAPI (ISO.API).
+2022-03-09 12:29:13.437 +07:00 [INF] Authorization failed for the request at filter 'ISO.API.Middleware.RsaAuthorizeAttribute'.
+2022-03-09 12:29:13.437 +07:00 [INF] Executing JsonResult, writing value of type 'ISO.API.Middleware.CustomError'.
+2022-03-09 12:29:13.438 +07:00 [INF] Executed action ISO.API.Controllers.EducationResultAPI.GetAll (ISO.API) in 6.2237ms
+2022-03-09 12:29:13.438 +07:00 [INF] Executed endpoint 'ISO.API.Controllers.EducationResultAPI.GetAll (ISO.API)'
+2022-03-09 12:29:13.439 +07:00 [INF] Request finished in 14.1163ms 401 application/json; charset=utf-8

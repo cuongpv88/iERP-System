@@ -1,0 +1,11 @@
+D:\sources\Repos\iERP-System\iso-online\iERP.BUSINESS\iERP.Resources\bin\Release\iERP.Resources.dll
+D:\sources\Repos\iERP-System\iso-online\iERP.BUSINESS\iERP.Resources\bin\Release\iERP.Resources.pdb
+D:\sources\Repos\iERP-System\iso-online\iERP.BUSINESS\iERP.Resources\bin\Release\vi\iERP.Resources.resources.dll
+D:\sources\Repos\iERP-System\iso-online\iERP.BUSINESS\iERP.Resources\obj\Release\iERP.Resources.csproj.AssemblyReference.cache
+D:\sources\Repos\iERP-System\iso-online\iERP.BUSINESS\iERP.Resources\obj\Release\iERP.Resources.Resource.resources
+D:\sources\Repos\iERP-System\iso-online\iERP.BUSINESS\iERP.Resources\obj\Release\iERP.Resources.Resource.vi.resources
+D:\sources\Repos\iERP-System\iso-online\iERP.BUSINESS\iERP.Resources\obj\Release\iERP.Resources.csproj.GenerateResource.cache
+D:\sources\Repos\iERP-System\iso-online\iERP.BUSINESS\iERP.Resources\obj\Release\iERP.Resources.csproj.CoreCompileInputs.cache
+D:\sources\Repos\iERP-System\iso-online\iERP.BUSINESS\iERP.Resources\obj\Release\vi\iERP.Resources.resources.dll
+D:\sources\Repos\iERP-System\iso-online\iERP.BUSINESS\iERP.Resources\obj\Release\iERP.Resources.dll
+D:\sources\Repos\iERP-System\iso-online\iERP.BUSINESS\iERP.Resources\obj\Release\iERP.Resources.pdb
