@@ -43,6 +43,10 @@ namespace iERP.Core
             }
             return database;
         }
+        /// <summary>
+        /// /
+        /// </summary>
+        /// <param name="database"></param>
         private static void setFileConfig(Database database)
         {
             HttpContext.Current.Application["Database"] = database;

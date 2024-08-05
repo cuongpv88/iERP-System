@@ -1,0 +1,989 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\GitHub\\repos\\iERP-System\\ierp-online\\iERP.BUSINESS\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{68DEFA9F-B411-4BC8-920A-B7FE32B08C4B}|iERP.Core\\iERP.Core.csproj|d:\\github\\repos\\ierp-system\\ierp-online\\ierp.business\\ierp.core\\culture\\baseculture.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{68DEFA9F-B411-4BC8-920A-B7FE32B08C4B}|iERP.Core\\iERP.Core.csproj|solutionrelative:ierp.core\\culture\\baseculture.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{68DEFA9F-B411-4BC8-920A-B7FE32B08C4B}|iERP.Core\\iERP.Core.csproj|d:\\github\\repos\\ierp-system\\ierp-online\\ierp.business\\ierp.core\\configuration\\baseconfig.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{68DEFA9F-B411-4BC8-920A-B7FE32B08C4B}|iERP.Core\\iERP.Core.csproj|solutionrelative:ierp.core\\configuration\\baseconfig.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{68DEFA9F-B411-4BC8-920A-B7FE32B08C4B}|iERP.Core\\iERP.Core.csproj|d:\\github\\repos\\ierp-system\\ierp-online\\ierp.business\\ierp.core\\attribute\\basesystemattribute.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{68DEFA9F-B411-4BC8-920A-B7FE32B08C4B}|iERP.Core\\iERP.Core.csproj|solutionrelative:ierp.core\\attribute\\basesystemattribute.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C3E4AF7A-DF80-4F80-B5B9-71BFF39A2E71}|iERP.Base\\iERP.Base.csproj|d:\\github\\repos\\ierp-system\\ierp-online\\ierp.business\\ierp.base\\ierpbusinessmodel.edmx||{C99AEA30-8E36-4515-B76F-496F5A48A6AA}|",
+      "RelativeMoniker": "D:0:0:{C3E4AF7A-DF80-4F80-B5B9-71BFF39A2E71}|iERP.Base\\iERP.Base.csproj|solutionrelative:ierp.base\\ierpbusinessmodel.edmx||{C99AEA30-8E36-4515-B76F-496F5A48A6AA}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{68DEFA9F-B411-4BC8-920A-B7FE32B08C4B}|iERP.Core\\iERP.Core.csproj|D:\\GitHub\\repos\\iERP-System\\ierp-online\\iERP.BUSINESS\\ierp.core\\system\\basesystem.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{68DEFA9F-B411-4BC8-920A-B7FE32B08C4B}|iERP.Core\\iERP.Core.csproj|solutionrelative:ierp.core\\system\\basesystem.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{68DEFA9F-B411-4BC8-920A-B7FE32B08C4B}|iERP.Core\\iERP.Core.csproj|d:\\github\\repos\\ierp-system\\ierp-online\\ierp.business\\ierp.core\\system\\iaction.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{68DEFA9F-B411-4BC8-920A-B7FE32B08C4B}|iERP.Core\\iERP.Core.csproj|solutionrelative:ierp.core\\system\\iaction.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{68DEFA9F-B411-4BC8-920A-B7FE32B08C4B}|iERP.Core\\iERP.Core.csproj|d:\\github\\repos\\ierp-system\\ierp-online\\ierp.business\\ierp.core\\system\\ifunction.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{68DEFA9F-B411-4BC8-920A-B7FE32B08C4B}|iERP.Core\\iERP.Core.csproj|solutionrelative:ierp.core\\system\\ifunction.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{68DEFA9F-B411-4BC8-920A-B7FE32B08C4B}|iERP.Core\\iERP.Core.csproj|d:\\github\\repos\\ierp-system\\ierp-online\\ierp.business\\ierp.core\\system\\imodule.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{68DEFA9F-B411-4BC8-920A-B7FE32B08C4B}|iERP.Core\\iERP.Core.csproj|solutionrelative:ierp.core\\system\\imodule.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{68DEFA9F-B411-4BC8-920A-B7FE32B08C4B}|iERP.Core\\iERP.Core.csproj|d:\\github\\repos\\ierp-system\\ierp-online\\ierp.business\\ierp.core\\system\\isystem.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{68DEFA9F-B411-4BC8-920A-B7FE32B08C4B}|iERP.Core\\iERP.Core.csproj|solutionrelative:ierp.core\\system\\isystem.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4A19F3F4-1C9F-4A55-8F6D-DD711BA9194C}|iERP.Web\\iERP.Web.csproj|D:\\GitHub\\repos\\iERP-System\\ierp-online\\iERP.BUSINESS\\ierp.web\\models\\responsemodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4A19F3F4-1C9F-4A55-8F6D-DD711BA9194C}|iERP.Web\\iERP.Web.csproj|solutionrelative:ierp.web\\models\\responsemodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4A19F3F4-1C9F-4A55-8F6D-DD711BA9194C}|iERP.Web\\iERP.Web.csproj|D:\\GitHub\\repos\\iERP-System\\ierp-online\\iERP.BUSINESS\\ierp.web\\models\\responsemodellist.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4A19F3F4-1C9F-4A55-8F6D-DD711BA9194C}|iERP.Web\\iERP.Web.csproj|solutionrelative:ierp.web\\models\\responsemodellist.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4A19F3F4-1C9F-4A55-8F6D-DD711BA9194C}|iERP.Web\\iERP.Web.csproj|D:\\GitHub\\repos\\iERP-System\\ierp-online\\iERP.BUSINESS\\ierp.web\\models\\signaturemodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4A19F3F4-1C9F-4A55-8F6D-DD711BA9194C}|iERP.Web\\iERP.Web.csproj|solutionrelative:ierp.web\\models\\signaturemodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4A19F3F4-1C9F-4A55-8F6D-DD711BA9194C}|iERP.Web\\iERP.Web.csproj|D:\\GitHub\\repos\\iERP-System\\ierp-online\\iERP.BUSINESS\\ierp.web\\publickey.xml||{FA3CD31E-987B-443A-9B81-186104E8DAC1}",
+      "RelativeMoniker": "D:0:0:{4A19F3F4-1C9F-4A55-8F6D-DD711BA9194C}|iERP.Web\\iERP.Web.csproj|solutionrelative:ierp.web\\publickey.xml||{FA3CD31E-987B-443A-9B81-186104E8DAC1}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4A19F3F4-1C9F-4A55-8F6D-DD711BA9194C}|iERP.Web\\iERP.Web.csproj|D:\\GitHub\\repos\\iERP-System\\ierp-online\\iERP.BUSINESS\\ierp.web\\web.config||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{4A19F3F4-1C9F-4A55-8F6D-DD711BA9194C}|iERP.Web\\iERP.Web.csproj|solutionrelative:ierp.web\\web.config||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4A19F3F4-1C9F-4A55-8F6D-DD711BA9194C}|iERP.Web\\iERP.Web.csproj|D:\\GitHub\\repos\\iERP-System\\ierp-online\\iERP.BUSINESS\\ierp.web\\models\\requestmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4A19F3F4-1C9F-4A55-8F6D-DD711BA9194C}|iERP.Web\\iERP.Web.csproj|solutionrelative:ierp.web\\models\\requestmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4A19F3F4-1C9F-4A55-8F6D-DD711BA9194C}|iERP.Web\\iERP.Web.csproj|d:\\github\\repos\\ierp-system\\ierp-online\\ierp.business\\ierp.web\\global.asax.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4A19F3F4-1C9F-4A55-8F6D-DD711BA9194C}|iERP.Web\\iERP.Web.csproj|solutionrelative:ierp.web\\global.asax.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4A19F3F4-1C9F-4A55-8F6D-DD711BA9194C}|iERP.Web\\iERP.Web.csproj|D:\\GitHub\\repos\\iERP-System\\ierp-online\\iERP.BUSINESS\\ierp.web\\models\\pagerequestmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4A19F3F4-1C9F-4A55-8F6D-DD711BA9194C}|iERP.Web\\iERP.Web.csproj|solutionrelative:ierp.web\\models\\pagerequestmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4A19F3F4-1C9F-4A55-8F6D-DD711BA9194C}|iERP.Web\\iERP.Web.csproj|D:\\GitHub\\repos\\iERP-System\\ierp-online\\iERP.BUSINESS\\ierp.web\\models\\deleterequestmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4A19F3F4-1C9F-4A55-8F6D-DD711BA9194C}|iERP.Web\\iERP.Web.csproj|solutionrelative:ierp.web\\models\\deleterequestmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4A19F3F4-1C9F-4A55-8F6D-DD711BA9194C}|iERP.Web\\iERP.Web.csproj|D:\\GitHub\\repos\\iERP-System\\ierp-online\\iERP.BUSINESS\\ierp.web\\hub\\serverhub.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4A19F3F4-1C9F-4A55-8F6D-DD711BA9194C}|iERP.Web\\iERP.Web.csproj|solutionrelative:ierp.web\\hub\\serverhub.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4A19F3F4-1C9F-4A55-8F6D-DD711BA9194C}|iERP.Web\\iERP.Web.csproj|D:\\GitHub\\repos\\iERP-System\\ierp-online\\iERP.BUSINESS\\ierp.web\\hub\\connection.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4A19F3F4-1C9F-4A55-8F6D-DD711BA9194C}|iERP.Web\\iERP.Web.csproj|solutionrelative:ierp.web\\hub\\connection.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4A19F3F4-1C9F-4A55-8F6D-DD711BA9194C}|iERP.Web\\iERP.Web.csproj|D:\\GitHub\\repos\\iERP-System\\ierp-online\\iERP.BUSINESS\\ierp.web\\hub\\clienthub.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4A19F3F4-1C9F-4A55-8F6D-DD711BA9194C}|iERP.Web\\iERP.Web.csproj|solutionrelative:ierp.web\\hub\\clienthub.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4A19F3F4-1C9F-4A55-8F6D-DD711BA9194C}|iERP.Web\\iERP.Web.csproj|D:\\GitHub\\repos\\iERP-System\\ierp-online\\iERP.BUSINESS\\ierp.web\\areas\\core\\controllers\\systemcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4A19F3F4-1C9F-4A55-8F6D-DD711BA9194C}|iERP.Web\\iERP.Web.csproj|solutionrelative:ierp.web\\areas\\core\\controllers\\systemcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4A19F3F4-1C9F-4A55-8F6D-DD711BA9194C}|iERP.Web\\iERP.Web.csproj|D:\\GitHub\\repos\\iERP-System\\ierp-online\\iERP.BUSINESS\\ierp.web\\controllers\\accountcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4A19F3F4-1C9F-4A55-8F6D-DD711BA9194C}|iERP.Web\\iERP.Web.csproj|solutionrelative:ierp.web\\controllers\\accountcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{72BD11A2-BDCD-42A3-AA13-E68F1968C017}|iERP.Services\\iERP.Services.csproj|D:\\GitHub\\repos\\iERP-System\\ierp-online\\iERP.BUSINESS\\ierp.services\\systemcenter\\centersystemsv.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{72BD11A2-BDCD-42A3-AA13-E68F1968C017}|iERP.Services\\iERP.Services.csproj|solutionrelative:ierp.services\\systemcenter\\centersystemsv.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{68DEFA9F-B411-4BC8-920A-B7FE32B08C4B}|iERP.Core\\iERP.Core.csproj|D:\\GitHub\\repos\\iERP-System\\ierp-online\\iERP.BUSINESS\\ierp.core\\system\\basefunction.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{68DEFA9F-B411-4BC8-920A-B7FE32B08C4B}|iERP.Core\\iERP.Core.csproj|solutionrelative:ierp.core\\system\\basefunction.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0E2347BA-286E-41B5-9A44-0B785E210335}|iERP.DA\\iERP.DA.csproj|D:\\GitHub\\repos\\iERP-System\\ierp-online\\iERP.BUSINESS\\ierp.da\\accounting\\accountingpaymentda.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0E2347BA-286E-41B5-9A44-0B785E210335}|iERP.DA\\iERP.DA.csproj|solutionrelative:ierp.da\\accounting\\accountingpaymentda.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0E2347BA-286E-41B5-9A44-0B785E210335}|iERP.DA\\iERP.DA.csproj|D:\\GitHub\\repos\\iERP-System\\ierp-online\\iERP.BUSINESS\\ierp.da\\accounting\\accountingpaymentplanda.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0E2347BA-286E-41B5-9A44-0B785E210335}|iERP.DA\\iERP.DA.csproj|solutionrelative:ierp.da\\accounting\\accountingpaymentplanda.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0E2347BA-286E-41B5-9A44-0B785E210335}|iERP.DA\\iERP.DA.csproj|D:\\GitHub\\repos\\iERP-System\\ierp-online\\iERP.BUSINESS\\ierp.da\\accounting\\accountingdebttypeda.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0E2347BA-286E-41B5-9A44-0B785E210335}|iERP.DA\\iERP.DA.csproj|solutionrelative:ierp.da\\accounting\\accountingdebttypeda.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4A19F3F4-1C9F-4A55-8F6D-DD711BA9194C}|iERP.Web\\iERP.Web.csproj|D:\\GitHub\\repos\\iERP-System\\ierp-online\\iERP.BUSINESS\\ierp.web\\areas\\util\\controllers\\auditemployeekpis\\audittickresultcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4A19F3F4-1C9F-4A55-8F6D-DD711BA9194C}|iERP.Web\\iERP.Web.csproj|solutionrelative:ierp.web\\areas\\util\\controllers\\auditemployeekpis\\audittickresultcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4A19F3F4-1C9F-4A55-8F6D-DD711BA9194C}|iERP.Web\\iERP.Web.csproj|D:\\GitHub\\repos\\iERP-System\\ierp-online\\iERP.BUSINESS\\ierp.web\\areas\\human\\controllers\\auditemployeekpis\\audittickresultcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4A19F3F4-1C9F-4A55-8F6D-DD711BA9194C}|iERP.Web\\iERP.Web.csproj|solutionrelative:ierp.web\\areas\\human\\controllers\\auditemployeekpis\\audittickresultcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4A19F3F4-1C9F-4A55-8F6D-DD711BA9194C}|iERP.Web\\iERP.Web.csproj|D:\\GitHub\\repos\\iERP-System\\ierp-online\\iERP.BUSINESS\\ierp.web\\areas\\quality\\controllers\\audit\\auditprogramcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4A19F3F4-1C9F-4A55-8F6D-DD711BA9194C}|iERP.Web\\iERP.Web.csproj|solutionrelative:ierp.web\\areas\\quality\\controllers\\audit\\auditprogramcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4A19F3F4-1C9F-4A55-8F6D-DD711BA9194C}|iERP.Web\\iERP.Web.csproj|D:\\GitHub\\repos\\iERP-System\\ierp-online\\iERP.BUSINESS\\ierp.web\\areas\\quality\\controllers\\audit\\auditplancontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4A19F3F4-1C9F-4A55-8F6D-DD711BA9194C}|iERP.Web\\iERP.Web.csproj|solutionrelative:ierp.web\\areas\\quality\\controllers\\audit\\auditplancontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4A19F3F4-1C9F-4A55-8F6D-DD711BA9194C}|iERP.Web\\iERP.Web.csproj|D:\\GitHub\\repos\\iERP-System\\ierp-online\\iERP.BUSINESS\\ierp.web\\areas\\util\\controllers\\auditemployeekpis\\auditperform\\auditmanagementcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4A19F3F4-1C9F-4A55-8F6D-DD711BA9194C}|iERP.Web\\iERP.Web.csproj|solutionrelative:ierp.web\\areas\\util\\controllers\\auditemployeekpis\\auditperform\\auditmanagementcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4A19F3F4-1C9F-4A55-8F6D-DD711BA9194C}|iERP.Web\\iERP.Web.csproj|D:\\GitHub\\repos\\iERP-System\\ierp-online\\iERP.BUSINESS\\ierp.web\\areas\\human\\controllers\\auditemployeekpis\\auditperform\\auditmanagementcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4A19F3F4-1C9F-4A55-8F6D-DD711BA9194C}|iERP.Web\\iERP.Web.csproj|solutionrelative:ierp.web\\areas\\human\\controllers\\auditemployeekpis\\auditperform\\auditmanagementcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4A19F3F4-1C9F-4A55-8F6D-DD711BA9194C}|iERP.Web\\iERP.Web.csproj|D:\\GitHub\\repos\\iERP-System\\ierp-online\\iERP.BUSINESS\\ierp.web\\areas\\util\\controllers\\auditemployeekpis\\auditperform\\auditleadercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4A19F3F4-1C9F-4A55-8F6D-DD711BA9194C}|iERP.Web\\iERP.Web.csproj|solutionrelative:ierp.web\\areas\\util\\controllers\\auditemployeekpis\\auditperform\\auditleadercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4A19F3F4-1C9F-4A55-8F6D-DD711BA9194C}|iERP.Web\\iERP.Web.csproj|D:\\GitHub\\repos\\iERP-System\\ierp-online\\iERP.BUSINESS\\ierp.web\\areas\\human\\controllers\\auditemployeekpis\\auditperform\\auditleadercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4A19F3F4-1C9F-4A55-8F6D-DD711BA9194C}|iERP.Web\\iERP.Web.csproj|solutionrelative:ierp.web\\areas\\human\\controllers\\auditemployeekpis\\auditperform\\auditleadercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4A19F3F4-1C9F-4A55-8F6D-DD711BA9194C}|iERP.Web\\iERP.Web.csproj|D:\\GitHub\\repos\\iERP-System\\ierp-online\\iERP.BUSINESS\\ierp.web\\areas\\human\\controllers\\auditemployeekpis\\auditkpistatisticalcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4A19F3F4-1C9F-4A55-8F6D-DD711BA9194C}|iERP.Web\\iERP.Web.csproj|solutionrelative:ierp.web\\areas\\human\\controllers\\auditemployeekpis\\auditkpistatisticalcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4A19F3F4-1C9F-4A55-8F6D-DD711BA9194C}|iERP.Web\\iERP.Web.csproj|D:\\GitHub\\repos\\iERP-System\\ierp-online\\iERP.BUSINESS\\ierp.web\\areas\\util\\controllers\\auditemployeekpis\\auditgradationcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4A19F3F4-1C9F-4A55-8F6D-DD711BA9194C}|iERP.Web\\iERP.Web.csproj|solutionrelative:ierp.web\\areas\\util\\controllers\\auditemployeekpis\\auditgradationcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4A19F3F4-1C9F-4A55-8F6D-DD711BA9194C}|iERP.Web\\iERP.Web.csproj|D:\\GitHub\\repos\\iERP-System\\ierp-online\\iERP.BUSINESS\\ierp.web\\areas\\human\\controllers\\auditemployeekpis\\auditgradationcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4A19F3F4-1C9F-4A55-8F6D-DD711BA9194C}|iERP.Web\\iERP.Web.csproj|solutionrelative:ierp.web\\areas\\human\\controllers\\auditemployeekpis\\auditgradationcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4A19F3F4-1C9F-4A55-8F6D-DD711BA9194C}|iERP.Web\\iERP.Web.csproj|D:\\GitHub\\repos\\iERP-System\\ierp-online\\iERP.BUSINESS\\ierp.web\\areas\\util\\controllers\\auditemployeekpis\\auditperform\\auditemployeecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4A19F3F4-1C9F-4A55-8F6D-DD711BA9194C}|iERP.Web\\iERP.Web.csproj|solutionrelative:ierp.web\\areas\\util\\controllers\\auditemployeekpis\\auditperform\\auditemployeecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4A19F3F4-1C9F-4A55-8F6D-DD711BA9194C}|iERP.Web\\iERP.Web.csproj|D:\\GitHub\\repos\\iERP-System\\ierp-online\\iERP.BUSINESS\\ierp.web\\areas\\human\\controllers\\auditemployeekpis\\auditperform\\auditemployeecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4A19F3F4-1C9F-4A55-8F6D-DD711BA9194C}|iERP.Web\\iERP.Web.csproj|solutionrelative:ierp.web\\areas\\human\\controllers\\auditemployeekpis\\auditperform\\auditemployeecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4A19F3F4-1C9F-4A55-8F6D-DD711BA9194C}|iERP.Web\\iERP.Web.csproj|D:\\GitHub\\repos\\iERP-System\\ierp-online\\iERP.BUSINESS\\ierp.web\\areas\\util\\controllers\\auditemployeekpis\\auditcriteriacategorykpicontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4A19F3F4-1C9F-4A55-8F6D-DD711BA9194C}|iERP.Web\\iERP.Web.csproj|solutionrelative:ierp.web\\areas\\util\\controllers\\auditemployeekpis\\auditcriteriacategorykpicontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4A19F3F4-1C9F-4A55-8F6D-DD711BA9194C}|iERP.Web\\iERP.Web.csproj|D:\\GitHub\\repos\\iERP-System\\ierp-online\\iERP.BUSINESS\\ierp.web\\areas\\human\\controllers\\auditemployeekpis\\auditcriteriacategorykpicontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4A19F3F4-1C9F-4A55-8F6D-DD711BA9194C}|iERP.Web\\iERP.Web.csproj|solutionrelative:ierp.web\\areas\\human\\controllers\\auditemployeekpis\\auditcriteriacategorykpicontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4A19F3F4-1C9F-4A55-8F6D-DD711BA9194C}|iERP.Web\\iERP.Web.csproj|D:\\GitHub\\repos\\iERP-System\\ierp-online\\iERP.BUSINESS\\ierp.web\\areas\\quality\\controllers\\audit\\auditcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4A19F3F4-1C9F-4A55-8F6D-DD711BA9194C}|iERP.Web\\iERP.Web.csproj|solutionrelative:ierp.web\\areas\\quality\\controllers\\audit\\auditcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4A19F3F4-1C9F-4A55-8F6D-DD711BA9194C}|iERP.Web\\iERP.Web.csproj|D:\\GitHub\\repos\\iERP-System\\ierp-online\\iERP.BUSINESS\\ierp.web\\areas\\util\\controllers\\auditemployee\\answerauditcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4A19F3F4-1C9F-4A55-8F6D-DD711BA9194C}|iERP.Web\\iERP.Web.csproj|solutionrelative:ierp.web\\areas\\util\\controllers\\auditemployee\\answerauditcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4A19F3F4-1C9F-4A55-8F6D-DD711BA9194C}|iERP.Web\\iERP.Web.csproj|D:\\GitHub\\repos\\iERP-System\\ierp-online\\iERP.BUSINESS\\ierp.web\\areas\\human\\controllers\\auditemployee\\answerauditcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4A19F3F4-1C9F-4A55-8F6D-DD711BA9194C}|iERP.Web\\iERP.Web.csproj|solutionrelative:ierp.web\\areas\\human\\controllers\\auditemployee\\answerauditcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4A19F3F4-1C9F-4A55-8F6D-DD711BA9194C}|iERP.Web\\iERP.Web.csproj|D:\\GitHub\\repos\\iERP-System\\ierp-online\\iERP.BUSINESS\\ierp.web\\areas\\stock\\controllers\\addin\\adjustmentcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4A19F3F4-1C9F-4A55-8F6D-DD711BA9194C}|iERP.Web\\iERP.Web.csproj|solutionrelative:ierp.web\\areas\\stock\\controllers\\addin\\adjustmentcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4A19F3F4-1C9F-4A55-8F6D-DD711BA9194C}|iERP.Web\\iERP.Web.csproj|D:\\GitHub\\repos\\iERP-System\\ierp-online\\iERP.BUSINESS\\ierp.web\\areas\\stock\\controllers\\addin\\addincontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4A19F3F4-1C9F-4A55-8F6D-DD711BA9194C}|iERP.Web\\iERP.Web.csproj|solutionrelative:ierp.web\\areas\\stock\\controllers\\addin\\addincontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4A19F3F4-1C9F-4A55-8F6D-DD711BA9194C}|iERP.Web\\iERP.Web.csproj|D:\\GitHub\\repos\\iERP-System\\ierp-online\\iERP.BUSINESS\\ierp.web\\areas\\accounting\\controllers\\accountingnotifycontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4A19F3F4-1C9F-4A55-8F6D-DD711BA9194C}|iERP.Web\\iERP.Web.csproj|solutionrelative:ierp.web\\areas\\accounting\\controllers\\accountingnotifycontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4A19F3F4-1C9F-4A55-8F6D-DD711BA9194C}|iERP.Web\\iERP.Web.csproj|D:\\GitHub\\repos\\iERP-System\\ierp-online\\iERP.BUSINESS\\ierp.web\\areas\\accounting\\accountingarearegistration.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4A19F3F4-1C9F-4A55-8F6D-DD711BA9194C}|iERP.Web\\iERP.Web.csproj|solutionrelative:ierp.web\\areas\\accounting\\accountingarearegistration.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4A19F3F4-1C9F-4A55-8F6D-DD711BA9194C}|iERP.Web\\iERP.Web.csproj|D:\\GitHub\\repos\\iERP-System\\ierp-online\\iERP.BUSINESS\\ierp.web\\areas\\human\\controllers\\absent\\absenttypecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4A19F3F4-1C9F-4A55-8F6D-DD711BA9194C}|iERP.Web\\iERP.Web.csproj|solutionrelative:ierp.web\\areas\\human\\controllers\\absent\\absenttypecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4A19F3F4-1C9F-4A55-8F6D-DD711BA9194C}|iERP.Web\\iERP.Web.csproj|D:\\GitHub\\repos\\iERP-System\\ierp-online\\iERP.BUSINESS\\ierp.web\\areas\\human\\controllers\\absent\\absentcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4A19F3F4-1C9F-4A55-8F6D-DD711BA9194C}|iERP.Web\\iERP.Web.csproj|solutionrelative:ierp.web\\areas\\human\\controllers\\absent\\absentcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{68DEFA9F-B411-4BC8-920A-B7FE32B08C4B}|iERP.Core\\iERP.Core.csproj|D:\\GitHub\\repos\\iERP-System\\ierp-online\\iERP.BUSINESS\\ierp.core\\system\\baseaction.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{68DEFA9F-B411-4BC8-920A-B7FE32B08C4B}|iERP.Core\\iERP.Core.csproj|solutionrelative:ierp.core\\system\\baseaction.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4A19F3F4-1C9F-4A55-8F6D-DD711BA9194C}|iERP.Web\\iERP.Web.csproj|D:\\GitHub\\repos\\iERP-System\\ierp-online\\iERP.BUSINESS\\ierp.web\\areas\\customer\\controllers\\customercontractcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4A19F3F4-1C9F-4A55-8F6D-DD711BA9194C}|iERP.Web\\iERP.Web.csproj|solutionrelative:ierp.web\\areas\\customer\\controllers\\customercontractcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4A19F3F4-1C9F-4A55-8F6D-DD711BA9194C}|iERP.Web\\iERP.Web.csproj|D:\\GitHub\\repos\\iERP-System\\ierp-online\\iERP.BUSINESS\\ierp.web\\areas\\audit\\controllers\\auditcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4A19F3F4-1C9F-4A55-8F6D-DD711BA9194C}|iERP.Web\\iERP.Web.csproj|solutionrelative:ierp.web\\areas\\audit\\controllers\\auditcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4A19F3F4-1C9F-4A55-8F6D-DD711BA9194C}|iERP.Web\\iERP.Web.csproj|D:\\GitHub\\repos\\iERP-System\\ierp-online\\iERP.BUSINESS\\ierp.web\\views\\home\\loadheadersystem.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{4A19F3F4-1C9F-4A55-8F6D-DD711BA9194C}|iERP.Web\\iERP.Web.csproj|solutionrelative:ierp.web\\views\\home\\loadheadersystem.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4A19F3F4-1C9F-4A55-8F6D-DD711BA9194C}|iERP.Web\\iERP.Web.csproj|D:\\GitHub\\repos\\iERP-System\\ierp-online\\iERP.BUSINESS\\ierp.web\\views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{4A19F3F4-1C9F-4A55-8F6D-DD711BA9194C}|iERP.Web\\iERP.Web.csproj|solutionrelative:ierp.web\\views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4A19F3F4-1C9F-4A55-8F6D-DD711BA9194C}|iERP.Web\\iERP.Web.csproj|D:\\GitHub\\repos\\iERP-System\\ierp-online\\iERP.BUSINESS\\ierp.web\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{4A19F3F4-1C9F-4A55-8F6D-DD711BA9194C}|iERP.Web\\iERP.Web.csproj|solutionrelative:ierp.web\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 4,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{d78612c7-9962-4b83-95d9-268046dad23a}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{34e76e81-ee4a-11d0-ae2e-00a0c90fffc3}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:128:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{0ad07096-bba9-4900-a651-0598d26f6d24}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "BaseCulture.cs",
+              "DocumentMoniker": "D:\\GitHub\\repos\\iERP-System\\ierp-online\\iERP.BUSINESS\\iERP.Core\\Culture\\BaseCulture.cs",
+              "RelativeDocumentMoniker": "iERP.Core\\Culture\\BaseCulture.cs",
+              "ToolTip": "D:\\GitHub\\repos\\iERP-System\\ierp-online\\iERP.BUSINESS\\iERP.Core\\Culture\\BaseCulture.cs",
+              "RelativeToolTip": "iERP.Core\\Culture\\BaseCulture.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-08-05T14:44:04.637Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "BaseConfig.cs",
+              "DocumentMoniker": "D:\\GitHub\\repos\\iERP-System\\ierp-online\\iERP.BUSINESS\\iERP.Core\\Configuration\\BaseConfig.cs",
+              "RelativeDocumentMoniker": "iERP.Core\\Configuration\\BaseConfig.cs",
+              "ToolTip": "D:\\GitHub\\repos\\iERP-System\\ierp-online\\iERP.BUSINESS\\iERP.Core\\Configuration\\BaseConfig.cs",
+              "RelativeToolTip": "iERP.Core\\Configuration\\BaseConfig.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-08-05T14:44:01.644Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "BaseSystemAttribute.cs",
+              "DocumentMoniker": "D:\\GitHub\\repos\\iERP-System\\ierp-online\\iERP.BUSINESS\\iERP.Core\\Attribute\\BaseSystemAttribute.cs",
+              "RelativeDocumentMoniker": "iERP.Core\\Attribute\\BaseSystemAttribute.cs",
+              "ToolTip": "D:\\GitHub\\repos\\iERP-System\\ierp-online\\iERP.BUSINESS\\iERP.Core\\Attribute\\BaseSystemAttribute.cs",
+              "RelativeToolTip": "iERP.Core\\Attribute\\BaseSystemAttribute.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-08-05T14:43:59.031Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "iERPBusinessModel.edmx [Diagram1]",
+              "DocumentMoniker": "D:\\GitHub\\repos\\iERP-System\\ierp-online\\iERP.BUSINESS\\iERP.Base\\iERPBusinessModel.edmx",
+              "RelativeDocumentMoniker": "iERP.Base\\iERPBusinessModel.edmx",
+              "ToolTip": "D:\\GitHub\\repos\\iERP-System\\ierp-online\\iERP.BUSINESS\\iERP.Base\\iERPBusinessModel.edmx [Diagram1]",
+              "RelativeToolTip": "iERP.Base\\iERPBusinessModel.edmx [Diagram1]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001116|",
+              "WhenOpened": "2024-08-05T14:43:36.841Z",
+              "EditorCaption": " [Diagram1]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "IAction.cs",
+              "DocumentMoniker": "D:\\GitHub\\repos\\iERP-System\\ierp-online\\iERP.BUSINESS\\iERP.Core\\System\\IAction.cs",
+              "RelativeDocumentMoniker": "iERP.Core\\System\\IAction.cs",
+              "ToolTip": "D:\\GitHub\\repos\\iERP-System\\ierp-online\\iERP.BUSINESS\\iERP.Core\\System\\IAction.cs",
+              "RelativeToolTip": "iERP.Core\\System\\IAction.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-08-05T14:33:41.665Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "IFunction.cs",
+              "DocumentMoniker": "D:\\GitHub\\repos\\iERP-System\\ierp-online\\iERP.BUSINESS\\iERP.Core\\System\\IFunction.cs",
+              "RelativeDocumentMoniker": "iERP.Core\\System\\IFunction.cs",
+              "ToolTip": "D:\\GitHub\\repos\\iERP-System\\ierp-online\\iERP.BUSINESS\\iERP.Core\\System\\IFunction.cs",
+              "RelativeToolTip": "iERP.Core\\System\\IFunction.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-08-05T14:33:38.139Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "IModule.cs",
+              "DocumentMoniker": "D:\\GitHub\\repos\\iERP-System\\ierp-online\\iERP.BUSINESS\\iERP.Core\\System\\IModule.cs",
+              "RelativeDocumentMoniker": "iERP.Core\\System\\IModule.cs",
+              "ToolTip": "D:\\GitHub\\repos\\iERP-System\\ierp-online\\iERP.BUSINESS\\iERP.Core\\System\\IModule.cs",
+              "RelativeToolTip": "iERP.Core\\System\\IModule.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-08-05T14:33:31.535Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "ISystem.cs",
+              "DocumentMoniker": "D:\\GitHub\\repos\\iERP-System\\ierp-online\\iERP.BUSINESS\\iERP.Core\\System\\ISystem.cs",
+              "RelativeDocumentMoniker": "iERP.Core\\System\\ISystem.cs",
+              "ToolTip": "D:\\GitHub\\repos\\iERP-System\\ierp-online\\iERP.BUSINESS\\iERP.Core\\System\\ISystem.cs",
+              "RelativeToolTip": "iERP.Core\\System\\ISystem.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-08-05T14:33:28.359Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "publicKey.xml",
+              "DocumentMoniker": "D:\\GitHub\\repos\\iERP-System\\ierp-online\\iERP.BUSINESS\\iERP.Web\\publicKey.xml",
+              "RelativeDocumentMoniker": "iERP.Web\\publicKey.xml",
+              "ToolTip": "D:\\GitHub\\repos\\iERP-System\\ierp-online\\iERP.BUSINESS\\iERP.Web\\publicKey.xml",
+              "RelativeToolTip": "iERP.Web\\publicKey.xml",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003576|",
+              "WhenOpened": "2024-08-05T14:27:24.525Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "SignatureModel.cs",
+              "DocumentMoniker": "D:\\GitHub\\repos\\iERP-System\\ierp-online\\iERP.BUSINESS\\iERP.Web\\Models\\SignatureModel.cs",
+              "RelativeDocumentMoniker": "iERP.Web\\Models\\SignatureModel.cs",
+              "ToolTip": "D:\\GitHub\\repos\\iERP-System\\ierp-online\\iERP.BUSINESS\\iERP.Web\\Models\\SignatureModel.cs",
+              "RelativeToolTip": "iERP.Web\\Models\\SignatureModel.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAUAAAAJAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-08-05T14:25:42.018Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "BaseSystem.cs",
+              "DocumentMoniker": "D:\\GitHub\\repos\\iERP-System\\ierp-online\\iERP.BUSINESS\\iERP.Core\\System\\BaseSystem.cs",
+              "RelativeDocumentMoniker": "iERP.Core\\System\\BaseSystem.cs",
+              "ToolTip": "D:\\GitHub\\repos\\iERP-System\\ierp-online\\iERP.BUSINESS\\iERP.Core\\System\\BaseSystem.cs",
+              "RelativeToolTip": "iERP.Core\\System\\BaseSystem.cs",
+              "ViewState": "AQIAABQAAAAAAAAAAAAqwBQAAAAqAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-08-04T03:38:51.868Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "ResponseModelList.cs",
+              "DocumentMoniker": "D:\\GitHub\\repos\\iERP-System\\ierp-online\\iERP.BUSINESS\\iERP.Web\\Models\\ResponseModelList.cs",
+              "RelativeDocumentMoniker": "iERP.Web\\Models\\ResponseModelList.cs",
+              "ToolTip": "D:\\GitHub\\repos\\iERP-System\\ierp-online\\iERP.BUSINESS\\iERP.Web\\Models\\ResponseModelList.cs",
+              "RelativeToolTip": "iERP.Web\\Models\\ResponseModelList.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-08-05T14:25:40.768Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "Web.config",
+              "DocumentMoniker": "D:\\GitHub\\repos\\iERP-System\\ierp-online\\iERP.BUSINESS\\iERP.Web\\Web.config",
+              "RelativeDocumentMoniker": "iERP.Web\\Web.config",
+              "ToolTip": "D:\\GitHub\\repos\\iERP-System\\ierp-online\\iERP.BUSINESS\\iERP.Web\\Web.config",
+              "RelativeToolTip": "iERP.Web\\Web.config",
+              "ViewState": "AQIAAJMAAAAAAAAAAAAAAAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000601|",
+              "WhenOpened": "2024-08-05T14:27:28.516Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "ResponseModel.cs",
+              "DocumentMoniker": "D:\\GitHub\\repos\\iERP-System\\ierp-online\\iERP.BUSINESS\\iERP.Web\\Models\\ResponseModel.cs",
+              "RelativeDocumentMoniker": "iERP.Web\\Models\\ResponseModel.cs",
+              "ToolTip": "D:\\GitHub\\repos\\iERP-System\\ierp-online\\iERP.BUSINESS\\iERP.Web\\Models\\ResponseModel.cs",
+              "RelativeToolTip": "iERP.Web\\Models\\ResponseModel.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-08-05T14:25:33.062Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "RequestModel.cs",
+              "DocumentMoniker": "D:\\GitHub\\repos\\iERP-System\\ierp-online\\iERP.BUSINESS\\iERP.Web\\Models\\RequestModel.cs",
+              "RelativeDocumentMoniker": "iERP.Web\\Models\\RequestModel.cs",
+              "ToolTip": "D:\\GitHub\\repos\\iERP-System\\ierp-online\\iERP.BUSINESS\\iERP.Web\\Models\\RequestModel.cs",
+              "RelativeToolTip": "iERP.Web\\Models\\RequestModel.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-08-05T14:25:30.217Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "Global.asax.cs",
+              "DocumentMoniker": "D:\\GitHub\\repos\\iERP-System\\ierp-online\\iERP.BUSINESS\\iERP.Web\\Global.asax.cs",
+              "RelativeDocumentMoniker": "iERP.Web\\Global.asax.cs",
+              "ToolTip": "D:\\GitHub\\repos\\iERP-System\\ierp-online\\iERP.BUSINESS\\iERP.Web\\Global.asax.cs",
+              "RelativeToolTip": "iERP.Web\\Global.asax.cs",
+              "ViewState": "AQIAAA8AAAAAAAAAAAAqwBoAAAAhAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-08-04T03:36:58.178Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "PageRequestModel.cs",
+              "DocumentMoniker": "D:\\GitHub\\repos\\iERP-System\\ierp-online\\iERP.BUSINESS\\iERP.Web\\Models\\PageRequestModel.cs",
+              "RelativeDocumentMoniker": "iERP.Web\\Models\\PageRequestModel.cs",
+              "ToolTip": "D:\\GitHub\\repos\\iERP-System\\ierp-online\\iERP.BUSINESS\\iERP.Web\\Models\\PageRequestModel.cs",
+              "RelativeToolTip": "iERP.Web\\Models\\PageRequestModel.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-08-05T14:25:28.268Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "DeleteRequestModel.cs",
+              "DocumentMoniker": "D:\\GitHub\\repos\\iERP-System\\ierp-online\\iERP.BUSINESS\\iERP.Web\\Models\\DeleteRequestModel.cs",
+              "RelativeDocumentMoniker": "iERP.Web\\Models\\DeleteRequestModel.cs",
+              "ToolTip": "D:\\GitHub\\repos\\iERP-System\\ierp-online\\iERP.BUSINESS\\iERP.Web\\Models\\DeleteRequestModel.cs",
+              "RelativeToolTip": "iERP.Web\\Models\\DeleteRequestModel.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-08-05T14:25:25.434Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "ServerHub.cs",
+              "DocumentMoniker": "D:\\GitHub\\repos\\iERP-System\\ierp-online\\iERP.BUSINESS\\iERP.Web\\Hub\\ServerHub.cs",
+              "RelativeDocumentMoniker": "iERP.Web\\Hub\\ServerHub.cs",
+              "ToolTip": "D:\\GitHub\\repos\\iERP-System\\ierp-online\\iERP.BUSINESS\\iERP.Web\\Hub\\ServerHub.cs",
+              "RelativeToolTip": "iERP.Web\\Hub\\ServerHub.cs",
+              "ViewState": "AQIAACMAAAAAAAAAAAAwwAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-08-05T14:24:41.778Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "Connection.cs",
+              "DocumentMoniker": "D:\\GitHub\\repos\\iERP-System\\ierp-online\\iERP.BUSINESS\\iERP.Web\\Hub\\Connection.cs",
+              "RelativeDocumentMoniker": "iERP.Web\\Hub\\Connection.cs",
+              "ToolTip": "D:\\GitHub\\repos\\iERP-System\\ierp-online\\iERP.BUSINESS\\iERP.Web\\Hub\\Connection.cs",
+              "RelativeToolTip": "iERP.Web\\Hub\\Connection.cs",
+              "ViewState": "AQIAADQAAAAAAAAAAAAcwAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-08-05T14:24:15.247Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "ClientHub.cs",
+              "DocumentMoniker": "D:\\GitHub\\repos\\iERP-System\\ierp-online\\iERP.BUSINESS\\iERP.Web\\Hub\\ClientHub.cs",
+              "RelativeDocumentMoniker": "iERP.Web\\Hub\\ClientHub.cs",
+              "ToolTip": "D:\\GitHub\\repos\\iERP-System\\ierp-online\\iERP.BUSINESS\\iERP.Web\\Hub\\ClientHub.cs",
+              "RelativeToolTip": "iERP.Web\\Hub\\ClientHub.cs",
+              "ViewState": "AQIAABIAAAAAAAAAAAAowAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-08-05T14:23:47.627Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "SystemController.cs",
+              "DocumentMoniker": "D:\\GitHub\\repos\\iERP-System\\ierp-online\\iERP.BUSINESS\\iERP.Web\\Areas\\Core\\Controllers\\SystemController.cs",
+              "RelativeDocumentMoniker": "iERP.Web\\Areas\\Core\\Controllers\\SystemController.cs",
+              "ToolTip": "D:\\GitHub\\repos\\iERP-System\\ierp-online\\iERP.BUSINESS\\iERP.Web\\Areas\\Core\\Controllers\\SystemController.cs",
+              "RelativeToolTip": "iERP.Web\\Areas\\Core\\Controllers\\SystemController.cs",
+              "ViewState": "AQIAAC0AAAAAAAAAAAAowDcAAAAnAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-08-04T03:49:31.758Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "CenterSystemSV.cs",
+              "DocumentMoniker": "D:\\GitHub\\repos\\iERP-System\\ierp-online\\iERP.BUSINESS\\iERP.Services\\SystemCenter\\CenterSystemSV.cs",
+              "RelativeDocumentMoniker": "iERP.Services\\SystemCenter\\CenterSystemSV.cs",
+              "ToolTip": "D:\\GitHub\\repos\\iERP-System\\ierp-online\\iERP.BUSINESS\\iERP.Services\\SystemCenter\\CenterSystemSV.cs",
+              "RelativeToolTip": "iERP.Services\\SystemCenter\\CenterSystemSV.cs",
+              "ViewState": "AQIAAA0AAAAAAAAAAAAiwBIAAAAiAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-08-04T03:48:41.148Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 26,
+              "Title": "AccountingPaymentPlanDA.cs",
+              "DocumentMoniker": "D:\\GitHub\\repos\\iERP-System\\ierp-online\\iERP.BUSINESS\\iERP.DA\\Accounting\\AccountingPaymentPlanDA.cs",
+              "RelativeDocumentMoniker": "iERP.DA\\Accounting\\AccountingPaymentPlanDA.cs",
+              "ToolTip": "D:\\GitHub\\repos\\iERP-System\\ierp-online\\iERP.BUSINESS\\iERP.DA\\Accounting\\AccountingPaymentPlanDA.cs",
+              "RelativeToolTip": "iERP.DA\\Accounting\\AccountingPaymentPlanDA.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-08-04T03:44:20.124Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "AccountingPaymentDA.cs",
+              "DocumentMoniker": "D:\\GitHub\\repos\\iERP-System\\ierp-online\\iERP.BUSINESS\\iERP.DA\\Accounting\\AccountingPaymentDA.cs",
+              "RelativeDocumentMoniker": "iERP.DA\\Accounting\\AccountingPaymentDA.cs",
+              "ToolTip": "D:\\GitHub\\repos\\iERP-System\\ierp-online\\iERP.BUSINESS\\iERP.DA\\Accounting\\AccountingPaymentDA.cs",
+              "RelativeToolTip": "iERP.DA\\Accounting\\AccountingPaymentDA.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-08-04T03:44:17.666Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "BaseFunction.cs",
+              "DocumentMoniker": "D:\\GitHub\\repos\\iERP-System\\ierp-online\\iERP.BUSINESS\\iERP.Core\\System\\BaseFunction.cs",
+              "RelativeDocumentMoniker": "iERP.Core\\System\\BaseFunction.cs",
+              "ToolTip": "D:\\GitHub\\repos\\iERP-System\\ierp-online\\iERP.BUSINESS\\iERP.Core\\System\\BaseFunction.cs",
+              "RelativeToolTip": "iERP.Core\\System\\BaseFunction.cs",
+              "ViewState": "AQIAAAcAAAAAAAAAAAAUwAoAAAAdAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-08-04T03:42:26.156Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "AccountController.cs",
+              "DocumentMoniker": "D:\\GitHub\\repos\\iERP-System\\ierp-online\\iERP.BUSINESS\\iERP.Web\\Controllers\\AccountController.cs",
+              "RelativeDocumentMoniker": "iERP.Web\\Controllers\\AccountController.cs",
+              "ToolTip": "D:\\GitHub\\repos\\iERP-System\\ierp-online\\iERP.BUSINESS\\iERP.Web\\Controllers\\AccountController.cs",
+              "RelativeToolTip": "iERP.Web\\Controllers\\AccountController.cs",
+              "ViewState": "AQIAAIEAAAAAAAAAAAAqwIYAAAAlAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-08-04T03:40:07.988Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 27,
+              "Title": "AccountingDebtTypeDA.cs",
+              "DocumentMoniker": "D:\\GitHub\\repos\\iERP-System\\ierp-online\\iERP.BUSINESS\\iERP.DA\\Accounting\\AccountingDebtTypeDA.cs",
+              "RelativeDocumentMoniker": "iERP.DA\\Accounting\\AccountingDebtTypeDA.cs",
+              "ToolTip": "D:\\GitHub\\repos\\iERP-System\\ierp-online\\iERP.BUSINESS\\iERP.DA\\Accounting\\AccountingDebtTypeDA.cs",
+              "RelativeToolTip": "iERP.DA\\Accounting\\AccountingDebtTypeDA.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-08-04T03:44:13.833Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 28,
+              "Title": "AuditTickResultController.cs",
+              "DocumentMoniker": "D:\\GitHub\\repos\\iERP-System\\ierp-online\\iERP.BUSINESS\\iERP.Web\\Areas\\Util\\Controllers\\AuditEmployeeKPIs\\AuditTickResultController.cs",
+              "RelativeDocumentMoniker": "iERP.Web\\Areas\\Util\\Controllers\\AuditEmployeeKPIs\\AuditTickResultController.cs",
+              "ToolTip": "D:\\GitHub\\repos\\iERP-System\\ierp-online\\iERP.BUSINESS\\iERP.Web\\Areas\\Util\\Controllers\\AuditEmployeeKPIs\\AuditTickResultController.cs",
+              "RelativeToolTip": "iERP.Web\\Areas\\Util\\Controllers\\AuditEmployeeKPIs\\AuditTickResultController.cs",
+              "ViewState": "AQIAAC8AAAAAAAAAAAAgwDoAAAATAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-08-04T03:42:22.172Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 29,
+              "Title": "AuditTickResultController.cs",
+              "DocumentMoniker": "D:\\GitHub\\repos\\iERP-System\\ierp-online\\iERP.BUSINESS\\iERP.Web\\Areas\\Human\\Controllers\\AuditEmployeeKPIs\\AuditTickResultController.cs",
+              "RelativeDocumentMoniker": "iERP.Web\\Areas\\Human\\Controllers\\AuditEmployeeKPIs\\AuditTickResultController.cs",
+              "ToolTip": "D:\\GitHub\\repos\\iERP-System\\ierp-online\\iERP.BUSINESS\\iERP.Web\\Areas\\Human\\Controllers\\AuditEmployeeKPIs\\AuditTickResultController.cs",
+              "RelativeToolTip": "iERP.Web\\Areas\\Human\\Controllers\\AuditEmployeeKPIs\\AuditTickResultController.cs",
+              "ViewState": "AQIAADcAAAAAAAAAAAAgwEIAAAATAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-08-04T03:42:18.462Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 30,
+              "Title": "AuditProgramController.cs",
+              "DocumentMoniker": "D:\\GitHub\\repos\\iERP-System\\ierp-online\\iERP.BUSINESS\\iERP.Web\\Areas\\Quality\\Controllers\\Audit\\AuditProgramController.cs",
+              "RelativeDocumentMoniker": "iERP.Web\\Areas\\Quality\\Controllers\\Audit\\AuditProgramController.cs",
+              "ToolTip": "D:\\GitHub\\repos\\iERP-System\\ierp-online\\iERP.BUSINESS\\iERP.Web\\Areas\\Quality\\Controllers\\Audit\\AuditProgramController.cs",
+              "RelativeToolTip": "iERP.Web\\Areas\\Quality\\Controllers\\Audit\\AuditProgramController.cs",
+              "ViewState": "AQIAANUBAAAAAAAAAAAgwOABAAATAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-08-04T03:42:06.735Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 31,
+              "Title": "AuditPlanController.cs",
+              "DocumentMoniker": "D:\\GitHub\\repos\\iERP-System\\ierp-online\\iERP.BUSINESS\\iERP.Web\\Areas\\Quality\\Controllers\\Audit\\AuditPlanController.cs",
+              "RelativeDocumentMoniker": "iERP.Web\\Areas\\Quality\\Controllers\\Audit\\AuditPlanController.cs",
+              "ToolTip": "D:\\GitHub\\repos\\iERP-System\\ierp-online\\iERP.BUSINESS\\iERP.Web\\Areas\\Quality\\Controllers\\Audit\\AuditPlanController.cs",
+              "RelativeToolTip": "iERP.Web\\Areas\\Quality\\Controllers\\Audit\\AuditPlanController.cs",
+              "ViewState": "AQIAAN0AAAAAAAAAAAAgwOgAAAATAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-08-04T03:41:59.578Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 32,
+              "Title": "AuditManagementController.cs",
+              "DocumentMoniker": "D:\\GitHub\\repos\\iERP-System\\ierp-online\\iERP.BUSINESS\\iERP.Web\\Areas\\Util\\Controllers\\AuditEmployeeKPIs\\AuditPerform\\AuditManagementController.cs",
+              "RelativeDocumentMoniker": "iERP.Web\\Areas\\Util\\Controllers\\AuditEmployeeKPIs\\AuditPerform\\AuditManagementController.cs",
+              "ToolTip": "D:\\GitHub\\repos\\iERP-System\\ierp-online\\iERP.BUSINESS\\iERP.Web\\Areas\\Util\\Controllers\\AuditEmployeeKPIs\\AuditPerform\\AuditManagementController.cs",
+              "RelativeToolTip": "iERP.Web\\Areas\\Util\\Controllers\\AuditEmployeeKPIs\\AuditPerform\\AuditManagementController.cs",
+              "ViewState": "AQIAABEAAAAAAAAAAAAAABkAAAATAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-08-04T03:41:56.688Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 33,
+              "Title": "AuditManagementController.cs",
+              "DocumentMoniker": "D:\\GitHub\\repos\\iERP-System\\ierp-online\\iERP.BUSINESS\\iERP.Web\\Areas\\Human\\Controllers\\AuditEmployeeKPIs\\AuditPerform\\AuditManagementController.cs",
+              "RelativeDocumentMoniker": "iERP.Web\\Areas\\Human\\Controllers\\AuditEmployeeKPIs\\AuditPerform\\AuditManagementController.cs",
+              "ToolTip": "D:\\GitHub\\repos\\iERP-System\\ierp-online\\iERP.BUSINESS\\iERP.Web\\Areas\\Human\\Controllers\\AuditEmployeeKPIs\\AuditPerform\\AuditManagementController.cs",
+              "RelativeToolTip": "iERP.Web\\Areas\\Human\\Controllers\\AuditEmployeeKPIs\\AuditPerform\\AuditManagementController.cs",
+              "ViewState": "AQIAABEAAAAAAAAAAAAAABkAAAATAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-08-04T03:41:52.722Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 34,
+              "Title": "AuditLeaderController.cs",
+              "DocumentMoniker": "D:\\GitHub\\repos\\iERP-System\\ierp-online\\iERP.BUSINESS\\iERP.Web\\Areas\\Util\\Controllers\\AuditEmployeeKPIs\\AuditPerform\\AuditLeaderController.cs",
+              "RelativeDocumentMoniker": "iERP.Web\\Areas\\Util\\Controllers\\AuditEmployeeKPIs\\AuditPerform\\AuditLeaderController.cs",
+              "ToolTip": "D:\\GitHub\\repos\\iERP-System\\ierp-online\\iERP.BUSINESS\\iERP.Web\\Areas\\Util\\Controllers\\AuditEmployeeKPIs\\AuditPerform\\AuditLeaderController.cs",
+              "RelativeToolTip": "iERP.Web\\Areas\\Util\\Controllers\\AuditEmployeeKPIs\\AuditPerform\\AuditLeaderController.cs",
+              "ViewState": "AQIAABAAAAAAAAAAAAAAABgAAAATAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-08-04T03:41:44.889Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 35,
+              "Title": "AuditLeaderController.cs",
+              "DocumentMoniker": "D:\\GitHub\\repos\\iERP-System\\ierp-online\\iERP.BUSINESS\\iERP.Web\\Areas\\Human\\Controllers\\AuditEmployeeKPIs\\AuditPerform\\AuditLeaderController.cs",
+              "RelativeDocumentMoniker": "iERP.Web\\Areas\\Human\\Controllers\\AuditEmployeeKPIs\\AuditPerform\\AuditLeaderController.cs",
+              "ToolTip": "D:\\GitHub\\repos\\iERP-System\\ierp-online\\iERP.BUSINESS\\iERP.Web\\Areas\\Human\\Controllers\\AuditEmployeeKPIs\\AuditPerform\\AuditLeaderController.cs",
+              "RelativeToolTip": "iERP.Web\\Areas\\Human\\Controllers\\AuditEmployeeKPIs\\AuditPerform\\AuditLeaderController.cs",
+              "ViewState": "AQIAABEAAAAAAAAAAAAAABkAAAATAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-08-04T03:41:42.502Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 36,
+              "Title": "AuditKPIStatisticalController.cs",
+              "DocumentMoniker": "D:\\GitHub\\repos\\iERP-System\\ierp-online\\iERP.BUSINESS\\iERP.Web\\Areas\\Human\\Controllers\\AuditEmployeeKPIs\\AuditKPIStatisticalController.cs",
+              "RelativeDocumentMoniker": "iERP.Web\\Areas\\Human\\Controllers\\AuditEmployeeKPIs\\AuditKPIStatisticalController.cs",
+              "ToolTip": "D:\\GitHub\\repos\\iERP-System\\ierp-online\\iERP.BUSINESS\\iERP.Web\\Areas\\Human\\Controllers\\AuditEmployeeKPIs\\AuditKPIStatisticalController.cs",
+              "RelativeToolTip": "iERP.Web\\Areas\\Human\\Controllers\\AuditEmployeeKPIs\\AuditKPIStatisticalController.cs",
+              "ViewState": "AQIAAA8AAAAAAAAAAAAAAA8AAAAPAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-08-04T03:41:41.081Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 37,
+              "Title": "AuditGradationController.cs",
+              "DocumentMoniker": "D:\\GitHub\\repos\\iERP-System\\ierp-online\\iERP.BUSINESS\\iERP.Web\\Areas\\Util\\Controllers\\AuditEmployeeKPIs\\AuditGradationController.cs",
+              "RelativeDocumentMoniker": "iERP.Web\\Areas\\Util\\Controllers\\AuditEmployeeKPIs\\AuditGradationController.cs",
+              "ToolTip": "D:\\GitHub\\repos\\iERP-System\\ierp-online\\iERP.BUSINESS\\iERP.Web\\Areas\\Util\\Controllers\\AuditEmployeeKPIs\\AuditGradationController.cs",
+              "RelativeToolTip": "iERP.Web\\Areas\\Util\\Controllers\\AuditEmployeeKPIs\\AuditGradationController.cs",
+              "ViewState": "AQIAAHYCAAAAAAAAAAAgwIECAAATAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-08-04T03:41:28.397Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 38,
+              "Title": "AuditGradationController.cs",
+              "DocumentMoniker": "D:\\GitHub\\repos\\iERP-System\\ierp-online\\iERP.BUSINESS\\iERP.Web\\Areas\\Human\\Controllers\\AuditEmployeeKPIs\\AuditGradationController.cs",
+              "RelativeDocumentMoniker": "iERP.Web\\Areas\\Human\\Controllers\\AuditEmployeeKPIs\\AuditGradationController.cs",
+              "ToolTip": "D:\\GitHub\\repos\\iERP-System\\ierp-online\\iERP.BUSINESS\\iERP.Web\\Areas\\Human\\Controllers\\AuditEmployeeKPIs\\AuditGradationController.cs",
+              "RelativeToolTip": "iERP.Web\\Areas\\Human\\Controllers\\AuditEmployeeKPIs\\AuditGradationController.cs",
+              "ViewState": "AQIAAHYCAAAAAAAAAAAgwIECAAATAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-08-04T03:41:17.525Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 39,
+              "Title": "AuditEmployeeController.cs",
+              "DocumentMoniker": "D:\\GitHub\\repos\\iERP-System\\ierp-online\\iERP.BUSINESS\\iERP.Web\\Areas\\Util\\Controllers\\AuditEmployeeKPIs\\AuditPerform\\AuditEmployeeController.cs",
+              "RelativeDocumentMoniker": "iERP.Web\\Areas\\Util\\Controllers\\AuditEmployeeKPIs\\AuditPerform\\AuditEmployeeController.cs",
+              "ToolTip": "D:\\GitHub\\repos\\iERP-System\\ierp-online\\iERP.BUSINESS\\iERP.Web\\Areas\\Util\\Controllers\\AuditEmployeeKPIs\\AuditPerform\\AuditEmployeeController.cs",
+              "RelativeToolTip": "iERP.Web\\Areas\\Util\\Controllers\\AuditEmployeeKPIs\\AuditPerform\\AuditEmployeeController.cs",
+              "ViewState": "AQIAABEAAAAAAAAAAAAAABkAAAATAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-08-04T03:41:14.812Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 40,
+              "Title": "AuditEmployeeController.cs",
+              "DocumentMoniker": "D:\\GitHub\\repos\\iERP-System\\ierp-online\\iERP.BUSINESS\\iERP.Web\\Areas\\Human\\Controllers\\AuditEmployeeKPIs\\AuditPerform\\AuditEmployeeController.cs",
+              "RelativeDocumentMoniker": "iERP.Web\\Areas\\Human\\Controllers\\AuditEmployeeKPIs\\AuditPerform\\AuditEmployeeController.cs",
+              "ToolTip": "D:\\GitHub\\repos\\iERP-System\\ierp-online\\iERP.BUSINESS\\iERP.Web\\Areas\\Human\\Controllers\\AuditEmployeeKPIs\\AuditPerform\\AuditEmployeeController.cs",
+              "RelativeToolTip": "iERP.Web\\Areas\\Human\\Controllers\\AuditEmployeeKPIs\\AuditPerform\\AuditEmployeeController.cs",
+              "ViewState": "AQIAABEAAAAAAAAAAAAAABkAAAATAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-08-04T03:41:10.019Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 41,
+              "Title": "AuditCriteriaCategoryKPIController.cs",
+              "DocumentMoniker": "D:\\GitHub\\repos\\iERP-System\\ierp-online\\iERP.BUSINESS\\iERP.Web\\Areas\\Util\\Controllers\\AuditEmployeeKPIs\\AuditCriteriaCategoryKPIController.cs",
+              "RelativeDocumentMoniker": "iERP.Web\\Areas\\Util\\Controllers\\AuditEmployeeKPIs\\AuditCriteriaCategoryKPIController.cs",
+              "ToolTip": "D:\\GitHub\\repos\\iERP-System\\ierp-online\\iERP.BUSINESS\\iERP.Web\\Areas\\Util\\Controllers\\AuditEmployeeKPIs\\AuditCriteriaCategoryKPIController.cs",
+              "RelativeToolTip": "iERP.Web\\Areas\\Util\\Controllers\\AuditEmployeeKPIs\\AuditCriteriaCategoryKPIController.cs",
+              "ViewState": "AQIAAFABAAAAAAAAAAAgwFsBAAATAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-08-04T03:40:58.483Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 42,
+              "Title": "AuditCriteriaCategoryKPIController.cs",
+              "DocumentMoniker": "D:\\GitHub\\repos\\iERP-System\\ierp-online\\iERP.BUSINESS\\iERP.Web\\Areas\\Human\\Controllers\\AuditEmployeeKPIs\\AuditCriteriaCategoryKPIController.cs",
+              "RelativeDocumentMoniker": "iERP.Web\\Areas\\Human\\Controllers\\AuditEmployeeKPIs\\AuditCriteriaCategoryKPIController.cs",
+              "ToolTip": "D:\\GitHub\\repos\\iERP-System\\ierp-online\\iERP.BUSINESS\\iERP.Web\\Areas\\Human\\Controllers\\AuditEmployeeKPIs\\AuditCriteriaCategoryKPIController.cs",
+              "RelativeToolTip": "iERP.Web\\Areas\\Human\\Controllers\\AuditEmployeeKPIs\\AuditCriteriaCategoryKPIController.cs",
+              "ViewState": "AQIAAFMBAAAAAAAAAAAgwF4BAAATAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-08-04T03:40:48.222Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 43,
+              "Title": "AuditController.cs",
+              "DocumentMoniker": "D:\\GitHub\\repos\\iERP-System\\ierp-online\\iERP.BUSINESS\\iERP.Web\\Areas\\Quality\\Controllers\\Audit\\AuditController.cs",
+              "RelativeDocumentMoniker": "iERP.Web\\Areas\\Quality\\Controllers\\Audit\\AuditController.cs",
+              "ToolTip": "D:\\GitHub\\repos\\iERP-System\\ierp-online\\iERP.BUSINESS\\iERP.Web\\Areas\\Quality\\Controllers\\Audit\\AuditController.cs",
+              "RelativeToolTip": "iERP.Web\\Areas\\Quality\\Controllers\\Audit\\AuditController.cs",
+              "ViewState": "AQIAACgAAAAAAAAAAAAAADgAAAATAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-08-04T03:40:33.487Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 44,
+              "Title": "AnswerAuditController.cs",
+              "DocumentMoniker": "D:\\GitHub\\repos\\iERP-System\\ierp-online\\iERP.BUSINESS\\iERP.Web\\Areas\\Util\\Controllers\\AuditEmployee\\AnswerAuditController.cs",
+              "RelativeDocumentMoniker": "iERP.Web\\Areas\\Util\\Controllers\\AuditEmployee\\AnswerAuditController.cs",
+              "ToolTip": "D:\\GitHub\\repos\\iERP-System\\ierp-online\\iERP.BUSINESS\\iERP.Web\\Areas\\Util\\Controllers\\AuditEmployee\\AnswerAuditController.cs",
+              "RelativeToolTip": "iERP.Web\\Areas\\Util\\Controllers\\AuditEmployee\\AnswerAuditController.cs",
+              "ViewState": "AQIAABAAAAAAAAAAAAAAABAAAAAPAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-08-04T03:40:32.457Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 45,
+              "Title": "AnswerAuditController.cs",
+              "DocumentMoniker": "D:\\GitHub\\repos\\iERP-System\\ierp-online\\iERP.BUSINESS\\iERP.Web\\Areas\\Human\\Controllers\\AuditEmployee\\AnswerAuditController.cs",
+              "RelativeDocumentMoniker": "iERP.Web\\Areas\\Human\\Controllers\\AuditEmployee\\AnswerAuditController.cs",
+              "ToolTip": "D:\\GitHub\\repos\\iERP-System\\ierp-online\\iERP.BUSINESS\\iERP.Web\\Areas\\Human\\Controllers\\AuditEmployee\\AnswerAuditController.cs",
+              "RelativeToolTip": "iERP.Web\\Areas\\Human\\Controllers\\AuditEmployee\\AnswerAuditController.cs",
+              "ViewState": "AQIAABAAAAAAAAAAAAAAABAAAAAPAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-08-04T03:40:30.659Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 46,
+              "Title": "AdjustmentController.cs",
+              "DocumentMoniker": "D:\\GitHub\\repos\\iERP-System\\ierp-online\\iERP.BUSINESS\\iERP.Web\\Areas\\Stock\\Controllers\\Addin\\AdjustmentController.cs",
+              "RelativeDocumentMoniker": "iERP.Web\\Areas\\Stock\\Controllers\\Addin\\AdjustmentController.cs",
+              "ToolTip": "D:\\GitHub\\repos\\iERP-System\\ierp-online\\iERP.BUSINESS\\iERP.Web\\Areas\\Stock\\Controllers\\Addin\\AdjustmentController.cs",
+              "RelativeToolTip": "iERP.Web\\Areas\\Stock\\Controllers\\Addin\\AdjustmentController.cs",
+              "ViewState": "AQIAANEAAAAAAAAAAAAgwNwAAAATAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-08-04T03:40:24.922Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 47,
+              "Title": "AddinController.cs",
+              "DocumentMoniker": "D:\\GitHub\\repos\\iERP-System\\ierp-online\\iERP.BUSINESS\\iERP.Web\\Areas\\Stock\\Controllers\\Addin\\AddinController.cs",
+              "RelativeDocumentMoniker": "iERP.Web\\Areas\\Stock\\Controllers\\Addin\\AddinController.cs",
+              "ToolTip": "D:\\GitHub\\repos\\iERP-System\\ierp-online\\iERP.BUSINESS\\iERP.Web\\Areas\\Stock\\Controllers\\Addin\\AddinController.cs",
+              "RelativeToolTip": "iERP.Web\\Areas\\Stock\\Controllers\\Addin\\AddinController.cs",
+              "ViewState": "AQIAAAkAAAAAAAAAAAAAAAkAAAAOAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-08-04T03:40:22.59Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 48,
+              "Title": "AccountingNotifyController.cs",
+              "DocumentMoniker": "D:\\GitHub\\repos\\iERP-System\\ierp-online\\iERP.BUSINESS\\iERP.Web\\Areas\\Accounting\\Controllers\\AccountingNotifyController.cs",
+              "RelativeDocumentMoniker": "iERP.Web\\Areas\\Accounting\\Controllers\\AccountingNotifyController.cs",
+              "ToolTip": "D:\\GitHub\\repos\\iERP-System\\ierp-online\\iERP.BUSINESS\\iERP.Web\\Areas\\Accounting\\Controllers\\AccountingNotifyController.cs",
+              "RelativeToolTip": "iERP.Web\\Areas\\Accounting\\Controllers\\AccountingNotifyController.cs",
+              "ViewState": "AQIAAA0AAAAAAAAAAAAAAA0AAAAPAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-08-04T03:40:20.723Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 49,
+              "Title": "AccountingAreaRegistration.cs",
+              "DocumentMoniker": "D:\\GitHub\\repos\\iERP-System\\ierp-online\\iERP.BUSINESS\\iERP.Web\\Areas\\Accounting\\AccountingAreaRegistration.cs",
+              "RelativeDocumentMoniker": "iERP.Web\\Areas\\Accounting\\AccountingAreaRegistration.cs",
+              "ToolTip": "D:\\GitHub\\repos\\iERP-System\\ierp-online\\iERP.BUSINESS\\iERP.Web\\Areas\\Accounting\\AccountingAreaRegistration.cs",
+              "RelativeToolTip": "iERP.Web\\Areas\\Accounting\\AccountingAreaRegistration.cs",
+              "ViewState": "AQIAAAUAAAAAAAAAAAAAAAUAAAAPAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-08-04T03:40:18.018Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 50,
+              "Title": "AbsentTypeController.cs",
+              "DocumentMoniker": "D:\\GitHub\\repos\\iERP-System\\ierp-online\\iERP.BUSINESS\\iERP.Web\\Areas\\Human\\Controllers\\Absent\\AbsentTypeController.cs",
+              "RelativeDocumentMoniker": "iERP.Web\\Areas\\Human\\Controllers\\Absent\\AbsentTypeController.cs",
+              "ToolTip": "D:\\GitHub\\repos\\iERP-System\\ierp-online\\iERP.BUSINESS\\iERP.Web\\Areas\\Human\\Controllers\\Absent\\AbsentTypeController.cs",
+              "RelativeToolTip": "iERP.Web\\Areas\\Human\\Controllers\\Absent\\AbsentTypeController.cs",
+              "ViewState": "AQIAAAcAAAAAAAAAAAAAABAAAAAPAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-08-04T03:39:58.753Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 51,
+              "Title": "AbsentController.cs",
+              "DocumentMoniker": "D:\\GitHub\\repos\\iERP-System\\ierp-online\\iERP.BUSINESS\\iERP.Web\\Areas\\Human\\Controllers\\Absent\\AbsentController.cs",
+              "RelativeDocumentMoniker": "iERP.Web\\Areas\\Human\\Controllers\\Absent\\AbsentController.cs",
+              "ToolTip": "D:\\GitHub\\repos\\iERP-System\\ierp-online\\iERP.BUSINESS\\iERP.Web\\Areas\\Human\\Controllers\\Absent\\AbsentController.cs",
+              "RelativeToolTip": "iERP.Web\\Areas\\Human\\Controllers\\Absent\\AbsentController.cs",
+              "ViewState": "AQIAAAQAAAAAAAAAAAAAAAoAAAAPAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-08-04T03:39:32.698Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 52,
+              "Title": "BaseAction.cs",
+              "DocumentMoniker": "D:\\GitHub\\repos\\iERP-System\\ierp-online\\iERP.BUSINESS\\iERP.Core\\System\\BaseAction.cs",
+              "RelativeDocumentMoniker": "iERP.Core\\System\\BaseAction.cs",
+              "ToolTip": "D:\\GitHub\\repos\\iERP-System\\ierp-online\\iERP.BUSINESS\\iERP.Core\\System\\BaseAction.cs",
+              "RelativeToolTip": "iERP.Core\\System\\BaseAction.cs",
+              "ViewState": "AQIAACMAAAAAAAAAAAAgwC4AAABBAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-08-04T03:37:49.427Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 53,
+              "Title": "CustomerContractController.cs",
+              "DocumentMoniker": "D:\\GitHub\\repos\\iERP-System\\ierp-online\\iERP.BUSINESS\\iERP.Web\\Areas\\Customer\\Controllers\\CustomerContractController.cs",
+              "RelativeDocumentMoniker": "iERP.Web\\Areas\\Customer\\Controllers\\CustomerContractController.cs",
+              "ToolTip": "D:\\GitHub\\repos\\iERP-System\\ierp-online\\iERP.BUSINESS\\iERP.Web\\Areas\\Customer\\Controllers\\CustomerContractController.cs",
+              "RelativeToolTip": "iERP.Web\\Areas\\Customer\\Controllers\\CustomerContractController.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAkAAAASAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-08-04T03:37:23.327Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 54,
+              "Title": "AuditController.cs",
+              "DocumentMoniker": "D:\\GitHub\\repos\\iERP-System\\ierp-online\\iERP.BUSINESS\\iERP.Web\\Areas\\Audit\\Controllers\\AuditController.cs",
+              "RelativeDocumentMoniker": "iERP.Web\\Areas\\Audit\\Controllers\\AuditController.cs",
+              "ToolTip": "D:\\GitHub\\repos\\iERP-System\\ierp-online\\iERP.BUSINESS\\iERP.Web\\Areas\\Audit\\Controllers\\AuditController.cs",
+              "RelativeToolTip": "iERP.Web\\Areas\\Audit\\Controllers\\AuditController.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-08-04T03:37:11.711Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 55,
+              "Title": "LoadHeaderSystem.cshtml",
+              "DocumentMoniker": "D:\\GitHub\\repos\\iERP-System\\ierp-online\\iERP.BUSINESS\\iERP.Web\\Views\\Home\\LoadHeaderSystem.cshtml",
+              "RelativeDocumentMoniker": "iERP.Web\\Views\\Home\\LoadHeaderSystem.cshtml",
+              "ToolTip": "D:\\GitHub\\repos\\iERP-System\\ierp-online\\iERP.BUSINESS\\iERP.Web\\Views\\Home\\LoadHeaderSystem.cshtml",
+              "RelativeToolTip": "iERP.Web\\Views\\Home\\LoadHeaderSystem.cshtml",
+              "ViewState": "AQIAABUAAAAAAAAAAAAAADkAAAATAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2024-08-04T03:35:07.708Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 56,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "D:\\GitHub\\repos\\iERP-System\\ierp-online\\iERP.BUSINESS\\iERP.Web\\Views\\Home\\Index.cshtml",
+              "RelativeDocumentMoniker": "iERP.Web\\Views\\Home\\Index.cshtml",
+              "ToolTip": "D:\\GitHub\\repos\\iERP-System\\ierp-online\\iERP.BUSINESS\\iERP.Web\\Views\\Home\\Index.cshtml",
+              "RelativeToolTip": "iERP.Web\\Views\\Home\\Index.cshtml",
+              "ViewState": "AQIAAHgAAAAAAAAAAIBZwIgAAAAYAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2024-08-04T03:35:08.655Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 57,
+              "Title": "_Layout.cshtml",
+              "DocumentMoniker": "D:\\GitHub\\repos\\iERP-System\\ierp-online\\iERP.BUSINESS\\iERP.Web\\Views\\Shared\\_Layout.cshtml",
+              "RelativeDocumentMoniker": "iERP.Web\\Views\\Shared\\_Layout.cshtml",
+              "ToolTip": "D:\\GitHub\\repos\\iERP-System\\ierp-online\\iERP.BUSINESS\\iERP.Web\\Views\\Shared\\_Layout.cshtml",
+              "RelativeToolTip": "iERP.Web\\Views\\Shared\\_Layout.cshtml",
+              "ViewState": "AQIAAAQAAAAAAAAAAMBtwAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2024-08-04T03:35:08.66Z"
+            }
+          ]
+        },
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": -1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{e506b91c-c606-466a-90a9-123d1d1e12b3}"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,405 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\GitHub\\repos\\iERP-System\\ierp-online\\iERP.CORE\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{9881B446-FF21-4778-AD8E-91A91D52F22F}|iERP.Web\\iERP.Web.csproj|d:\\github\\repos\\ierp-system\\ierp-online\\ierp.core\\ierp.web\\areas\\systemmanagement\\controllers\\system\\functionmanagercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9881B446-FF21-4778-AD8E-91A91D52F22F}|iERP.Web\\iERP.Web.csproj|solutionrelative:ierp.web\\areas\\systemmanagement\\controllers\\system\\functionmanagercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9881B446-FF21-4778-AD8E-91A91D52F22F}|iERP.Web\\iERP.Web.csproj|d:\\github\\repos\\ierp-system\\ierp-online\\ierp.core\\ierp.web\\areas\\systemmanagement\\controllers\\system\\actionmanagercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9881B446-FF21-4778-AD8E-91A91D52F22F}|iERP.Web\\iERP.Web.csproj|solutionrelative:ierp.web\\areas\\systemmanagement\\controllers\\system\\actionmanagercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{537A9E29-57E5-4562-84CE-E4555DAED600}|iERP.Items\\iERP.Items.csproj|d:\\github\\repos\\ierp-system\\ierp-online\\ierp.core\\ierp.items\\systemitems\\basesystemitems.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{537A9E29-57E5-4562-84CE-E4555DAED600}|iERP.Items\\iERP.Items.csproj|solutionrelative:ierp.items\\systemitems\\basesystemitems.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9881B446-FF21-4778-AD8E-91A91D52F22F}|iERP.Web\\iERP.Web.csproj|d:\\github\\repos\\ierp-system\\ierp-online\\ierp.core\\ierp.web\\global.asax.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9881B446-FF21-4778-AD8E-91A91D52F22F}|iERP.Web\\iERP.Web.csproj|solutionrelative:ierp.web\\global.asax.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9881B446-FF21-4778-AD8E-91A91D52F22F}|iERP.Web\\iERP.Web.csproj|d:\\github\\repos\\ierp-system\\ierp-online\\ierp.core\\ierp.web\\app_start\\webapiconfig.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9881B446-FF21-4778-AD8E-91A91D52F22F}|iERP.Web\\iERP.Web.csproj|solutionrelative:ierp.web\\app_start\\webapiconfig.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9881B446-FF21-4778-AD8E-91A91D52F22F}|iERP.Web\\iERP.Web.csproj|d:\\github\\repos\\ierp-system\\ierp-online\\ierp.core\\ierp.web\\app_start\\systemconfig.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9881B446-FF21-4778-AD8E-91A91D52F22F}|iERP.Web\\iERP.Web.csproj|solutionrelative:ierp.web\\app_start\\systemconfig.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9881B446-FF21-4778-AD8E-91A91D52F22F}|iERP.Web\\iERP.Web.csproj|d:\\github\\repos\\ierp-system\\ierp-online\\ierp.core\\ierp.web\\app_start\\routeconfig.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9881B446-FF21-4778-AD8E-91A91D52F22F}|iERP.Web\\iERP.Web.csproj|solutionrelative:ierp.web\\app_start\\routeconfig.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9881B446-FF21-4778-AD8E-91A91D52F22F}|iERP.Web\\iERP.Web.csproj|d:\\github\\repos\\ierp-system\\ierp-online\\ierp.core\\ierp.web\\app_start\\filterconfig.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9881B446-FF21-4778-AD8E-91A91D52F22F}|iERP.Web\\iERP.Web.csproj|solutionrelative:ierp.web\\app_start\\filterconfig.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9881B446-FF21-4778-AD8E-91A91D52F22F}|iERP.Web\\iERP.Web.csproj|d:\\github\\repos\\ierp-system\\ierp-online\\ierp.core\\ierp.web\\app_start\\extnetconfig.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9881B446-FF21-4778-AD8E-91A91D52F22F}|iERP.Web\\iERP.Web.csproj|solutionrelative:ierp.web\\app_start\\extnetconfig.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9881B446-FF21-4778-AD8E-91A91D52F22F}|iERP.Web\\iERP.Web.csproj|d:\\github\\repos\\ierp-system\\ierp-online\\ierp.core\\ierp.web\\app_start\\bundleconfig.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9881B446-FF21-4778-AD8E-91A91D52F22F}|iERP.Web\\iERP.Web.csproj|solutionrelative:ierp.web\\app_start\\bundleconfig.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9881B446-FF21-4778-AD8E-91A91D52F22F}|iERP.Web\\iERP.Web.csproj|d:\\github\\repos\\ierp-system\\ierp-online\\ierp.core\\ierp.web\\app_start\\authconfig.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9881B446-FF21-4778-AD8E-91A91D52F22F}|iERP.Web\\iERP.Web.csproj|solutionrelative:ierp.web\\app_start\\authconfig.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{49930578-6241-4CE6-A53C-A435CB484CB7}|iERP.Base\\iERP.Base.csproj|d:\\github\\repos\\ierp-system\\ierp-online\\ierp.core\\ierp.base\\ierpcoremodel.edmx||{C99AEA30-8E36-4515-B76F-496F5A48A6AA}|",
+      "RelativeMoniker": "D:0:0:{49930578-6241-4CE6-A53C-A435CB484CB7}|iERP.Base\\iERP.Base.csproj|solutionrelative:ierp.base\\ierpcoremodel.edmx||{C99AEA30-8E36-4515-B76F-496F5A48A6AA}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|D:\\sources\\Repos\\iDAS-System\\iso-online\\iDAS.CORE\\iDAS.Web\\Global.asax.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|D:\\GitHub\\repos\\iERP-System\\ierp-online\\iERP.CORE\\packages\\Ext.NET.MVC.5.3.0\\readme.txt||{8B382828-6202-11D1-8870-0000F87579D2}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:packages\\Ext.NET.MVC.5.3.0\\readme.txt||{8B382828-6202-11D1-8870-0000F87579D2}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|D:\\sources\\Repos\\iDAS-System\\iso-online\\iDAS.CORE\\iDAS.Base\\App.Config||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|D:\\sources\\Repos\\iDAS-System\\iso-online\\iDAS.CORE\\iDAS.Web\\Web.config||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|D:\\sources\\Repos\\iDAS-System\\iso-online\\iDAS.CORE\\iDAS.Web\\Controllers\\AccountController.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|D:\\sources\\Repos\\iDAS-System\\iso-online\\iDAS.CORE\\iDAS.Web\\App_Start\\SystemConfig.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|D:\\sources\\Repos\\iDAS-System\\iso-online\\iDAS.CORE\\iDAS.Web\\Areas\\SystemManagement\\Controllers\\System\\ActionManagerController.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|D:\\sources\\Repos\\iDAS-System\\iso-online\\iDAS.CORE\\iDAS.Web\\Areas\\SystemManagement\\Controllers\\Customer\\CustomerManagerController.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|D:\\sources\\Repos\\iDAS-System\\iso-online\\iDAS.CORE\\iDAS.Web\\App_Start\\ExtNetConfig.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|D:\\sources\\Repos\\iDAS-System\\iso-online\\iDAS.CORE\\iDAS.Web\\App_Start\\BundleConfig.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|D:\\sources\\Repos\\iDAS-System\\iso-online\\iDAS.CORE\\iDAS.Base\\PushModelContext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 4,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{d78612c7-9962-4b83-95d9-268046dad23a}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{34e76e81-ee4a-11d0-ae2e-00a0c90fffc3}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:128:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{0ad07096-bba9-4900-a651-0598d26f6d24}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "FunctionManagerController.cs",
+              "DocumentMoniker": "D:\\GitHub\\repos\\iERP-System\\ierp-online\\iERP.CORE\\iERP.Web\\Areas\\SystemManagement\\Controllers\\System\\FunctionManagerController.cs",
+              "RelativeDocumentMoniker": "iERP.Web\\Areas\\SystemManagement\\Controllers\\System\\FunctionManagerController.cs",
+              "ToolTip": "D:\\GitHub\\repos\\iERP-System\\ierp-online\\iERP.CORE\\iERP.Web\\Areas\\SystemManagement\\Controllers\\System\\FunctionManagerController.cs",
+              "RelativeToolTip": "iERP.Web\\Areas\\SystemManagement\\Controllers\\System\\FunctionManagerController.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-08-04T03:34:30.044Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "BaseSystemItems.cs",
+              "DocumentMoniker": "D:\\GitHub\\repos\\iERP-System\\ierp-online\\iERP.CORE\\iERP.Items\\SystemItems\\BaseSystemItems.cs",
+              "RelativeDocumentMoniker": "iERP.Items\\SystemItems\\BaseSystemItems.cs",
+              "ToolTip": "D:\\GitHub\\repos\\iERP-System\\ierp-online\\iERP.CORE\\iERP.Items\\SystemItems\\BaseSystemItems.cs",
+              "RelativeToolTip": "iERP.Items\\SystemItems\\BaseSystemItems.cs",
+              "ViewState": "AQIAABMAAAAAAAAAAAAcwAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-08-04T03:32:20.753Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "ActionManagerController.cs",
+              "DocumentMoniker": "D:\\GitHub\\repos\\iERP-System\\ierp-online\\iERP.CORE\\iERP.Web\\Areas\\SystemManagement\\Controllers\\System\\ActionManagerController.cs",
+              "RelativeDocumentMoniker": "iERP.Web\\Areas\\SystemManagement\\Controllers\\System\\ActionManagerController.cs",
+              "ToolTip": "D:\\GitHub\\repos\\iERP-System\\ierp-online\\iERP.CORE\\iERP.Web\\Areas\\SystemManagement\\Controllers\\System\\ActionManagerController.cs",
+              "RelativeToolTip": "iERP.Web\\Areas\\SystemManagement\\Controllers\\System\\ActionManagerController.cs",
+              "ViewState": "AQIAAAkAAAAAAAAAAAAAAAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-08-04T03:31:43.903Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Global.asax.cs",
+              "DocumentMoniker": "D:\\GitHub\\repos\\iERP-System\\ierp-online\\iERP.CORE\\iERP.Web\\Global.asax.cs",
+              "RelativeDocumentMoniker": "iERP.Web\\Global.asax.cs",
+              "ToolTip": "D:\\GitHub\\repos\\iERP-System\\ierp-online\\iERP.CORE\\iERP.Web\\Global.asax.cs",
+              "RelativeToolTip": "iERP.Web\\Global.asax.cs",
+              "ViewState": "AQIAABIAAAAAAAAAAAAAAAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-08-04T03:29:47.541Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "WebApiConfig.cs",
+              "DocumentMoniker": "D:\\GitHub\\repos\\iERP-System\\ierp-online\\iERP.CORE\\iERP.Web\\App_Start\\WebApiConfig.cs",
+              "RelativeDocumentMoniker": "iERP.Web\\App_Start\\WebApiConfig.cs",
+              "ToolTip": "D:\\GitHub\\repos\\iERP-System\\ierp-online\\iERP.CORE\\iERP.Web\\App_Start\\WebApiConfig.cs",
+              "RelativeToolTip": "iERP.Web\\App_Start\\WebApiConfig.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-08-04T03:29:29.673Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "SystemConfig.cs",
+              "DocumentMoniker": "D:\\GitHub\\repos\\iERP-System\\ierp-online\\iERP.CORE\\iERP.Web\\App_Start\\SystemConfig.cs",
+              "RelativeDocumentMoniker": "iERP.Web\\App_Start\\SystemConfig.cs",
+              "ToolTip": "D:\\GitHub\\repos\\iERP-System\\ierp-online\\iERP.CORE\\iERP.Web\\App_Start\\SystemConfig.cs",
+              "RelativeToolTip": "iERP.Web\\App_Start\\SystemConfig.cs",
+              "ViewState": "AQIAADcAAAAAAAAAAAAcwAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-08-04T03:29:17.431Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "RouteConfig.cs",
+              "DocumentMoniker": "D:\\GitHub\\repos\\iERP-System\\ierp-online\\iERP.CORE\\iERP.Web\\App_Start\\RouteConfig.cs",
+              "RelativeDocumentMoniker": "iERP.Web\\App_Start\\RouteConfig.cs",
+              "ToolTip": "D:\\GitHub\\repos\\iERP-System\\ierp-online\\iERP.CORE\\iERP.Web\\App_Start\\RouteConfig.cs",
+              "RelativeToolTip": "iERP.Web\\App_Start\\RouteConfig.cs",
+              "ViewState": "AQIAAAkAAAAAAAAAAAAAAAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-08-04T03:29:13.536Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "FilterConfig.cs",
+              "DocumentMoniker": "D:\\GitHub\\repos\\iERP-System\\ierp-online\\iERP.CORE\\iERP.Web\\App_Start\\FilterConfig.cs",
+              "RelativeDocumentMoniker": "iERP.Web\\App_Start\\FilterConfig.cs",
+              "ToolTip": "D:\\GitHub\\repos\\iERP-System\\ierp-online\\iERP.CORE\\iERP.Web\\App_Start\\FilterConfig.cs",
+              "RelativeToolTip": "iERP.Web\\App_Start\\FilterConfig.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-08-04T03:29:11.517Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "ExtNetConfig.cs",
+              "DocumentMoniker": "D:\\GitHub\\repos\\iERP-System\\ierp-online\\iERP.CORE\\iERP.Web\\App_Start\\ExtNetConfig.cs",
+              "RelativeDocumentMoniker": "iERP.Web\\App_Start\\ExtNetConfig.cs",
+              "ToolTip": "D:\\GitHub\\repos\\iERP-System\\ierp-online\\iERP.CORE\\iERP.Web\\App_Start\\ExtNetConfig.cs",
+              "RelativeToolTip": "iERP.Web\\App_Start\\ExtNetConfig.cs",
+              "ViewState": "AQIAACcAAAAAAAAAAAAowAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-08-04T03:29:04.202Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "BundleConfig.cs",
+              "DocumentMoniker": "D:\\GitHub\\repos\\iERP-System\\ierp-online\\iERP.CORE\\iERP.Web\\App_Start\\BundleConfig.cs",
+              "RelativeDocumentMoniker": "iERP.Web\\App_Start\\BundleConfig.cs",
+              "ToolTip": "D:\\GitHub\\repos\\iERP-System\\ierp-online\\iERP.CORE\\iERP.Web\\App_Start\\BundleConfig.cs",
+              "RelativeToolTip": "iERP.Web\\App_Start\\BundleConfig.cs",
+              "ViewState": "AQIAACQAAAAAAAAAAAAAAAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-08-04T03:29:01.382Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "AuthConfig.cs",
+              "DocumentMoniker": "D:\\GitHub\\repos\\iERP-System\\ierp-online\\iERP.CORE\\iERP.Web\\App_Start\\AuthConfig.cs",
+              "RelativeDocumentMoniker": "iERP.Web\\App_Start\\AuthConfig.cs",
+              "ToolTip": "D:\\GitHub\\repos\\iERP-System\\ierp-online\\iERP.CORE\\iERP.Web\\App_Start\\AuthConfig.cs",
+              "RelativeToolTip": "iERP.Web\\App_Start\\AuthConfig.cs",
+              "ViewState": "AQIAAAwAAAAAAAAAAAAAAAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-08-04T03:28:57.254Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "iERPCoreModel.edmx [Diagram1]",
+              "DocumentMoniker": "D:\\GitHub\\repos\\iERP-System\\ierp-online\\iERP.CORE\\iERP.Base\\iERPCoreModel.edmx",
+              "RelativeDocumentMoniker": "iERP.Base\\iERPCoreModel.edmx",
+              "ToolTip": "D:\\GitHub\\repos\\iERP-System\\ierp-online\\iERP.CORE\\iERP.Base\\iERPCoreModel.edmx [Diagram1]",
+              "RelativeToolTip": "iERP.Base\\iERPCoreModel.edmx [Diagram1]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001116|",
+              "WhenOpened": "2024-08-04T03:27:51.478Z",
+              "EditorCaption": " [Diagram1]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "Global.asax.cs",
+              "DocumentMoniker": "D:\\sources\\Repos\\iDAS-System\\iso-online\\iDAS.CORE\\iDAS.Web\\Global.asax.cs",
+              "RelativeDocumentMoniker": "..\\..\\..\\..\\..\\sources\\Repos\\iDAS-System\\iso-online\\iDAS.CORE\\iDAS.Web\\Global.asax.cs",
+              "ToolTip": "D:\\sources\\Repos\\iDAS-System\\iso-online\\iDAS.CORE\\iDAS.Web\\Global.asax.cs",
+              "RelativeToolTip": "..\\..\\..\\..\\..\\sources\\Repos\\iDAS-System\\iso-online\\iDAS.CORE\\iDAS.Web\\Global.asax.cs",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-08-04T03:22:54.207Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "App.Config",
+              "DocumentMoniker": "D:\\sources\\Repos\\iDAS-System\\iso-online\\iDAS.CORE\\iDAS.Base\\App.Config",
+              "RelativeDocumentMoniker": "..\\..\\..\\..\\..\\sources\\Repos\\iDAS-System\\iso-online\\iDAS.CORE\\iDAS.Base\\App.Config",
+              "ToolTip": "D:\\sources\\Repos\\iDAS-System\\iso-online\\iDAS.CORE\\iDAS.Base\\App.Config",
+              "RelativeToolTip": "..\\..\\..\\..\\..\\sources\\Repos\\iDAS-System\\iso-online\\iDAS.CORE\\iDAS.Base\\App.Config",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000601|",
+              "WhenOpened": "2024-08-04T03:22:54.537Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "Web.config",
+              "DocumentMoniker": "D:\\sources\\Repos\\iDAS-System\\iso-online\\iDAS.CORE\\iDAS.Web\\Web.config",
+              "RelativeDocumentMoniker": "..\\..\\..\\..\\..\\sources\\Repos\\iDAS-System\\iso-online\\iDAS.CORE\\iDAS.Web\\Web.config",
+              "ToolTip": "D:\\sources\\Repos\\iDAS-System\\iso-online\\iDAS.CORE\\iDAS.Web\\Web.config",
+              "RelativeToolTip": "..\\..\\..\\..\\..\\sources\\Repos\\iDAS-System\\iso-online\\iDAS.CORE\\iDAS.Web\\Web.config",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000601|",
+              "WhenOpened": "2024-08-04T03:22:54.547Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "AccountController.cs",
+              "DocumentMoniker": "D:\\sources\\Repos\\iDAS-System\\iso-online\\iDAS.CORE\\iDAS.Web\\Controllers\\AccountController.cs",
+              "RelativeDocumentMoniker": "..\\..\\..\\..\\..\\sources\\Repos\\iDAS-System\\iso-online\\iDAS.CORE\\iDAS.Web\\Controllers\\AccountController.cs",
+              "ToolTip": "D:\\sources\\Repos\\iDAS-System\\iso-online\\iDAS.CORE\\iDAS.Web\\Controllers\\AccountController.cs",
+              "RelativeToolTip": "..\\..\\..\\..\\..\\sources\\Repos\\iDAS-System\\iso-online\\iDAS.CORE\\iDAS.Web\\Controllers\\AccountController.cs",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-08-04T03:22:54.566Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "SystemConfig.cs",
+              "DocumentMoniker": "D:\\sources\\Repos\\iDAS-System\\iso-online\\iDAS.CORE\\iDAS.Web\\App_Start\\SystemConfig.cs",
+              "RelativeDocumentMoniker": "..\\..\\..\\..\\..\\sources\\Repos\\iDAS-System\\iso-online\\iDAS.CORE\\iDAS.Web\\App_Start\\SystemConfig.cs",
+              "ToolTip": "D:\\sources\\Repos\\iDAS-System\\iso-online\\iDAS.CORE\\iDAS.Web\\App_Start\\SystemConfig.cs",
+              "RelativeToolTip": "..\\..\\..\\..\\..\\sources\\Repos\\iDAS-System\\iso-online\\iDAS.CORE\\iDAS.Web\\App_Start\\SystemConfig.cs",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-08-04T03:22:54.574Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "ActionManagerController.cs",
+              "DocumentMoniker": "D:\\sources\\Repos\\iDAS-System\\iso-online\\iDAS.CORE\\iDAS.Web\\Areas\\SystemManagement\\Controllers\\System\\ActionManagerController.cs",
+              "RelativeDocumentMoniker": "..\\..\\..\\..\\..\\sources\\Repos\\iDAS-System\\iso-online\\iDAS.CORE\\iDAS.Web\\Areas\\SystemManagement\\Controllers\\System\\ActionManagerController.cs",
+              "ToolTip": "D:\\sources\\Repos\\iDAS-System\\iso-online\\iDAS.CORE\\iDAS.Web\\Areas\\SystemManagement\\Controllers\\System\\ActionManagerController.cs",
+              "RelativeToolTip": "..\\..\\..\\..\\..\\sources\\Repos\\iDAS-System\\iso-online\\iDAS.CORE\\iDAS.Web\\Areas\\SystemManagement\\Controllers\\System\\ActionManagerController.cs",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-08-04T03:22:54.584Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "readme.txt",
+              "DocumentMoniker": "D:\\GitHub\\repos\\iERP-System\\ierp-online\\iERP.CORE\\packages\\Ext.NET.MVC.5.3.0\\readme.txt",
+              "RelativeDocumentMoniker": "packages\\Ext.NET.MVC.5.3.0\\readme.txt",
+              "ToolTip": "D:\\GitHub\\repos\\iERP-System\\ierp-online\\iERP.CORE\\packages\\Ext.NET.MVC.5.3.0\\readme.txt",
+              "RelativeToolTip": "packages\\Ext.NET.MVC.5.3.0\\readme.txt",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003109|",
+              "WhenOpened": "2024-08-04T03:22:54.592Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "CustomerManagerController.cs",
+              "DocumentMoniker": "D:\\sources\\Repos\\iDAS-System\\iso-online\\iDAS.CORE\\iDAS.Web\\Areas\\SystemManagement\\Controllers\\Customer\\CustomerManagerController.cs",
+              "RelativeDocumentMoniker": "..\\..\\..\\..\\..\\sources\\Repos\\iDAS-System\\iso-online\\iDAS.CORE\\iDAS.Web\\Areas\\SystemManagement\\Controllers\\Customer\\CustomerManagerController.cs",
+              "ToolTip": "D:\\sources\\Repos\\iDAS-System\\iso-online\\iDAS.CORE\\iDAS.Web\\Areas\\SystemManagement\\Controllers\\Customer\\CustomerManagerController.cs",
+              "RelativeToolTip": "..\\..\\..\\..\\..\\sources\\Repos\\iDAS-System\\iso-online\\iDAS.CORE\\iDAS.Web\\Areas\\SystemManagement\\Controllers\\Customer\\CustomerManagerController.cs",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-08-04T03:22:54.6Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "ExtNetConfig.cs",
+              "DocumentMoniker": "D:\\sources\\Repos\\iDAS-System\\iso-online\\iDAS.CORE\\iDAS.Web\\App_Start\\ExtNetConfig.cs",
+              "RelativeDocumentMoniker": "..\\..\\..\\..\\..\\sources\\Repos\\iDAS-System\\iso-online\\iDAS.CORE\\iDAS.Web\\App_Start\\ExtNetConfig.cs",
+              "ToolTip": "D:\\sources\\Repos\\iDAS-System\\iso-online\\iDAS.CORE\\iDAS.Web\\App_Start\\ExtNetConfig.cs",
+              "RelativeToolTip": "..\\..\\..\\..\\..\\sources\\Repos\\iDAS-System\\iso-online\\iDAS.CORE\\iDAS.Web\\App_Start\\ExtNetConfig.cs",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-08-04T03:22:54.608Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "BundleConfig.cs",
+              "DocumentMoniker": "D:\\sources\\Repos\\iDAS-System\\iso-online\\iDAS.CORE\\iDAS.Web\\App_Start\\BundleConfig.cs",
+              "RelativeDocumentMoniker": "..\\..\\..\\..\\..\\sources\\Repos\\iDAS-System\\iso-online\\iDAS.CORE\\iDAS.Web\\App_Start\\BundleConfig.cs",
+              "ToolTip": "D:\\sources\\Repos\\iDAS-System\\iso-online\\iDAS.CORE\\iDAS.Web\\App_Start\\BundleConfig.cs",
+              "RelativeToolTip": "..\\..\\..\\..\\..\\sources\\Repos\\iDAS-System\\iso-online\\iDAS.CORE\\iDAS.Web\\App_Start\\BundleConfig.cs",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-08-04T03:22:54.617Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "PushModelContext.cs",
+              "DocumentMoniker": "D:\\sources\\Repos\\iDAS-System\\iso-online\\iDAS.CORE\\iDAS.Base\\PushModelContext.cs",
+              "RelativeDocumentMoniker": "..\\..\\..\\..\\..\\sources\\Repos\\iDAS-System\\iso-online\\iDAS.CORE\\iDAS.Base\\PushModelContext.cs",
+              "ToolTip": "D:\\sources\\Repos\\iDAS-System\\iso-online\\iDAS.CORE\\iDAS.Base\\PushModelContext.cs",
+              "RelativeToolTip": "..\\..\\..\\..\\..\\sources\\Repos\\iDAS-System\\iso-online\\iDAS.CORE\\iDAS.Base\\PushModelContext.cs",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-08-04T03:22:54.626Z"
+            }
+          ]
+        },
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": -1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{e506b91c-c606-466a-90a9-123d1d1e12b3}"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -20,3 +20,14 @@ D:\sources\Repos\iERP-System\ierp-online\iERP.BUSINESS\iERP.Resources\obj\Releas
 D:\sources\Repos\iERP-System\ierp-online\iERP.BUSINESS\iERP.Resources\obj\Release\vi\iERP.Resources.resources.dll
 D:\sources\Repos\iERP-System\ierp-online\iERP.BUSINESS\iERP.Resources\obj\Release\iERP.Resources.dll
 D:\sources\Repos\iERP-System\ierp-online\iERP.BUSINESS\iERP.Resources\obj\Release\iERP.Resources.pdb
+D:\GitHub\repos\iERP-System\ierp-online\iERP.BUSINESS\iERP.Resources\bin\Release\iERP.Resources.dll
+D:\GitHub\repos\iERP-System\ierp-online\iERP.BUSINESS\iERP.Resources\bin\Release\iERP.Resources.pdb
+D:\GitHub\repos\iERP-System\ierp-online\iERP.BUSINESS\iERP.Resources\bin\Release\vi\iERP.Resources.resources.dll
+D:\GitHub\repos\iERP-System\ierp-online\iERP.BUSINESS\iERP.Resources\obj\Release\iERP.Resources.csproj.AssemblyReference.cache
+D:\GitHub\repos\iERP-System\ierp-online\iERP.BUSINESS\iERP.Resources\obj\Release\iERP.Resources.Resource.resources
+D:\GitHub\repos\iERP-System\ierp-online\iERP.BUSINESS\iERP.Resources\obj\Release\iERP.Resources.Resource.vi.resources
+D:\GitHub\repos\iERP-System\ierp-online\iERP.BUSINESS\iERP.Resources\obj\Release\iERP.Resources.csproj.GenerateResource.cache
+D:\GitHub\repos\iERP-System\ierp-online\iERP.BUSINESS\iERP.Resources\obj\Release\iERP.Resources.csproj.CoreCompileInputs.cache
+D:\GitHub\repos\iERP-System\ierp-online\iERP.BUSINESS\iERP.Resources\obj\Release\vi\iERP.Resources.resources.dll
+D:\GitHub\repos\iERP-System\ierp-online\iERP.BUSINESS\iERP.Resources\obj\Release\iERP.Resources.dll
+D:\GitHub\repos\iERP-System\ierp-online\iERP.BUSINESS\iERP.Resources\obj\Release\iERP.Resources.pdb
