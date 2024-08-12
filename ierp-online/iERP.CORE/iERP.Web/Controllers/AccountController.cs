@@ -28,10 +28,10 @@ namespace iERP.Web.Controllers
 
             Database database = new Database()
             {
-                DataSource = "localhost",
-                DataName = "iERP",
+                DataSource = "172.25.128.110\\MSSQLSERVER2022",
+                DataName = "iERP_CORE",
                 UserId = "sa",
-                Password = "sa@123",
+                Password = "saValqua@VN",
             };
             BaseDatabase.DatabaseCenter = database;
 

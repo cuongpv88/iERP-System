@@ -59,10 +59,10 @@ namespace iERP.Web
             BaseConfig.Initialize(Config);
             BaseDatabase.DatabaseCenter = new Database()
             {
-                DataSource = "localhost",
-                DataName = "iERP",
+                DataSource = "172.25.128.110\\MSSQLSERVER2022",
+                DataName = "iERP_CORE",
                 UserId = "sa",
-                Password = "sa@123",
+                Password = "Valqua@VN",
             };
         }
     }

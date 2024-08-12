@@ -1,7 +1,7 @@
 ﻿
 Microsoft Visual Studio Solution File, Format Version 12.00
-# Visual Studio 2013
-VisualStudioVersion = 12.0.21005.1
+# Visual Studio Version 17
+VisualStudioVersion = 17.10.35122.118
 MinimumVisualStudioVersion = 10.0.40219.1
 Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "iERP.Base", "iERP.Base\iERP.Base.csproj", "{49930578-6241-4CE6-A53C-A435CB484CB7}"
 EndProject
@@ -19,37 +19,9 @@ Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "iERP.Web", "iERP.Web\iERP.W
 EndProject
 Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "iERP.Utilities", "iERP.Utilities\iERP.Utilities.csproj", "{990A6543-DBF0-4A36-B40D-86AC6106946E}"
 EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "iERP.FineUI", "iERP.FineUI\iERP.FineUI.csproj", "{2BBAF6D3-E2A1-4484-9CA0-009DC8A2405D}"
+EndProject
 Global
-	GlobalSection(TeamFoundationVersionControl) = preSolution
-		SccNumberOfProjects = 9
-		SccEnterpriseProvider = {4CA58AB2-18FA-4F8D-95D4-32DDF27D184C}
-		SccTeamFoundationServer = http://192.168.1.111:8080/tfs/idas_collection
-		SccProjectUniqueName0 = iERP.Base\\iERP.Base.csproj
-		SccProjectName0 = iERP.Base
-		SccLocalPath0 = iERP.Base
-		SccProjectUniqueName1 = iERP.Core\\iERP.Core.csproj
-		SccProjectName1 = iERP.Core
-		SccLocalPath1 = iERP.Core
-		SccProjectUniqueName2 = iERP.DA\\iERP.DA.csproj
-		SccProjectName2 = iERP.DA
-		SccLocalPath2 = iERP.DA
-		SccProjectUniqueName3 = iERP.Items\\iERP.Items.csproj
-		SccProjectName3 = iERP.Items
-		SccLocalPath3 = iERP.Items
-		SccProjectUniqueName4 = iERP.Resources\\iERP.Resources.csproj
-		SccProjectName4 = iERP.Resources
-		SccLocalPath4 = iERP.Resources
-		SccProjectUniqueName5 = iERP.Services\\iERP.Services.csproj
-		SccProjectName5 = iERP.Services
-		SccLocalPath5 = iERP.Services
-		SccProjectUniqueName6 = iERP.Web\\iERP.Web.csproj
-		SccProjectName6 = iERP.Web
-		SccLocalPath6 = iERP.Web
-		SccProjectUniqueName7 = iERP.Utilities\\iERP.Utilities.csproj
-		SccProjectName7 = iERP.Utilities
-		SccLocalPath7 = iERP.Utilities
-		SccLocalPath8 = .
-	EndGlobalSection
 	GlobalSection(SolutionConfigurationPlatforms) = preSolution
 		Debug|Any CPU = Debug|Any CPU
 		Release|Any CPU = Release|Any CPU
@@ -87,6 +59,10 @@ Global
 		{990A6543-DBF0-4A36-B40D-86AC6106946E}.Debug|Any CPU.Build.0 = Debug|Any CPU
 		{990A6543-DBF0-4A36-B40D-86AC6106946E}.Release|Any CPU.ActiveCfg = Release|Any CPU
 		{990A6543-DBF0-4A36-B40D-86AC6106946E}.Release|Any CPU.Build.0 = Release|Any CPU
+		{2BBAF6D3-E2A1-4484-9CA0-009DC8A2405D}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{2BBAF6D3-E2A1-4484-9CA0-009DC8A2405D}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{2BBAF6D3-E2A1-4484-9CA0-009DC8A2405D}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{2BBAF6D3-E2A1-4484-9CA0-009DC8A2405D}.Release|Any CPU.Build.0 = Release|Any CPU
 	EndGlobalSection
 	GlobalSection(SolutionProperties) = preSolution
 		HideSolutionNode = FALSE

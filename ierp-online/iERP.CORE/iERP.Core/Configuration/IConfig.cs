@@ -7,11 +7,29 @@ namespace iERP.Core
     /// </summary>
     public interface IConfig
     {
+        /// <summary>
+        /// 
+        /// </summary>
         Type UserService { get; }
+        /// <summary>
+        /// 
+        /// </summary>
         string Culture { get; }
+        /// <summary>
+        /// 
+        /// </summary>
         string ConfigUrl { get; }
-        string ConfigFilePath { get; }
+        /// <summary>
+        /// 
+        /// </summary>
+        string ConfigFilePath { get; }// = "~/App_Data";
+        /// <summary>
+        /// 
+        /// </summary>
         string SystemCode { get; }
+        /// <summary>
+        /// 
+        /// </summary>
         string PathUpload { get; }
     }
 }

@@ -54,3 +54,17 @@ D:\sources\Repos\iERP-System\iso-online\iERP.CORE\iERP.Core\obj\Debug\iERP.Core.
 D:\sources\Repos\iERP-System\iso-online\iERP.CORE\iERP.Core\obj\Debug\iERP.Core.csproj.CopyComplete
 D:\sources\Repos\iERP-System\iso-online\iERP.CORE\iERP.Core\obj\Debug\iERP.Core.dll
 D:\sources\Repos\iERP-System\iso-online\iERP.CORE\iERP.Core\obj\Debug\iERP.Core.pdb
+D:\GitHub\repos\iERP-System\ierp-online\iERP.CORE\iERP.Core\bin\Debug\iERP.Core.dll.config
+D:\GitHub\repos\iERP-System\ierp-online\iERP.CORE\iERP.Core\bin\Debug\iERP.Core.dll
+D:\GitHub\repos\iERP-System\ierp-online\iERP.CORE\iERP.Core\bin\Debug\iERP.Core.pdb
+D:\GitHub\repos\iERP-System\ierp-online\iERP.CORE\iERP.Core\bin\Debug\EntityFramework.dll
+D:\GitHub\repos\iERP-System\ierp-online\iERP.CORE\iERP.Core\bin\Debug\EntityFramework.SqlServer.dll
+D:\GitHub\repos\iERP-System\ierp-online\iERP.CORE\iERP.Core\bin\Debug\Newtonsoft.Json.dll
+D:\GitHub\repos\iERP-System\ierp-online\iERP.CORE\iERP.Core\bin\Debug\EntityFramework.xml
+D:\GitHub\repos\iERP-System\ierp-online\iERP.CORE\iERP.Core\bin\Debug\EntityFramework.SqlServer.xml
+D:\GitHub\repos\iERP-System\ierp-online\iERP.CORE\iERP.Core\obj\Debug\iERP.Core.csproj.AssemblyReference.cache
+D:\GitHub\repos\iERP-System\ierp-online\iERP.CORE\iERP.Core\obj\Debug\iERP.Core.csproj.CoreCompileInputs.cache
+D:\GitHub\repos\iERP-System\ierp-online\iERP.CORE\iERP.Core\obj\Debug\iERP.Core.csproj.Up2Date
+D:\GitHub\repos\iERP-System\ierp-online\iERP.CORE\iERP.Core\obj\Debug\iERP.Core.dll
+D:\GitHub\repos\iERP-System\ierp-online\iERP.CORE\iERP.Core\obj\Debug\iERP.Core.pdb
+D:\GitHub\repos\iERP-System\ierp-online\iERP.CORE\iERP.Core\bin\Debug\Newtonsoft.Json.xml

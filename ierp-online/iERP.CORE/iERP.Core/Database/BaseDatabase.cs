@@ -19,22 +19,23 @@ namespace iERP.Core
                     var file = System.IO.File.OpenText(path);
                     var content = file.ReadToEnd();
                     var result = iERP.Core.Encryptor.Decode(content).Split('/');
-                    database = new Database()
-                    {
-                        DataSource = result[0],
-                        DataName = result[1],
-                        UserId = result[2],
-                        Password = result[3],
-                    };
-
-                    // HungNM. The temporary fixing.
                     //database = new Database()
                     //{
-                    //    DataSource = "171.244.139.20\\MSSQLSERVER2012,50161",
-                    //    DataName = "iERP.CENTER.NEW",
-                    //    UserId = "sa",
-                    //    Password = "ierp@2015",
+                    //    DataSource = result[0],
+                    //    DataName = result[1],
+                    //    UserId = result[2],
+                    //    Password = result[3],
                     //};
+
+                    // HungNM. The temporary fixing.
+                    database = new Database()
+                    {
+                        //DataSource = "172.25.128.110\\MSSQLSERVER2022,50161",
+                        DataSource = "172.25.128.110\\MSSQLSERVER2022",
+                        DataName = "iERP_CORE",
+                        UserId = "sa",
+                        Password = "Valqua@VN",
+                    };
                     // End.
 
                     HttpContext.Current.Application["Database"] = database;
@@ -50,6 +51,8 @@ namespace iERP.Core
         private static void setFileConfig(Database database)
         {
             HttpContext.Current.Application["Database"] = database;
+            if (BaseConfig.ConfigFilePath == null)
+                BaseConfig.ConfigFilePath = "~/App_Data/iERPsystem.config";
             var path = HttpContext.Current.Server.MapPath(BaseConfig.ConfigFilePath);
             if (database != null)
             {

@@ -30,3 +30,14 @@ D:\sources\Repos\iERP-System\iso-online\iERP.CORE\iERP.Resources\obj\Debug\iERP.
 D:\sources\Repos\iERP-System\iso-online\iERP.CORE\iERP.Resources\obj\Debug\vi\iERP.Resources.resources.dll
 D:\sources\Repos\iERP-System\iso-online\iERP.CORE\iERP.Resources\obj\Debug\iERP.Resources.dll
 D:\sources\Repos\iERP-System\iso-online\iERP.CORE\iERP.Resources\obj\Debug\iERP.Resources.pdb
+D:\GitHub\repos\iERP-System\ierp-online\iERP.CORE\iERP.Resources\bin\Debug\iERP.Resources.dll
+D:\GitHub\repos\iERP-System\ierp-online\iERP.CORE\iERP.Resources\bin\Debug\iERP.Resources.pdb
+D:\GitHub\repos\iERP-System\ierp-online\iERP.CORE\iERP.Resources\bin\Debug\vi\iERP.Resources.resources.dll
+D:\GitHub\repos\iERP-System\ierp-online\iERP.CORE\iERP.Resources\obj\Debug\iERP.Resources.csproj.AssemblyReference.cache
+D:\GitHub\repos\iERP-System\ierp-online\iERP.CORE\iERP.Resources\obj\Debug\iERP.Resources.Resource.resources
+D:\GitHub\repos\iERP-System\ierp-online\iERP.CORE\iERP.Resources\obj\Debug\iERP.Resources.Resource.vi.resources
+D:\GitHub\repos\iERP-System\ierp-online\iERP.CORE\iERP.Resources\obj\Debug\iERP.Resources.csproj.GenerateResource.cache
+D:\GitHub\repos\iERP-System\ierp-online\iERP.CORE\iERP.Resources\obj\Debug\iERP.Resources.csproj.CoreCompileInputs.cache
+D:\GitHub\repos\iERP-System\ierp-online\iERP.CORE\iERP.Resources\obj\Debug\vi\iERP.Resources.resources.dll
+D:\GitHub\repos\iERP-System\ierp-online\iERP.CORE\iERP.Resources\obj\Debug\iERP.Resources.dll
+D:\GitHub\repos\iERP-System\ierp-online\iERP.CORE\iERP.Resources\obj\Debug\iERP.Resources.pdb

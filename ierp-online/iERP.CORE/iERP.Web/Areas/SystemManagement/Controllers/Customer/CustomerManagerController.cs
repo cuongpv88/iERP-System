@@ -23,12 +23,22 @@ namespace iERP.Web.Areas.SystemManagement.Controllers
             return View();
         }
         
+        /// <summary>
+        /// 
+        /// </summary>
+        /// <param name="parameters"></param>
+        /// <returns></returns>
         public ActionResult LoadCustomers(StoreRequestParameters parameters)
         {
             int totalCount;
             var customers = service.GetAll(parameters.Page, parameters.Limit, out totalCount);
             return this.Store(customers, totalCount);
         }
+        /// <summary>
+        /// 
+        /// </summary>
+        /// <param name="customer"></param>
+        /// <returns></returns>
         public ActionResult InsertCustomer(SystemCustomerItem customer)
         {
             try
@@ -54,6 +64,11 @@ namespace iERP.Web.Areas.SystemManagement.Controllers
             }
             return this.FormPanel(true);
         }
+        /// <summary>
+        /// 
+        /// </summary>
+        /// <param name="data"></param>
+        /// <returns></returns>
         public ActionResult UpdateCustomer(string data)
         {
             var customer = Ext.Net.JSON.Deserialize<SystemCustomerItem>(data);
